@@ -1,0 +1,11 @@
+design,P_fail_N,P_fail_glue_50pct_N,P_fail_glue_150pct_N,P_fail_pin_50pct_N,P_fail_pin_150pct_N,P_fail_wood_75pct_N
+01-single-leaf-bascule,396.9,198.4,405.4,202.7,396.9,359.2
+02-double-leaf-bascule,173.8,143.2,173.8,86.9,260.7,173.8
+03-vertical-lift,384.7,192.3,478.9,384.7,384.7,359.2
+04-central-pivot-swing,387.3,193.7,478.9,387.3,387.3,359.2
+05-retractable-sliding,397.8,198.9,478.9,397.8,397.8,359.2
+06-rolling-bascule,386.2,193.1,478.9,386.2,386.2,359.2
+07-folding-articulated,192.1,192.1,192.1,96.0,288.1,192.1
+08-counterweighted-drawbridge,374.5,187.2,401.1,200.6,374.5,359.2
+09-tilting,177.4,160.4,177.4,88.7,266.1,177.4
+10-telescoping,227.1,113.5,305.9,152.9,227.1,227.1
