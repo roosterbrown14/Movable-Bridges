@@ -1,0 +1,76 @@
+element,member,location,axial_force_N(+tension),utilisation_at_working_load,active
+s1B-210,stage 1 box beam,stage 1 box beam (x=-205),0.0,0.0,True
+s1B-200,stage 1 box beam,stage 1 box beam (x=-131),0.0,0.068,True
+s1B-62,stage 1 box beam,stage 1 box beam (x=-41),0.0,0.117,True
+s1B-20,stage 1 box beam,stage 1 box beam (x=-19),0.0,0.313,True
+s1B-18,stage 1 box beam,stage 1 box beam (x=-14),0.0,0.0,True
+s2B-70,stage 2 box beam,stage 2 box beam (x=-66),0.0,0.0,True
+s2B-62,stage 2 box beam,stage 2 box beam (x=-40),-0.0,0.253,True
+s2B-18,stage 2 box beam,stage 2 box beam (x=6),-0.0,0.173,True
+s2B30,stage 2 box beam,stage 2 box beam (x=54),-0.0,0.172,True
+s2B78,stage 2 box beam,stage 2 box beam (x=100),-0.0,0.122,True
+s2B122,stage 2 box beam,stage 2 box beam (x=126),0.0,0.0,True
+s3B70,stage 3 box beam,stage 3 box beam (x=74),-0.0,0.0,True
+s3B78,stage 3 box beam,stage 3 box beam (x=100),-0.0,0.402,True
+s3B122,stage 3 box beam,stage 3 box beam (x=124),-0.0,0.233,True
+s3B125,stage 3 box beam,stage 3 box beam (x=148),-0.0,0.133,True
+s3B170,stage 3 box beam,stage 3 box beam (x=195),-0.0,0.134,True
+s3B220,stage 3 box beam,stage 3 box beam (x=241),-0.0,0.135,True
+s3B262,stage 3 box beam,stage 3 box beam (x=266),0.0,0.0,True
+ARMo21,contact arm,,52.81,0.0,True
+ARMi22,contact arm,,-50.66,0.0,True
+PADs2-18-1bottom,slider pad,"front bottom slider pads, stage 2 in 1",-72.48,0.071,True
+ARMo23,contact arm,,-0.0,0.0,True
+ARMi24,contact arm,,-0.03,0.0,True
+PADs2-18-1top,slider pad,"front top slider pads, stage 2 in 1",0.0,0.0,False
+ARMo25,contact arm,,52.81,0.0,True
+ARMi26,contact arm,,-50.66,0.0,True
+PADs2-18+1bottom,slider pad,"front bottom slider pads, stage 2 in 1",-72.48,0.071,True
+ARMo27,contact arm,,-0.0,0.0,True
+ARMi28,contact arm,,-0.03,0.0,True
+PADs2-18+1top,slider pad,"front top slider pads, stage 2 in 1",0.0,0.0,False
+ARMo29,contact arm,,-0.0,0.0,True
+ARMi30,contact arm,,0.03,0.0,True
+PADs2-62-1bottom,slider pad,"rear bottom slider pads, stage 2 in 1",0.0,0.0,False
+ARMo31,contact arm,,31.31,0.0,True
+ARMi32,contact arm,,-31.33,0.0,True
+PADs2-62-1top,slider pad,"rear top slider pads, stage 2 in 1",-42.98,0.042,True
+ARMo33,contact arm,,-0.0,0.0,True
+ARMi34,contact arm,,0.03,0.0,True
+PADs2-62+1bottom,slider pad,"rear bottom slider pads, stage 2 in 1",0.0,0.0,False
+ARMo35,contact arm,,31.31,0.0,True
+ARMi36,contact arm,,-31.33,0.0,True
+PADs2-62+1top,slider pad,"rear top slider pads, stage 2 in 1",-42.97,0.042,True
+ARMo37,contact arm,,0.02,0.0,True
+ARMi38,contact arm,,0.03,0.0,True
+PADs3122-1bottom,slider pad,"front bottom slider pads, stage 3 in 2",0.0,0.0,False
+ARMo39,contact arm,,14.17,0.0,True
+ARMi40,contact arm,,-14.21,0.0,True
+PADs3122-1top,slider pad,"front top slider pads, stage 3 in 2",-20.87,0.02,True
+ARMo41,contact arm,,0.02,0.0,True
+ARMi42,contact arm,,0.03,0.0,True
+PADs3122+1bottom,slider pad,"front bottom slider pads, stage 3 in 2",0.0,0.0,False
+ARMo43,contact arm,,14.17,0.0,True
+ARMi44,contact arm,,-14.22,0.0,True
+PADs3122+1top,slider pad,"front top slider pads, stage 3 in 2",-20.88,0.02,True
+ARMo45,contact arm,,33.96,0.0,True
+ARMi46,contact arm,,-31.84,0.0,True
+PADs378-1bottom,slider pad,"rear bottom slider pads, stage 3 in 2",-49.92,0.049,True
+ARMo47,contact arm,,-0.04,0.0,True
+ARMi48,contact arm,,-0.01,0.0,True
+PADs378-1top,slider pad,"rear top slider pads, stage 3 in 2",0.0,0.0,False
+ARMo49,contact arm,,33.96,0.0,True
+ARMi50,contact arm,,-31.84,0.0,True
+PADs378+1bottom,slider pad,"rear bottom slider pads, stage 3 in 2",-49.92,0.049,True
+ARMo51,contact arm,,-0.04,0.0,True
+ARMi52,contact arm,,-0.01,0.0,True
+PADs378+1top,slider pad,"rear top slider pads, stage 3 in 2",0.0,0.0,False
+S1rear,hold-down,stage 1 rear pedestal (hold-down bolt),31.7,0.299,True
+S1front,pedestal,stage 1 front pedestals,-90.71,0.044,True
+SEATB,seat,seat B,-33.59,0.017,True
+s2x,cable,,-0.0,0.0,True
+s2y1,guide,,-0.0,0.0,True
+s2y2,guide,,0.0,0.0,True
+s3x,cable,,-0.0,0.0,True
+s3y1,guide,,-0.0,0.0,True
+s3y2,guide,,0.0,0.0,True

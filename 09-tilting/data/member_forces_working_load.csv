@@ -1,0 +1,30 @@
+element,member,location,axial_force_N(+tension),utilisation_at_working_load,active
+SP0,deck spine,deck spine segment 1,5.3,0.191,True
+SP1,deck spine,deck spine segment 2,10.07,0.223,True
+SP2,deck spine,deck spine segment 3,13.31,0.197,True
+SP3,deck spine,deck spine segment 4,14.43,0.129,True
+SP4,deck spine,deck spine segment 5,13.3,0.193,True
+SP5,deck spine,deck spine segment 6,10.14,0.17,True
+SP6,deck spine,deck spine segment 7,5.5,0.123,True
+AR0,arch,arch segment 1,-8.55,0.136,True
+AR1,arch,arch segment 2,-9.43,0.075,True
+AR2,arch,arch segment 3,-11.62,0.023,True
+AR3,arch,arch segment 4,-14.43,0.024,True
+AR4,arch,arch segment 5,-12.81,0.025,True
+AR5,arch,arch segment 6,-10.89,0.061,True
+AR6,arch,arch segment 7,-9.98,0.116,True
+HG1,hanger,hanger 1,0.89,0.007,True
+HG2,hanger,hanger 2,1.01,0.008,True
+HG3,hanger,hanger 3,0.91,0.008,True
+HG4,hanger,hanger 4,0.82,0.007,True
+HG5,hanger,hanger 5,0.8,0.007,True
+HG6,hanger,hanger 6,0.65,0.005,True
+HUBAN0,hub,,5.3,0.0,True
+HUBAF0,hub,,-7.31,0.0,True
+AXzA,axle stub,hub A axle stub (vertical),-43.01,0.406,True
+AXyA,axle stub,hub A axle stub (horizontal),0.0,0.0,True
+HUBBN7,hub,,5.5,0.0,True
+HUBBF7,hub,,-8.82,0.0,True
+AXzB,axle stub,hub B axle stub (vertical),-29.91,0.282,True
+AXyB,axle stub,hub B axle stub (horizontal),-0.0,0.0,True
+AXx,axle,,0.0,0.0,True

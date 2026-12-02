@@ -1,0 +1,26 @@
+P_fail,P_fail_kg,location,member,mode,element,group,source
+177.4,18.08,hub A axle stub (vertical),axle stub,skewer pin shear,AXzA,,3-D frame model
+257.6,26.25,hub B axle stub (vertical),axle stub,skewer pin shear,AXzB,,3-D frame model
+320.8,32.7,deck spine segment 2,deck spine,"box-beam bending / torsion (glue seams, splices)",SP1,deck,3-D frame model
+361.8,36.88,deck spine segment 3,deck spine,"box-beam bending / torsion (glue seams, splices)",SP2,deck,3-D frame model
+370.5,37.76,deck spine segment 5,deck spine,"box-beam bending / torsion (glue seams, splices)",SP4,deck,3-D frame model
+374.8,38.21,deck spine segment 1,deck spine,"box-beam bending / torsion (glue seams, splices)",SP0,deck,3-D frame model
+420.6,42.88,deck spine segment 6,deck spine,"box-beam bending / torsion (glue seams, splices)",SP5,deck,3-D frame model
+525.3,53.55,arch segment 1,arch,arch bending + compression (out-of-plane buckling),AR0,deck,3-D frame model
+549.6,56.02,deck spine segment 4,deck spine,"box-beam bending / torsion (glue seams, splices)",SP3,deck,3-D frame model
+586.7,59.8,deck spine segment 7,deck spine,"box-beam bending / torsion (glue seams, splices)",SP6,deck,3-D frame model
+616.5,62.84,arch segment 7,arch,arch bending + compression (out-of-plane buckling),AR6,deck,3-D frame model
+955.7,97.42,arch segment 2,arch,arch bending + compression (out-of-plane buckling),AR1,deck,3-D frame model
+974.8,99.37,deck planks under the loading block,deck plank,plank bending (cantilever off the spine),deck_planks,,hand calculation (cantilever plank)
+1175.0,119.78,arch segment 6,arch,arch bending + compression (out-of-plane buckling),AR5,deck,3-D frame model
+2886.1,294.2,arch segment 5,arch,arch bending + compression (out-of-plane buckling),AR4,deck,3-D frame model
+2919.5,297.6,arch segment 4,arch,arch bending + compression (out-of-plane buckling),AR3,deck,3-D frame model
+3123.0,318.35,arch segment 3,arch,arch bending + compression (out-of-plane buckling),AR2,deck,3-D frame model
+8493.3,865.78,hanger 2,hanger,knotted string tension,HG2,deck,3-D frame model
+9408.4,959.06,hanger 3,hanger,knotted string tension,HG3,deck,3-D frame model
+9613.9,980.01,hanger 1,hanger,knotted string tension,HG1,deck,3-D frame model
+10466.1,1066.88,hanger 4,hanger,knotted string tension,HG4,deck,3-D frame model
+10776.2,1098.5,hanger 5,hanger,knotted string tension,HG5,deck,3-D frame model
+13252.9,1350.96,hanger 6,hanger,knotted string tension,HG6,deck,3-D frame model
+284637557126.2,29015041501.14,hub B axle stub (horizontal),axle stub,skewer pin shear,AXyB,,3-D frame model
+286144504842.7,29168654927.9,hub A axle stub (horizontal),axle stub,skewer pin shear,AXyA,,3-D frame model

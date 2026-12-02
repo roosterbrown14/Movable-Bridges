@@ -1,0 +1,208 @@
+element,member,location,axial_force_N(+tension),utilisation_at_working_load,active
+SPLTC0,top chord,span girder -y top chord panel 1,-0.03,0.0,True
+SPLTC1,top chord,span girder -y top chord panel 2,0.08,0.0,True
+SPLTC2,top chord,span girder -y top chord panel 3,0.33,0.0,True
+SPLTC3,top chord,span girder -y top chord panel 4,0.64,0.001,True
+SPLTC4,top chord,span girder -y top chord panel 5,0.85,0.001,True
+SPLTC5,top chord,span girder -y top chord panel 6,1.08,0.001,True
+SPLTC6,top chord,span girder -y top chord panel 7,-1.01,0.001,True
+SPLTC7,top chord,span girder -y top chord panel 8,-54.24,0.045,True
+SPLTC8,top chord,span girder -y top chord panel 9,-97.13,0.081,True
+SPLTC9,top chord,span girder -y top chord panel 10,-107.04,0.089,True
+SPLTC10,top chord,span girder -y top chord panel 11,-73.63,0.061,True
+SPLTC11,top chord,span girder -y top chord panel 12,-24.17,0.02,True
+SPLBC0,bottom chord,span girder -y bottom chord panel 1,0.0,0.0,True
+SPLBC1,bottom chord,span girder -y bottom chord panel 2,0.01,0.0,True
+SPLBC2,bottom chord,span girder -y bottom chord panel 3,-0.23,0.0,True
+SPLBC3,bottom chord,span girder -y bottom chord panel 4,-0.51,0.0,True
+SPLBC4,bottom chord,span girder -y bottom chord panel 5,-0.86,0.001,True
+SPLBC5,bottom chord,span girder -y bottom chord panel 6,-1.05,0.001,True
+SPLBC6,bottom chord,span girder -y bottom chord panel 7,-1.32,0.001,True
+SPLBC7,bottom chord,span girder -y bottom chord panel 8,27.59,0.034,True
+SPLBC8,bottom chord,span girder -y bottom chord panel 9,77.57,0.097,True
+SPLBC9,bottom chord,span girder -y bottom chord panel 10,115.21,0.144,True
+SPLBC10,bottom chord,span girder -y bottom chord panel 11,97.77,0.122,True
+SPLBC11,bottom chord,span girder -y bottom chord panel 12,48.35,0.06,True
+SPLBC12,bottom chord,span girder -y bottom chord panel 13,-0.0,0.0,True
+SPLW0,post,span girder -y post 1 (x=-330),-0.03,0.0,True
+SPLW1,diagonal,span girder -y diagonal 2 (x=-318),0.01,0.0,True
+SPLW2,diagonal,span girder -y diagonal 3 (x=-293),0.03,0.0,True
+SPLW3,diagonal,span girder -y diagonal 4 (x=-268),-0.26,0.001,True
+SPLW4,diagonal,span girder -y diagonal 5 (x=-244),0.26,0.002,True
+SPLW5,diagonal,span girder -y diagonal 6 (x=-219),-0.32,0.001,True
+SPLW6,diagonal,span girder -y diagonal 7 (x=-194),0.34,0.003,True
+SPLW7,diagonal,span girder -y diagonal 8 (x=-170),-0.39,0.001,True
+SPLW8,diagonal,span girder -y diagonal 9 (x=-145),0.3,0.003,True
+SPLW9,diagonal,span girder -y diagonal 10 (x=-120),-0.35,0.001,True
+SPLW10,diagonal,span girder -y diagonal 11 (x=-96),0.38,0.003,True
+SPLW11,diagonal,span girder -y diagonal 12 (x=-71),-0.43,0.001,True
+SPLW12,diagonal,span girder -y diagonal 13 (x=-46),-1.07,0.003,True
+SPLW13,diagonal,span girder -y diagonal 14 (x=-22),1.02,0.009,True
+SPLW14,diagonal,span girder -y diagonal 15 (x=3),-50.63,0.144,True
+SPLW15,diagonal,span girder -y diagonal 16 (x=28),47.38,0.403,True
+SPLW16,diagonal,span girder -y diagonal 17 (x=52),-47.35,0.134,True
+SPLW17,diagonal,span girder -y diagonal 18 (x=77),37.35,0.318,True
+SPLW18,diagonal,span girder -y diagonal 19 (x=102),-37.31,0.106,True
+SPLW19,diagonal,span girder -y diagonal 20 (x=126),-15.48,0.044,True
+SPLW20,diagonal,span girder -y diagonal 21 (x=151),15.15,0.129,True
+SPLW21,diagonal,span girder -y diagonal 22 (x=176),-45.94,0.13,True
+SPLW22,diagonal,span girder -y diagonal 23 (x=200),45.97,0.391,True
+SPLW23,diagonal,span girder -y diagonal 24 (x=225),-46.05,0.131,True
+SPLW24,diagonal,span girder -y diagonal 25 (x=250),44.95,0.383,True
+SPLW25,post,span girder -y post 26 (x=262),-38.29,0.128,True
+SPRTC0,top chord,span girder +y top chord panel 1,0.07,0.0,True
+SPRTC1,top chord,span girder +y top chord panel 2,0.36,0.0,True
+SPRTC2,top chord,span girder +y top chord panel 3,0.86,0.001,True
+SPRTC3,top chord,span girder +y top chord panel 4,1.45,0.002,True
+SPRTC4,top chord,span girder +y top chord panel 5,2.32,0.003,True
+SPRTC5,top chord,span girder +y top chord panel 6,3.33,0.004,True
+SPRTC6,top chord,span girder +y top chord panel 7,6.84,0.009,True
+SPRTC7,top chord,span girder +y top chord panel 8,-40.49,0.034,True
+SPRTC8,top chord,span girder +y top chord panel 9,-87.51,0.073,True
+SPRTC9,top chord,span girder +y top chord panel 10,-101.52,0.085,True
+SPRTC10,top chord,span girder +y top chord panel 11,-71.03,0.059,True
+SPRTC11,top chord,span girder +y top chord panel 12,-24.09,0.02,True
+SPRBC0,bottom chord,span girder +y bottom chord panel 1,-0.02,0.0,True
+SPRBC1,bottom chord,span girder +y bottom chord panel 2,-0.18,0.0,True
+SPRBC2,bottom chord,span girder +y bottom chord panel 3,-0.63,0.001,True
+SPRBC3,bottom chord,span girder +y bottom chord panel 4,-1.18,0.001,True
+SPRBC4,bottom chord,span girder +y bottom chord panel 5,-1.94,0.002,True
+SPRBC5,bottom chord,span girder +y bottom chord panel 6,-2.91,0.002,True
+SPRBC6,bottom chord,span girder +y bottom chord panel 7,-5.57,0.005,True
+SPRBC7,bottom chord,span girder +y bottom chord panel 8,15.13,0.019,True
+SPRBC8,bottom chord,span girder +y bottom chord panel 9,65.88,0.082,True
+SPRBC9,bottom chord,span girder +y bottom chord panel 10,107.65,0.135,True
+SPRBC10,bottom chord,span girder +y bottom chord panel 11,93.91,0.117,True
+SPRBC11,bottom chord,span girder +y bottom chord panel 12,47.01,0.059,True
+SPRBC12,bottom chord,span girder +y bottom chord panel 13,0.0,0.0,True
+SPRW0,post,span girder +y post 1 (x=-330),0.01,0.0,True
+SPRW1,diagonal,span girder +y diagonal 2 (x=-318),-0.08,0.0,True
+SPRW2,diagonal,span girder +y diagonal 3 (x=-293),0.12,0.001,True
+SPRW3,diagonal,span girder +y diagonal 4 (x=-268),-0.35,0.001,True
+SPRW4,diagonal,span girder +y diagonal 5 (x=-244),0.38,0.003,True
+SPRW5,diagonal,span girder +y diagonal 6 (x=-219),-0.45,0.001,True
+SPRW6,diagonal,span girder +y diagonal 7 (x=-194),0.47,0.004,True
+SPRW7,diagonal,span girder +y diagonal 8 (x=-170),-0.52,0.001,True
+SPRW8,diagonal,span girder +y diagonal 9 (x=-145),0.55,0.005,True
+SPRW9,diagonal,span girder +y diagonal 10 (x=-120),-0.72,0.002,True
+SPRW10,diagonal,span girder +y diagonal 11 (x=-96),0.75,0.006,True
+SPRW11,diagonal,span girder +y diagonal 12 (x=-71),-0.8,0.002,True
+SPRW12,diagonal,span girder +y diagonal 13 (x=-46),0.84,0.007,True
+SPRW13,diagonal,span girder +y diagonal 14 (x=-22),-2.42,0.007,True
+SPRW14,diagonal,span girder +y diagonal 15 (x=3),-45.28,0.128,True
+SPRW15,diagonal,span girder +y diagonal 16 (x=28),45.17,0.385,True
+SPRW16,diagonal,span girder +y diagonal 17 (x=52),-48.33,0.137,True
+SPRW17,diagonal,span girder +y diagonal 18 (x=77),38.33,0.326,True
+SPRW18,diagonal,span girder +y diagonal 19 (x=102),-38.3,0.109,True
+SPRW19,diagonal,span girder +y diagonal 20 (x=126),-14.55,0.041,True
+SPRW20,diagonal,span girder +y diagonal 21 (x=151),14.58,0.124,True
+SPRW21,diagonal,span girder +y diagonal 22 (x=176),-45.78,0.13,True
+SPRW22,diagonal,span girder +y diagonal 23 (x=200),45.81,0.39,True
+SPRW23,diagonal,span girder +y diagonal 24 (x=225),-45.89,0.13,True
+SPRW24,diagonal,span girder +y diagonal 25 (x=250),45.91,0.391,True
+SPRW25,post,span girder +y post 26 (x=262),-40.05,0.134,True
+DKTSPL0,deck tie,span deck at x=-330,-0.02,0.0,True
+DKTSPL1,deck tie,span deck at x=-281,-0.0,0.0,True
+DKTSPL2,deck tie,span deck at x=-231,-0.01,0.0,True
+DKTSPL3,deck tie,span deck at x=-182,-0.0,0.0,True
+DKTSPL4,deck tie,span deck at x=-133,-0.06,0.0,True
+DKTSPL5,deck tie,span deck at x=-83,-0.0,0.0,True
+DKTSPL6,deck tie,span deck at x=-34,-0.8,0.0,True
+DKTSPL7,deck tie,span deck at x=15,-1.65,0.0,True
+DKTSPL8,deck tie,span deck at x=65,0.06,0.0,True
+DKTSPL9,deck tie,span deck at x=114,0.08,0.0,True
+DKTSPL10,deck tie,span deck at x=163,-0.12,0.0,True
+DKTSPL11,deck tie,span deck at x=213,0.04,0.0,True
+DKTSPL12,deck tie,span deck at x=262,-0.57,0.0,True
+DKDSPL0,deck diaphragm,,0.03,0.0,True
+DKESPL0,deck diaphragm,,-0.03,0.0,True
+DKDSPL1,deck diaphragm,,0.03,0.0,True
+DKESPL1,deck diaphragm,,-0.03,0.0,True
+DKDSPL2,deck diaphragm,,0.05,0.0,True
+DKESPL2,deck diaphragm,,-0.05,0.0,True
+DKDSPL3,deck diaphragm,,0.05,0.0,True
+DKESPL3,deck diaphragm,,-0.05,0.0,True
+DKDSPL4,deck diaphragm,,0.14,0.0,True
+DKESPL4,deck diaphragm,,-0.14,0.0,True
+DKDSPL5,deck diaphragm,,0.14,0.0,True
+DKESPL5,deck diaphragm,,-0.14,0.0,True
+DKDSPL6,deck diaphragm,,1.27,0.0,True
+DKESPL6,deck diaphragm,,-1.27,0.0,True
+DKDSPL7,deck diaphragm,,-1.12,0.0,True
+DKESPL7,deck diaphragm,,1.06,0.0,True
+DKDSPL8,deck diaphragm,,-1.14,0.0,True
+DKESPL8,deck diaphragm,,1.04,0.0,True
+DKDSPL9,deck diaphragm,,-1.15,0.0,True
+DKESPL9,deck diaphragm,,1.03,0.0,True
+DKDSPL10,deck diaphragm,,-0.87,0.0,True
+DKESPL10,deck diaphragm,,0.79,0.0,True
+DKDSPL11,deck diaphragm,,-0.84,0.0,True
+DKESPL11,deck diaphragm,,0.81,0.0,True
+BSSPL0,bottom strut,span bottom strut x=-330,-0.05,0.0,True
+BSSPL1,bottom strut,span bottom strut x=-305,-0.05,0.0,True
+BSSPL2,bottom strut,span bottom strut x=-256,-0.07,0.0,True
+BSSPL3,bottom strut,span bottom strut x=-207,-0.07,0.0,True
+BSSPL4,bottom strut,span bottom strut x=-157,-0.19,0.001,True
+BSSPL5,bottom strut,span bottom strut x=-108,-0.19,0.001,True
+BSSPL6,bottom strut,span bottom strut x=-59,-1.79,0.007,True
+BSSPL7,bottom strut,span bottom strut x=-9,-1.79,0.007,True
+BSSPL8,bottom strut,span bottom strut x=40,-3.33,0.014,True
+BSSPL9,bottom strut,span bottom strut x=89,-1.54,0.006,True
+BSSPL10,bottom strut,span bottom strut x=139,-1.54,0.006,True
+BSSPL11,bottom strut,span bottom strut x=188,-1.17,0.005,True
+BSSPL12,bottom strut,span bottom strut x=237,-1.17,0.005,True
+BXSPL00,bottom X string,span bottom bracing panel 1,-0.0,0.0,False
+BXSPL01,bottom X string,span bottom bracing panel 1,0.05,0.0,True
+BXSPL10,bottom X string,span bottom bracing panel 2,-0.0,0.0,False
+BXSPL11,bottom X string,span bottom bracing panel 2,0.07,0.001,True
+BXSPL20,bottom X string,span bottom bracing panel 3,-0.0,0.0,False
+BXSPL21,bottom X string,span bottom bracing panel 3,0.1,0.001,True
+BXSPL30,bottom X string,span bottom bracing panel 4,-0.0,0.0,False
+BXSPL31,bottom X string,span bottom bracing panel 4,0.1,0.001,True
+BXSPL40,bottom X string,span bottom bracing panel 5,-0.0,0.0,False
+BXSPL41,bottom X string,span bottom bracing panel 5,0.28,0.002,True
+BXSPL50,bottom X string,span bottom bracing panel 6,-0.0,0.0,False
+BXSPL51,bottom X string,span bottom bracing panel 6,0.28,0.002,True
+BXSPL60,bottom X string,span bottom bracing panel 7,-0.0,0.0,False
+BXSPL61,bottom X string,span bottom bracing panel 7,2.54,0.021,True
+BXSPL70,bottom X string,span bottom bracing panel 8,-0.0,0.0,False
+BXSPL71,bottom X string,span bottom bracing panel 8,2.54,0.021,True
+BXSPL80,bottom X string,span bottom bracing panel 9,2.18,0.018,True
+BXSPL81,bottom X string,span bottom bracing panel 9,-0.0,0.0,False
+BXSPL90,bottom X string,span bottom bracing panel 10,2.18,0.018,True
+BXSPL91,bottom X string,span bottom bracing panel 10,-0.0,0.0,False
+BXSPL100,bottom X string,span bottom bracing panel 11,1.65,0.014,True
+BXSPL101,bottom X string,span bottom bracing panel 11,-0.0,0.0,False
+BXSPL110,bottom X string,span bottom bracing panel 12,1.65,0.014,True
+BXSPL111,bottom X string,span bottom bracing panel 12,-0.0,0.0,False
+BXSPL120,bottom X string,span bottom bracing panel 13,-0.0,0.0,False
+BXSPL121,bottom X string,span bottom bracing panel 13,0.0,0.0,True
+SWSPL00,sway string,span sway frame x=-330,-0.0,0.0,False
+SWSPL01,sway string,span sway frame x=-330,0.06,0.0,True
+SWSPL20,sway string,span sway frame x=-256,-0.0,0.0,False
+SWSPL21,sway string,span sway frame x=-256,0.03,0.0,True
+SWSPL40,sway string,span sway frame x=-157,-0.0,0.0,False
+SWSPL41,sway string,span sway frame x=-157,0.17,0.001,True
+SWSPL60,sway string,span sway frame x=-59,-0.0,0.0,False
+SWSPL61,sway string,span sway frame x=-59,2.21,0.018,True
+SWSPL80,sway string,span sway frame x=40,4.61,0.038,True
+SWSPL81,sway string,span sway frame x=40,-0.0,0.0,False
+SWSPL100,sway string,span sway frame x=139,-0.0,0.0,False
+SWSPL101,sway string,span sway frame x=139,0.52,0.004,True
+SWSPL120,sway string,span sway frame x=237,-0.0,0.0,False
+SWSPL121,sway string,span sway frame x=237,1.62,0.013,True
+SWSPL130,sway string,span sway frame x=262,0.0,0.0,True
+SWSPL131,sway string,span sway frame x=262,-0.0,0.0,False
+SEATBSPL,seat,seat B,-38.3,0.12,True
+ROLSPL7,roller,roller at x=-9,-42.25,0.33,True
+ROLSPL5,roller,roller at x=-108,0.0,0.0,False
+ROLSPL3,roller,roller at x=-207,0.0,0.0,False
+ROLSPL1,roller,roller at x=-305,0.0,0.0,False
+SEATBSPR,seat,seat B,-40.08,0.125,True
+ROLSPR7,roller,roller at x=-9,-40.62,0.317,True
+ROLSPR5,roller,roller at x=-108,0.0,0.0,False
+ROLSPR3,roller,roller at x=-207,0.0,0.0,False
+ROLSPR1,roller,roller at x=-305,0.0,0.0,False
+RACKx,rack,,0.0,0.0,True
+FLGy1,roller flange,,-0.0,0.0,True
+FLGy2,roller flange,,0.0,0.0,True

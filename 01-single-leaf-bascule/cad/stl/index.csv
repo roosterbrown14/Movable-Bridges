@@ -1,0 +1,31 @@
+pid,file,kind,printable,qty,description
+W05,W05_top_chord_ply.stl,wood,no,8,Top chord ply
+W06,W06_top_chord_ply.stl,wood,no,4,Top chord ply
+W07,W07_top_chord_ply.stl,wood,no,2,Top chord ply
+W08,W08_top_chord_ply.stl,wood,no,2,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,8,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W11,W11_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W09,W09_web_diagonal_inner_face.stl,wood,no,12,Web diagonal (inner face)
+W12,W12_web_diagonal_outer_face.stl,wood,no,12,Web diagonal (outer face)
+W10,W10_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W13,W13_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W14,W14_deck_plank_half_stick.stl,wood,no,32,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,7,Bottom lateral strut (skewer)
+P08,P08_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P02,P02_trunnion_hub_plate.stl,pla,yes,1,Trunnion hub plate
+S02,S02_trunnion_stub_axle.stl,skewer,no,2,Trunnion stub axle
+P09,P09_trunnion_bearing_tower.stl,pla,yes,3,Trunnion bearing tower
+P03,P03_trunnion_hub_plate.stl,pla,yes,1,Trunnion hub plate
+P01,P01_gear_sector_40t_m1_5_95_deg.stl,pla,yes,1,Gear sector 40T m1.5 (95 deg)
+P06,P06_pinion_12t_m1_5.stl,pla,yes,1,Pinion 12T m1.5
+S04,S04_pinion_shaft.stl,skewer,no,1,Pinion shaft
+P04,P04_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+P05,P05_pawl_post.stl,pla,yes,1,Pawl post
+P07,P07_ratchet_pawl.stl,pla,yes,1,Ratchet pawl
+S03,S03_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P10,P10_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P11,P11_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S05,S05_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)

@@ -1,0 +1,48 @@
+pid,file,kind,printable,qty,description
+W01,W01_stage_1_bottom_flange_stick.stl,wood,no,12,Stage 1 bottom flange stick
+W02,W02_stage_1_bottom_flange_stick.stl,wood,no,6,Stage 1 bottom flange stick
+W03,W03_stage_1_bottom_flange_stick.stl,wood,no,6,Stage 1 bottom flange stick
+W04,W04_stage_1_bottom_flange_stick.stl,wood,no,6,Stage 1 bottom flange stick
+W05,W05_stage_1_top_flange_stick.stl,wood,no,12,Stage 1 top flange stick
+W06,W06_stage_1_top_flange_stick.stl,wood,no,6,Stage 1 top flange stick
+W07,W07_stage_1_top_flange_stick.stl,wood,no,6,Stage 1 top flange stick
+W08,W08_stage_1_top_flange_stick.stl,wood,no,6,Stage 1 top flange stick
+W25,W25_stage_1_web_slat.stl,wood,no,38,Stage 1 web slat
+W29,W29_stage_1_deck_plank.stl,wood,no,19,Stage 1 deck plank
+W09,W09_stage_2_bottom_flange_stick.stl,wood,no,8,Stage 2 bottom flange stick
+W10,W10_stage_2_bottom_flange_stick.stl,wood,no,4,Stage 2 bottom flange stick
+W11,W11_stage_2_bottom_flange_stick.stl,wood,no,4,Stage 2 bottom flange stick
+W12,W12_stage_2_bottom_flange_stick.stl,wood,no,4,Stage 2 bottom flange stick
+W13,W13_stage_2_top_flange_stick.stl,wood,no,10,Stage 2 top flange stick
+W14,W14_stage_2_top_flange_stick.stl,wood,no,5,Stage 2 top flange stick
+W15,W15_stage_2_top_flange_stick.stl,wood,no,5,Stage 2 top flange stick
+W16,W16_stage_2_top_flange_stick.stl,wood,no,5,Stage 2 top flange stick
+W26,W26_stage_2_web_slat.stl,wood,no,38,Stage 2 web slat
+W30,W30_stage_2_deck_plank.stl,wood,no,19,Stage 2 deck plank
+W17,W17_stage_3_bottom_flange_stick.stl,wood,no,8,Stage 3 bottom flange stick
+W18,W18_stage_3_bottom_flange_stick.stl,wood,no,4,Stage 3 bottom flange stick
+W19,W19_stage_3_bottom_flange_stick.stl,wood,no,4,Stage 3 bottom flange stick
+W20,W20_stage_3_bottom_flange_stick.stl,wood,no,4,Stage 3 bottom flange stick
+W21,W21_stage_3_top_flange_stick.stl,wood,no,10,Stage 3 top flange stick
+W22,W22_stage_3_top_flange_stick.stl,wood,no,5,Stage 3 top flange stick
+W23,W23_stage_3_top_flange_stick.stl,wood,no,5,Stage 3 top flange stick
+W24,W24_stage_3_top_flange_stick.stl,wood,no,5,Stage 3 top flange stick
+W27,W27_stage_3_web_slat.stl,wood,no,38,Stage 3 web slat
+W28,W28_deck_plank_half_stick.stl,wood,no,19,Deck plank (half stick)
+P10,P10_bearing_pedestal_seat.stl,pla,yes,4,Bearing pedestal (seat)
+P11,P11_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P05,P05_slider_pad_16_x_16_x_1.stl,pla,yes,16,Slider pad 16 x 16 x 1
+P01,P01_cable_lug_through_the_flange_slot.stl,pla,yes,1,Cable lug (through the flange slot)
+P02,P02_cable_lug_through_the_flange_slot.stl,pla,yes,2,Cable lug (through the flange slot)
+P03,P03_cable_lug_through_the_flange_slot.stl,pla,yes,1,Cable lug (through the flange slot)
+P04,P04_cable_pulley_12_mm.stl,pla,yes,2,Cable pulley 12 mm
+S01,S01_pulley_axle.stl,skewer,no,2,Pulley axle
+P09,P09_winch_frame.stl,pla,yes,1,Winch frame
+P08,P08_winch_drum_with_ratchet_wheel.stl,pla,yes,1,Winch drum with ratchet wheel
+P07,P07_ratchet_pawl.stl,pla,yes,1,Ratchet pawl
+P06,P06_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+S03,S03_winch_axle_skewer.stl,skewer,no,1,Winch axle (skewer)
+S02,S02_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P12,P12_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P13,P13_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S04,S04_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)

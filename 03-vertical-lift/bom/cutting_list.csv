@@ -1,0 +1,84 @@
+stock,stock_no,pieces (part id:length mm),offcut_mm
+craft stick (104 usable),1,W05:104.0,0.0
+craft stick (104 usable),2,W05:104.0,0.0
+craft stick (104 usable),3,W05:104.0,0.0
+craft stick (104 usable),4,W05:104.0,0.0
+craft stick (104 usable),5,W01:104.0,0.0
+craft stick (104 usable),6,W01:104.0,0.0
+craft stick (104 usable),7,W01:104.0,0.0
+craft stick (104 usable),8,W01:104.0,0.0
+craft stick (104 usable),9,W05:104.0,0.0
+craft stick (104 usable),10,W05:104.0,0.0
+craft stick (104 usable),11,W05:104.0,0.0
+craft stick (104 usable),12,W05:104.0,0.0
+craft stick (104 usable),13,W01:104.0,0.0
+craft stick (104 usable),14,W01:104.0,0.0
+craft stick (104 usable),15,W01:104.0,0.0
+craft stick (104 usable),16,W01:104.0,0.0
+craft stick (104 usable),17,W16:82.5,21.5
+craft stick (104 usable),18,W16:82.5,21.5
+craft stick (104 usable),19,W16:82.5,21.5
+craft stick (104 usable),20,W16:82.5,21.5
+craft stick (104 usable),21,W16:82.5,21.5
+craft stick (104 usable),22,W16:82.5,21.5
+craft stick (104 usable),23,W16:82.5,21.5
+craft stick (104 usable),24,W16:82.5,21.5
+craft stick (104 usable),25,W16:82.5,21.5
+craft stick (104 usable),26,W16:82.5,21.5
+craft stick (104 usable),27,W16:82.5,21.5
+craft stick (104 usable),28,W16:82.5,21.5
+craft stick (104 usable),29,W16:82.5,21.5
+craft stick (104 usable),30,W16:82.5,21.5
+craft stick (104 usable),31,W16:82.5,21.5
+craft stick (104 usable),32,W16:82.5,21.5
+craft stick (104 usable),33,W06:78.0,26.0
+craft stick (104 usable),34,W02:78.0,26.0
+craft stick (104 usable),35,W06:78.0,26.0
+craft stick (104 usable),36,W02:78.0,26.0
+craft stick (104 usable),37,W10:63.3; W08:26.0,13.7
+craft stick (104 usable),38,W10:63.3; W04:26.0,13.7
+craft stick (104 usable),39,W10:63.3; W08:26.0,13.7
+craft stick (104 usable),40,W10:63.3; W04:26.0,13.7
+craft stick (104 usable),41,W10:63.3,40.7
+craft stick (104 usable),42,W10:63.3,40.7
+craft stick (104 usable),43,W11:63.3,40.7
+craft stick (104 usable),44,W11:63.3,40.7
+craft stick (104 usable),45,W11:63.3,40.7
+craft stick (104 usable),46,W11:63.3,40.7
+craft stick (104 usable),47,W11:63.3,40.7
+craft stick (104 usable),48,W11:63.3,40.7
+craft stick (104 usable),49,W11:63.3,40.7
+craft stick (104 usable),50,W11:63.3,40.7
+craft stick (104 usable),51,W10:63.3,40.7
+craft stick (104 usable),52,W10:63.3,40.7
+craft stick (104 usable),53,W11:63.3,40.7
+craft stick (104 usable),54,W11:63.3,40.7
+craft stick (104 usable),55,W10:63.3,40.7
+craft stick (104 usable),56,W10:63.3,40.7
+craft stick (104 usable),57,W12:62.0,42.0
+craft stick (104 usable),58,W12:62.0,42.0
+craft stick (104 usable),59,W09:62.0,42.0
+craft stick (104 usable),60,W09:62.0,42.0
+craft stick (104 usable),61,W07:52.0; W14:50.0,1.0
+craft stick (104 usable),62,W03:52.0; W13:50.0,1.0
+craft stick (104 usable),63,W07:52.0; W14:50.0,1.0
+craft stick (104 usable),64,W03:52.0; W13:50.0,1.0
+skewer (284 usable),1,S05:186; S01:56; S04:12,27.5
+skewer (284 usable),2,S05:186; S01:56,41.0
+skewer (284 usable),3,S05:186; S01:56,41.0
+skewer (284 usable),4,S05:186; S01:56,41.0
+skewer (284 usable),5,S05:186; S01:56,41.0
+skewer (284 usable),6,S05:186; S01:56,41.0
+skewer (284 usable),7,S05:186,98.0
+skewer (284 usable),8,S05:186,98.0
+skewer (284 usable),9,S05:186,98.0
+skewer (284 usable),10,S05:186,98.0
+skewer (284 usable),11,S05:186,98.0
+skewer (284 usable),12,S05:186,98.0
+skewer (284 usable),13,S05:186,98.0
+skewer (284 usable),14,S05:186,98.0
+skewer (284 usable),15,S05:186,98.0
+skewer (284 usable),16,S05:186,98.0
+skewer (284 usable),17,S02:180,104.0
+skewer (284 usable),18,S03:166,118.0
+craft stick (cut in half),-,deck plank x 28,0

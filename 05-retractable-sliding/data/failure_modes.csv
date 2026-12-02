@@ -1,0 +1,133 @@
+P_fail,P_fail_kg,location,member,mode,element,group,source
+397.8,40.55,span girder -y diagonal 16 (x=28),diagonal,hot-glue lap joint shear at web end,SPLW15,span,3-D frame model
+404.7,41.26,span girder -y diagonal 23 (x=200),diagonal,hot-glue lap joint shear at web end,SPLW22,span,3-D frame model
+405.7,41.36,span girder +y diagonal 25 (x=250),diagonal,hot-glue lap joint shear at web end,SPRW24,span,3-D frame model
+406.3,41.41,span girder +y diagonal 23 (x=200),diagonal,hot-glue lap joint shear at web end,SPRW22,span,3-D frame model
+414.1,42.21,span girder -y diagonal 25 (x=250),diagonal,hot-glue lap joint shear at web end,SPLW24,span,3-D frame model
+417.6,42.57,span girder +y diagonal 16 (x=28),diagonal,hot-glue lap joint shear at web end,SPRW15,span,3-D frame model
+478.9,48.82,deck planks under the loading block,deck plank,plank bending across the girders,deck_planks,,hand calculation (simply supported plank)
+491.6,50.11,roller at x=-9,roller,crushing of chord/web edges on the roller,ROLSPL7,,3-D frame model
+493.2,50.28,span girder +y diagonal 18 (x=77),diagonal,hot-glue lap joint shear at web end,SPRW17,span,3-D frame model
+505.8,51.56,span girder -y diagonal 18 (x=77),diagonal,hot-glue lap joint shear at web end,SPLW17,span,3-D frame model
+512.8,52.27,roller at x=-9,roller,crushing of chord/web edges on the roller,ROLSPR7,,3-D frame model
+1095.2,111.64,span girder -y bottom chord panel 10,bottom chord,chord ply tension at a butt splice,SPLBC9,span,3-D frame model
+1122.0,114.38,span girder -y diagonal 15 (x=3),diagonal,web stick buckling (weak axis),SPLW14,span,3-D frame model
+1171.3,119.39,span girder +y bottom chord panel 10,bottom chord,chord ply tension at a butt splice,SPRBC9,span,3-D frame model
+1174.5,119.72,span girder +y diagonal 17 (x=52),diagonal,web stick buckling (weak axis),SPRW16,span,3-D frame model
+1186.7,120.97,span girder +y post 26 (x=262),post,web stick buckling (weak axis),SPRW25,span,3-D frame model
+1197.9,122.11,span girder -y diagonal 17 (x=52),diagonal,web stick buckling (weak axis),SPLW16,span,3-D frame model
+1203.0,122.63,span girder -y diagonal 21 (x=151),diagonal,hot-glue lap joint shear at web end,SPLW20,span,3-D frame model
+1210.7,123.41,span girder -y diagonal 24 (x=225),diagonal,web stick buckling (weak axis),SPLW23,span,3-D frame model
+1211.8,123.53,span girder -y diagonal 22 (x=176),diagonal,web stick buckling (weak axis),SPLW21,span,3-D frame model
+1215.4,123.89,span girder +y diagonal 24 (x=225),diagonal,web stick buckling (weak axis),SPRW23,span,3-D frame model
+1216.5,124.01,span girder +y diagonal 22 (x=176),diagonal,web stick buckling (weak axis),SPRW21,span,3-D frame model
+1240.1,126.42,span girder -y post 26 (x=262),post,web stick buckling (weak axis),SPLW25,span,3-D frame model
+1247.5,127.16,span girder +y diagonal 21 (x=151),diagonal,hot-glue lap joint shear at web end,SPRW20,span,3-D frame model
+1257.0,128.14,span girder +y diagonal 15 (x=3),diagonal,web stick buckling (weak axis),SPRW14,span,3-D frame model
+1265.7,129.02,seat B,seat,chord crushing across the grain at the seat,SEATBSPR,,3-D frame model
+1293.8,131.89,span girder -y bottom chord panel 11,bottom chord,chord ply tension at a butt splice,SPLBC10,span,3-D frame model
+1322.7,134.83,seat B,seat,chord crushing across the grain at the seat,SEATBSPL,,3-D frame model
+1346.8,137.28,span girder +y bottom chord panel 11,bottom chord,chord ply tension at a butt splice,SPRBC10,span,3-D frame model
+1485.1,151.38,span girder +y diagonal 19 (x=102),diagonal,web stick buckling (weak axis),SPRW18,span,3-D frame model
+1522.6,155.21,span girder -y diagonal 19 (x=102),diagonal,web stick buckling (weak axis),SPLW18,span,3-D frame model
+1607.9,163.91,span girder -y bottom chord panel 9,bottom chord,chord ply tension at a butt splice,SPLBC8,span,3-D frame model
+1769.7,180.4,span girder -y top chord panel 10,top chord,top chord crushing / in-plane buckling,SPLTC9,span,3-D frame model
+1865.1,190.12,span girder +y top chord panel 10,top chord,top chord crushing / in-plane buckling,SPRTC9,span,3-D frame model
+1884.1,192.06,span girder +y bottom chord panel 9,bottom chord,chord ply tension at a butt splice,SPRBC8,span,3-D frame model
+1938.7,197.63,span girder -y top chord panel 9,top chord,top chord crushing / in-plane buckling,SPLTC8,span,3-D frame model
+2147.7,218.93,span girder +y top chord panel 9,top chord,top chord crushing / in-plane buckling,SPRTC8,span,3-D frame model
+2577.0,262.69,span girder -y top chord panel 11,top chord,top chord crushing / in-plane buckling,SPLTC10,span,3-D frame model
+2616.3,266.7,span girder -y bottom chord panel 12,bottom chord,chord ply tension at a butt splice,SPLBC11,span,3-D frame model
+2671.2,272.29,span girder +y top chord panel 11,top chord,top chord crushing / in-plane buckling,SPRTC10,span,3-D frame model
+2691.3,274.34,span girder +y bottom chord panel 12,bottom chord,chord ply tension at a butt splice,SPRBC11,span,3-D frame model
+3394.9,346.06,span girder -y top chord panel 8,top chord,top chord crushing / in-plane buckling,SPLTC7,span,3-D frame model
+3517.1,358.53,span girder -y diagonal 20 (x=126),diagonal,web stick buckling (weak axis),SPLW19,span,3-D frame model
+3733.0,380.53,span girder +y diagonal 20 (x=126),diagonal,web stick buckling (weak axis),SPRW19,span,3-D frame model
+4206.9,428.84,span sway frame x=40,sway string,knotted string tension,SWSPL80,span,3-D frame model
+4244.2,432.64,span girder -y bottom chord panel 8,bottom chord,chord ply tension at a butt splice,SPLBC7,span,3-D frame model
+4481.9,456.87,span girder +y top chord panel 8,top chord,top chord crushing / in-plane buckling,SPRTC7,span,3-D frame model
+7220.7,736.06,span girder +y bottom chord panel 8,bottom chord,chord ply tension at a butt splice,SPRBC7,span,3-D frame model
+7757.1,790.74,span bottom bracing panel 8,bottom X string,knotted string tension,BXSPL71,span,3-D frame model
+7757.1,790.74,span bottom bracing panel 7,bottom X string,knotted string tension,BXSPL61,span,3-D frame model
+7850.0,800.2,span girder -y top chord panel 12,top chord,top chord crushing / in-plane buckling,SPLTC11,span,3-D frame model
+7881.2,803.38,span girder +y top chord panel 12,top chord,top chord crushing / in-plane buckling,SPRTC11,span,3-D frame model
+8736.6,890.58,span bottom bracing panel 10,bottom X string,knotted string tension,BXSPL90,span,3-D frame model
+8736.6,890.58,span bottom bracing panel 9,bottom X string,knotted string tension,BXSPL80,span,3-D frame model
+8964.7,913.83,span sway frame x=-59,sway string,knotted string tension,SWSPL61,span,3-D frame model
+11327.8,1154.72,span girder -y diagonal 14 (x=-22),diagonal,hot-glue lap joint shear at web end,SPLW13,span,3-D frame model
+11649.9,1187.55,span bottom bracing panel 11,bottom X string,knotted string tension,BXSPL100,span,3-D frame model
+11649.9,1187.55,span bottom bracing panel 12,bottom X string,knotted string tension,BXSPL110,span,3-D frame model
+11913.6,1214.43,span bottom strut x=40,bottom strut,skewer buckling,BSSPL8,span,3-D frame model
+11931.3,1216.23,span sway frame x=237,sway string,knotted string tension,SWSPL121,span,3-D frame model
+22498.7,2293.44,span bottom strut x=-59,bottom strut,skewer buckling,BSSPL6,span,3-D frame model
+22498.7,2293.44,span bottom strut x=-9,bottom strut,skewer buckling,BSSPL7,span,3-D frame model
+25327.9,2581.85,span bottom strut x=89,bottom strut,skewer buckling,BSSPL9,span,3-D frame model
+25327.9,2581.85,span bottom strut x=139,bottom strut,skewer buckling,BSSPL10,span,3-D frame model
+32215.4,3283.94,span girder +y top chord panel 7,top chord,chord ply tension at a butt splice,SPRTC6,span,3-D frame model
+33605.8,3425.67,span girder +y diagonal 14 (x=-22),diagonal,web stick buckling (weak axis),SPRW13,span,3-D frame model
+33777.1,3443.13,span bottom strut x=237,bottom strut,skewer buckling,BSSPL12,span,3-D frame model
+33777.1,3443.13,span bottom strut x=188,bottom strut,skewer buckling,BSSPL11,span,3-D frame model
+33855.3,3451.1,span girder -y diagonal 13 (x=-46),diagonal,web stick buckling (weak axis),SPLW12,span,3-D frame model
+35768.4,3646.11,span sway frame x=139,sway string,knotted string tension,SWSPL101,span,3-D frame model
+48984.8,4993.36,span girder -y top chord panel 7,top chord,top chord crushing / in-plane buckling,SPLTC6,span,3-D frame model
+62214.5,6341.95,span girder +y bottom chord panel 7,bottom chord,bottom chord lateral buckling between brace points,SPRBC6,span,3-D frame model
+68202.3,6952.32,span bottom bracing panel 5,bottom X string,knotted string tension,BXSPL41,span,3-D frame model
+68202.3,6952.32,span bottom bracing panel 6,bottom X string,knotted string tension,BXSPL51,span,3-D frame model
+96841.5,9871.71,span girder +y diagonal 13 (x=-46),diagonal,hot-glue lap joint shear at web end,SPRW12,span,3-D frame model
+96910.0,9878.69,span girder +y diagonal 11 (x=-96),diagonal,hot-glue lap joint shear at web end,SPRW10,span,3-D frame model
+98890.2,10080.55,span girder -y bottom chord panel 7,bottom chord,chord ply tension at a butt splice,SPLBC6,span,3-D frame model
+100636.5,10258.56,span girder -y diagonal 10 (x=-120),diagonal,hot-glue lap joint shear at web end,SPLW9,span,3-D frame model
+104344.0,10636.5,span girder +y top chord panel 6,top chord,chord ply tension at a butt splice,SPRTC5,span,3-D frame model
+113331.4,11552.64,span sway frame x=-157,sway string,knotted string tension,SWSPL41,span,3-D frame model
+142174.8,14492.85,span girder -y bottom chord panel 6,bottom chord,chord ply tension at a butt splice,SPLBC5,span,3-D frame model
+155616.0,15863.0,span girder +y top chord panel 5,top chord,chord ply tension at a butt splice,SPRTC4,span,3-D frame model
+160259.3,16336.32,span girder -y top chord panel 6,top chord,top chord crushing / in-plane buckling,SPLTC5,span,3-D frame model
+170858.3,17416.74,span girder +y bottom chord panel 6,bottom chord,bottom chord lateral buckling between brace points,SPRBC5,span,3-D frame model
+177748.1,18119.07,span bottom bracing panel 3,bottom X string,knotted string tension,BXSPL21,span,3-D frame model
+177748.1,18119.07,span bottom bracing panel 4,bottom X string,knotted string tension,BXSPL31,span,3-D frame model
+197721.3,20155.07,span bottom strut x=-157,bottom strut,skewer buckling,BSSPL4,span,3-D frame model
+197721.3,20155.07,span bottom strut x=-108,bottom strut,skewer buckling,BSSPL5,span,3-D frame model
+225637.6,23000.77,span bottom bracing panel 2,bottom X string,knotted string tension,BXSPL11,span,3-D frame model
+239043.1,24367.28,span girder -y top chord panel 5,top chord,top chord crushing / in-plane buckling,SPLTC4,span,3-D frame model
+248032.4,25283.63,span sway frame x=-330,sway string,knotted string tension,SWSPL01,span,3-D frame model
+248454.0,25326.6,span girder +y diagonal 9 (x=-145),diagonal,hot-glue lap joint shear at web end,SPRW8,span,3-D frame model
+248629.4,25344.49,span girder +y diagonal 7 (x=-194),diagonal,hot-glue lap joint shear at web end,SPRW6,span,3-D frame model
+253357.0,25826.4,span girder -y bottom chord panel 5,bottom chord,chord ply tension at a butt splice,SPLBC4,span,3-D frame model
+266007.0,27115.91,span girder +y top chord panel 4,top chord,chord ply tension at a butt splice,SPRTC3,span,3-D frame model
+266434.8,27159.51,span girder +y bottom chord panel 5,bottom chord,bottom chord lateral buckling between brace points,SPRBC4,span,3-D frame model
+285983.0,29152.19,span bottom bracing panel 1,bottom X string,knotted string tension,BXSPL01,span,3-D frame model
+291618.0,29726.61,span girder +y diagonal 12 (x=-71),diagonal,web stick buckling (weak axis),SPRW11,span,3-D frame model
+292341.2,29800.32,span girder +y diagonal 10 (x=-120),diagonal,web stick buckling (weak axis),SPRW9,span,3-D frame model
+300955.2,30678.41,span girder -y diagonal 9 (x=-145),diagonal,web stick buckling (weak axis),SPLW8,span,3-D frame model
+318778.2,32495.23,span girder +y diagonal 3 (x=-293),diagonal,hot-glue lap joint shear at web end,SPRW2,span,3-D frame model
+342600.3,34923.57,span girder +y diagonal 5 (x=-244),diagonal,hot-glue lap joint shear at web end,SPRW4,span,3-D frame model
+360390.8,36737.09,span girder -y bottom chord panel 4,bottom chord,chord ply tension at a butt splice,SPLBC3,span,3-D frame model
+393758.0,40138.44,span girder +y top chord panel 3,top chord,chord ply tension at a butt splice,SPRTC2,span,3-D frame model
+409643.7,41757.77,span girder -y top chord panel 4,top chord,top chord crushing / in-plane buckling,SPLTC3,span,3-D frame model
+435057.2,44348.34,span girder +y bottom chord panel 4,bottom chord,bottom chord lateral buckling between brace points,SPRBC3,span,3-D frame model
+487138.2,49657.31,span bottom strut x=-256,bottom strut,skewer buckling,BSSPL2,span,3-D frame model
+515285.1,52526.52,span bottom strut x=-207,bottom strut,skewer buckling,BSSPL3,span,3-D frame model
+602939.7,61461.74,span girder -y top chord panel 3,top chord,top chord crushing / in-plane buckling,SPLTC2,span,3-D frame model
+626378.5,63851.02,span girder -y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,SPLBC2,span,3-D frame model
+654072.0,66674.0,span bottom strut x=-305,bottom strut,skewer buckling,BSSPL1,span,3-D frame model
+654072.0,66674.0,span bottom strut x=-330,bottom strut,skewer buckling,BSSPL0,span,3-D frame model
+671635.6,68464.39,span girder +y bottom chord panel 3,bottom chord,bottom chord lateral buckling between brace points,SPRBC2,span,3-D frame model
+674225.0,68728.34,span sway frame x=-256,sway string,knotted string tension,SWSPL21,span,3-D frame model
+709281.7,72301.91,span girder +y top chord panel 2,top chord,chord ply tension at a butt splice,SPRTC1,span,3-D frame model
+747461.7,76193.85,span girder +y diagonal 8 (x=-170),diagonal,web stick buckling (weak axis),SPRW7,span,3-D frame model
+756883.6,77154.29,span girder +y diagonal 6 (x=-219),diagonal,web stick buckling (weak axis),SPRW5,span,3-D frame model
+956029.8,97454.62,span girder +y diagonal 4 (x=-268),diagonal,web stick buckling (weak axis),SPRW3,span,3-D frame model
+980329.8,99931.69,span girder +y diagonal 2 (x=-318),diagonal,web stick buckling (weak axis),SPRW1,span,3-D frame model
+1007911.2,102743.24,span girder -y diagonal 3 (x=-293),diagonal,web stick buckling (weak axis),SPLW2,span,3-D frame model
+1083141.1,110411.94,span girder -y top chord panel 2,top chord,top chord crushing / in-plane buckling,SPLTC1,span,3-D frame model
+2119633.0,216068.6,span girder +y top chord panel 1,top chord,chord ply tension at a butt splice,SPRTC0,span,3-D frame model
+6359379.1,648254.75,span girder +y bottom chord panel 1,bottom chord,bottom chord lateral buckling between brace points,SPRBC0,span,3-D frame model
+505076961032.5,51485928749.49,span bottom bracing panel 13,bottom X string,knotted string tension,BXSPL121,span,3-D frame model
+998337852341.2,101767365172.4,span girder -y diagonal 7 (x=-194),diagonal,hot-glue lap joint shear at web end,SPLW6,span,3-D frame model
+998982098939.5,101833037608.51,span girder -y diagonal 5 (x=-244),diagonal,hot-glue lap joint shear at web end,SPLW4,span,3-D frame model
+999303204001.8,101865770030.76,span girder -y diagonal 8 (x=-170),diagonal,web stick buckling (weak axis),SPLW7,span,3-D frame model
+999517952920.7,101887660848.19,span girder -y diagonal 6 (x=-219),diagonal,web stick buckling (weak axis),SPLW5,span,3-D frame model
+999559743023.1,101891920797.47,span girder -y diagonal 4 (x=-268),diagonal,web stick buckling (weak axis),SPLW3,span,3-D frame model
+999854916175.8,101922009803.85,span girder -y diagonal 12 (x=-71),diagonal,web stick buckling (weak axis),SPLW11,span,3-D frame model
+999928764061.5,101929537620.94,span girder +y post 1 (x=-330),post,hot-glue lap joint shear at web end,SPRW0,span,3-D frame model
+999992988679.1,101936084472.9,span girder -y diagonal 11 (x=-96),diagonal,hot-glue lap joint shear at web end,SPLW10,span,3-D frame model

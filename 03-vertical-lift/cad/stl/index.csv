@@ -1,0 +1,34 @@
+pid,file,kind,printable,qty,description
+W05,W05_top_chord_ply.stl,wood,no,8,Top chord ply
+W06,W06_top_chord_ply.stl,wood,no,2,Top chord ply
+W07,W07_top_chord_ply.stl,wood,no,2,Top chord ply
+W08,W08_top_chord_ply.stl,wood,no,2,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,8,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W14,W14_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W09,W09_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W11,W11_web_diagonal_outer_face.stl,wood,no,10,Web diagonal (outer face)
+W10,W10_web_diagonal_inner_face.stl,wood,no,10,Web diagonal (inner face)
+W12,W12_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W13,W13_web_post_inner_face.stl,wood,no,2,Web post (inner face)
+W15,W15_deck_plank_half_stick.stl,wood,no,28,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,6,Bottom lateral strut (skewer)
+P09,P09_bearing_pedestal_seat.stl,pla,yes,2,Bearing pedestal (seat)
+P10,P10_tower_base.stl,pla,yes,4,Tower base
+S05,S05_tower_leg_skewer.stl,skewer,no,16,Tower leg (skewer)
+W16,W16_tower_face_brace.stl,wood,no,16,Tower face brace
+P11,P11_tower_cap_with_axle_bore.stl,pla,yes,4,Tower cap with axle bore
+S02,S02_overhead_axle_skewer.stl,skewer,no,1,Overhead axle (skewer)
+P04,P04_lift_pulley_30_mm.stl,pla,yes,4,Lift pulley 30 mm
+P08,P08_sync_pulley_16_mm.stl,pla,yes,2,Sync pulley 16 mm
+S03,S03_overhead_axle_skewer.stl,skewer,no,1,Overhead axle (skewer)
+P03,P03_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+P07,P07_ratchet_wheel.stl,pla,yes,1,Ratchet wheel
+P05,P05_pawl_lug_on_tower_cap.stl,pla,yes,1,Pawl lug (on tower cap)
+P06,P06_ratchet_pawl.stl,pla,yes,1,Ratchet pawl
+S04,S04_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P01,P01_rope_lug.stl,pla,yes,4,Rope lug
+P02,P02_counterweight_box_1_x_m10_nuts.stl,pla,yes,4,Counterweight box (1 x M10 nuts)
+H01,H01_m10_hex_nuts_ballast.stl,steel,no,4,M10 hex nuts (ballast)

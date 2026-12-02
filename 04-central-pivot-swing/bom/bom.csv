@@ -1,0 +1,37 @@
+Section,Part ID,Component,Description,Dimensions (mm),Material,Qty,Unit cost (CAD),Total cost (CAD),Supplier,Product link,Manufacturing / purchasing notes
+Purchased,B01,Craft sticks,"Birch popsicle sticks, 114 x 10 x 2 mm (incl. 10 % spare)",114 x 10 x 2,Birch,142,0.017,2.37,Dollarama / Michaels,,"Craft sticks 114x10x2 mm, 150-pack ~$2.50"
+Purchased,B02,Bamboo skewers,3 mm x 300 mm (incl. spare),300 x 3 dia,Bamboo,5,0.015,0.07,Dollarama / grocery,,"Bamboo skewers 3x300 mm, 100-pack ~$1.50"
+Purchased,B03,String,"#18 braided nylon mason line (m, incl. 20 % for knots)",1.2 dia,Nylon,6.6,0.105,0.69,Home Depot / Canadian Tire,,"#18 braided nylon mason line, 76 m ~$7.97"
+Purchased,B04,Hot-glue sticks,Mini 7 x 100 mm low-temp sticks (est. 16 g glue + 30 % waste),100 x 7 dia,EVA,7,0.133,0.93,Dollarama / Michaels,,"Mini hot-glue sticks 7x100 mm, 30-pack ~$4.00"
+Purchased,B05,PLA filament,"1.75 mm PLA for all printed parts (g, incl. 5 % purge/brim)",-,PLA,89.0,0.025,2.22,Amazon.ca / Creality / Elegoo,,"PLA filament 1.75 mm, 1 kg ~$25"
+Purchased,B07,Grease,Petroleum jelly on printed pivots / slides (smear),-,-,1,0.0,0.0,Pharmacy,,Shop stock; no cost counted
+Manufactured,W05,Top chord ply,chord,104.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),20,,,Made in shop,,Cut to 104.0 mm
+Manufactured,W06,Top chord ply,chord,96.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 96.0 mm
+Manufactured,W07,Top chord ply,chord,52.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 52.0 mm
+Manufactured,W08,Top chord ply,chord,44.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 44.0 mm
+Manufactured,W01,Bottom chord ply,chord,104.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),20,,,Made in shop,,Cut to 104.0 mm
+Manufactured,W02,Bottom chord ply,chord,96.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 96.0 mm
+Manufactured,W03,Bottom chord ply,chord,52.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 52.0 mm
+Manufactured,W04,Bottom chord ply,chord,44.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 44.0 mm
+Manufactured,W14,Web post (outer face),web,50.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 50.0 mm (angled ends: mark from 1:1 template)
+Manufactured,W09,Web diagonal (inner face),web,50.0 x 40.2 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 63.7 mm (angled ends: mark from 1:1 template)
+Manufactured,W11,Web diagonal (outer face),web,50.0 x 43.3 x 2.0,Birch craft stick (wood - NOT printed),22,,,Made in shop,,Cut to 65.4 mm (angled ends: mark from 1:1 template)
+Manufactured,W10,Web diagonal (inner face),web,50.0 x 43.3 x 2.0,Birch craft stick (wood - NOT printed),22,,,Made in shop,,Cut to 65.4 mm (angled ends: mark from 1:1 template)
+Manufactured,W12,Web diagonal (outer face),web,50.0 x 40.2 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 63.7 mm (angled ends: mark from 1:1 template)
+Manufactured,W13,Web post (inner face),web,50.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),2,,,Made in shop,,Cut to 50.0 mm (angled ends: mark from 1:1 template)
+Manufactured,W15,Deck plank (half stick),deck,57.0 x 10.0 x 2.0,Birch craft stick (wood - NOT printed),61,,,Made in shop,,Half stick: cut a craft stick in the middle
+Manufactured,S01,Bottom lateral strut (skewer),brace,56 x 3 dia,Bamboo skewer (NOT printed),10,,,Made in shop,,Cut to 56 mm
+Manufactured,R01,Bottom X-bracing string,brace,3223 long (total),Nylon string,1,,,Made in shop,,Total 3.22 m incl. 40 mm per knot; tie with a clove hitch + glue dab
+Manufactured,R02,Sway-frame string,brace,2136 long (total),Nylon string,1,,,Made in shop,,Total 2.14 m incl. 40 mm per knot; tie with a clove hitch + glue dab
+Manufactured,P06,Bearing pedestal (seat),support,70.0 x 26.0 x 24.0,PLA (3D printed),2,,,Made in shop,,"0.2 mm layers, 3 walls, 25 % infill, top face down (flat on bed), supports: none; ~16.0 g each, ~93 min each"
+Manufactured,P05,Turntable fixed race,mechanism,62.0 x 62.0 x 12.0,PLA (3D printed),1,,,Made in shop,,"0.2 mm layers, 3 walls, 25 % infill, flange down, supports: none; ~15.2 g each, ~89 min each"
+Manufactured,P01,Turntable ring gear 48T + saddle,mechanism,75.0 x 75.0 x 11.0,PLA (3D printed),1,,,Made in shop,,"0.2 mm layers, 3 walls, 35 % infill, gear face down, supports: none; ~26.5 g each, ~151 min each"
+Manufactured,S03,King pin (skewer),mechanism,22 x 3 dia,Bamboo skewer (NOT printed),1,,,Made in shop,,Cut to 22 mm
+Manufactured,P04,Pinion shaft stand,mechanism,18.0 x 18.0 x 11.0,PLA (3D printed),1,,,Made in shop,,"0.2 mm layers, 3 walls, 25 % infill, base flat, supports: none; ~1.6 g each, ~15 min each"
+Manufactured,P03,Pinion 12T m1.5,mechanism,21.0 x 21.0 x 5.0,PLA (3D printed),1,,,Made in shop,,"0.2 mm layers, 3 walls, 50 % infill, flat (axis vertical), supports: none; ~1.4 g each, ~14 min each"
+Manufactured,S02,Vertical crank shaft,mechanism,100 x 3 dia,Bamboo skewer (NOT printed),1,,,Made in shop,,Cut to 100 mm
+Manufactured,P02,Crank 30 mm,mechanism,41.0 x 26.0 x 12.0,PLA (3D printed),1,,,Made in shop,,"0.2 mm layers, 3 walls, 60 % infill, arm flat, peg up, supports: none; ~3.0 g each, ~22 min each"
+Manufactured,P07,Lock bolt guide (fixed),lock,20.0 x 10.0 x 10.0,PLA (3D printed),2,,,Made in shop,,"0.2 mm layers, 3 walls, 25 % infill, base flat, supports: none (bore is horizontal 3.4 mm); ~1.6 g each, ~15 min each"
+Manufactured,P08,Lock bolt guide (on leaf),lock,10.0 x 10.0 x 10.0,PLA (3D printed),2,,,Made in shop,,"0.2 mm layers, 3 walls, 25 % infill, base flat, supports: none (bore is horizontal 3.4 mm); ~0.9 g each, ~11 min each"
+Manufactured,S04,Lock bolt (skewer),lock,28 x 3 dia,Bamboo skewer (NOT printed),2,,,Made in shop,,Cut to 28 mm
+Total,,,,,,,,6.28,,,

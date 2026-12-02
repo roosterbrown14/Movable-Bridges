@@ -1,0 +1,84 @@
+P_fail,P_fail_kg,location,member,mode,element,group,source
+396.9,40.46,leaf girder -y diagonal 5 (x=48),diagonal,hot-glue lap joint shear at web end,LFLW4,leaf,3-D frame model
+397.5,40.52,leaf girder +y diagonal 14 (x=251),diagonal,hot-glue lap joint shear at web end,LFRW13,leaf,3-D frame model
+397.8,40.55,leaf girder +y diagonal 12 (x=206),diagonal,hot-glue lap joint shear at web end,LFRW11,leaf,3-D frame model
+405.4,41.33,trunnion stub (-y),trunnion,skewer pin shear,TRz-1,,3-D frame model
+411.0,41.89,leaf girder -y diagonal 12 (x=206),diagonal,hot-glue lap joint shear at web end,LFLW11,leaf,3-D frame model
+415.4,42.34,leaf girder +y diagonal 5 (x=48),diagonal,hot-glue lap joint shear at web end,LFRW4,leaf,3-D frame model
+417.3,42.54,leaf girder -y diagonal 14 (x=251),diagonal,hot-glue lap joint shear at web end,LFLW13,leaf,3-D frame model
+431.3,43.97,trunnion stub (+y),trunnion,skewer pin shear,TRz+1,,3-D frame model
+478.9,48.82,deck planks under the loading block,deck plank,plank bending across the girders,deck_planks,,hand calculation (simply supported plank)
+695.9,70.94,leaf girder +y diagonal 10 (x=160),diagonal,hot-glue lap joint shear at web end,LFRW9,leaf,3-D frame model
+709.7,72.34,leaf girder -y diagonal 10 (x=160),diagonal,hot-glue lap joint shear at web end,LFLW9,leaf,3-D frame model
+731.2,74.53,leaf girder -y diagonal 3 (x=2),diagonal,hot-glue lap joint shear at web end,LFLW2,leaf,3-D frame model
+743.2,75.76,leaf girder +y diagonal 7 (x=93),diagonal,hot-glue lap joint shear at web end,LFRW6,leaf,3-D frame model
+757.0,77.17,leaf girder -y diagonal 7 (x=93),diagonal,hot-glue lap joint shear at web end,LFLW6,leaf,3-D frame model
+820.3,83.62,leaf girder +y diagonal 3 (x=2),diagonal,hot-glue lap joint shear at web end,LFRW2,leaf,3-D frame model
+1107.2,112.87,leaf girder -y bottom chord panel 4,bottom chord,chord ply tension at a butt splice,LFLBC3,leaf,3-D frame model
+1126.4,114.82,leaf girder +y bottom chord panel 4,bottom chord,chord ply tension at a butt splice,LFRBC3,leaf,3-D frame model
+1130.1,115.2,leaf girder -y diagonal 4 (x=25),diagonal,web stick buckling (weak axis),LFLW3,leaf,3-D frame model
+1175.9,119.86,leaf girder +y post 15 (x=262),post,web stick buckling (weak axis),LFRW14,leaf,3-D frame model
+1180.2,120.3,leaf girder +y diagonal 6 (x=70),diagonal,web stick buckling (weak axis),LFRW5,leaf,3-D frame model
+1191.7,121.47,leaf girder -y diagonal 6 (x=70),diagonal,web stick buckling (weak axis),LFLW5,leaf,3-D frame model
+1194.1,121.72,leaf girder +y diagonal 13 (x=228),diagonal,web stick buckling (weak axis),LFRW12,leaf,3-D frame model
+1194.3,121.75,leaf girder +y diagonal 11 (x=183),diagonal,web stick buckling (weak axis),LFRW10,leaf,3-D frame model
+1233.6,125.75,leaf girder -y diagonal 13 (x=228),diagonal,web stick buckling (weak axis),LFLW12,leaf,3-D frame model
+1233.8,125.77,leaf girder -y diagonal 11 (x=183),diagonal,web stick buckling (weak axis),LFLW10,leaf,3-D frame model
+1246.9,127.1,leaf girder +y diagonal 4 (x=25),diagonal,web stick buckling (weak axis),LFRW3,leaf,3-D frame model
+1253.2,127.75,leaf girder -y post 15 (x=262),post,web stick buckling (weak axis),LFLW14,leaf,3-D frame model
+1254.2,127.85,nose seat on pedestal B,seat,chord crushing across the grain at the seat,SEAT+1,,3-D frame model
+1336.8,136.27,nose seat on pedestal B,seat,chord crushing across the grain at the seat,SEAT-1,,3-D frame model
+1370.6,139.72,leaf girder -y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,LFLBC2,leaf,3-D frame model
+1432.9,146.06,leaf girder +y bottom chord panel 5,bottom chord,chord ply tension at a butt splice,LFRBC4,leaf,3-D frame model
+1446.1,147.41,leaf girder -y bottom chord panel 5,bottom chord,chord ply tension at a butt splice,LFLBC4,leaf,3-D frame model
+1459.6,148.78,leaf girder +y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,LFRBC2,leaf,3-D frame model
+1545.6,157.55,trunnion hub plate (-y),trunnion hub,hub plate glue shear,HUB-1LFLB0,leaf,3-D frame model
+1545.6,157.55,trunnion hub plate (-y),trunnion hub,hub plate glue shear,HUB-1LFLB1,leaf,3-D frame model
+1675.8,170.83,trunnion hub plate (+y),trunnion hub,hub plate glue shear,HUB+1LFRB1,leaf,3-D frame model
+1675.8,170.83,trunnion hub plate (+y),trunnion hub,hub plate glue shear,HUB+1LFRB0,leaf,3-D frame model
+1823.9,185.92,leaf girder -y top chord panel 4,top chord,top chord crushing / in-plane buckling,LFLTC3,leaf,3-D frame model
+1875.8,191.21,leaf girder -y top chord panel 5,top chord,top chord crushing / in-plane buckling,LFLTC4,leaf,3-D frame model
+1877.6,191.4,leaf girder +y top chord panel 5,top chord,top chord crushing / in-plane buckling,LFRTC4,leaf,3-D frame model
+1892.7,192.94,leaf girder +y top chord panel 4,top chord,top chord crushing / in-plane buckling,LFRTC3,leaf,3-D frame model
+2053.4,209.32,leaf girder -y diagonal 9 (x=138),diagonal,web stick buckling (weak axis),LFLW8,leaf,3-D frame model
+2088.4,212.88,leaf girder +y diagonal 9 (x=138),diagonal,web stick buckling (weak axis),LFRW8,leaf,3-D frame model
+2230.5,227.37,leaf girder +y diagonal 8 (x=115),diagonal,web stick buckling (weak axis),LFRW7,leaf,3-D frame model
+2251.5,229.51,leaf girder -y diagonal 2 (x=-20),diagonal,web stick buckling (weak axis),LFLW1,leaf,3-D frame model
+2271.9,231.59,leaf girder -y diagonal 8 (x=115),diagonal,web stick buckling (weak axis),LFLW7,leaf,3-D frame model
+2527.6,257.65,leaf girder +y diagonal 2 (x=-20),diagonal,web stick buckling (weak axis),LFRW1,leaf,3-D frame model
+2626.1,267.7,leaf girder -y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,LFLBC1,leaf,3-D frame model
+2656.9,270.83,leaf girder -y top chord panel 3,top chord,top chord crushing / in-plane buckling,LFLTC2,leaf,3-D frame model
+2852.4,290.77,leaf girder +y top chord panel 6,top chord,top chord crushing / in-plane buckling,LFRTC5,leaf,3-D frame model
+2866.1,292.17,leaf girder +y bottom chord panel 6,bottom chord,chord ply tension at a butt splice,LFRBC5,leaf,3-D frame model
+2886.1,294.2,leaf girder -y top chord panel 6,top chord,top chord crushing / in-plane buckling,LFLTC5,leaf,3-D frame model
+2915.5,297.2,leaf girder -y bottom chord panel 6,bottom chord,chord ply tension at a butt splice,LFLBC5,leaf,3-D frame model
+2967.0,302.44,leaf girder +y top chord panel 3,top chord,top chord crushing / in-plane buckling,LFRTC2,leaf,3-D frame model
+3063.0,312.23,leaf girder +y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,LFRBC1,leaf,3-D frame model
+5238.6,534.01,leaf sway frame x=59,sway string,knotted string tension,SWLFL20,leaf,3-D frame model
+7751.4,790.15,leaf girder -y top chord panel 2,top chord,top chord crushing / in-plane buckling,LFLTC1,leaf,3-D frame model
+7924.8,807.83,leaf bottom bracing panel 4,bottom X string,knotted string tension,BXLFL30,leaf,3-D frame model
+7924.8,807.83,leaf bottom bracing panel 3,bottom X string,knotted string tension,BXLFL20,leaf,3-D frame model
+8470.7,863.48,leaf girder +y top chord panel 7,top chord,top chord crushing / in-plane buckling,LFRTC6,leaf,3-D frame model
+8750.8,892.03,leaf girder -y top chord panel 7,top chord,top chord crushing / in-plane buckling,LFLTC6,leaf,3-D frame model
+9193.8,937.19,leaf girder +y top chord panel 2,top chord,top chord crushing / in-plane buckling,LFRTC1,leaf,3-D frame model
+13633.1,1389.72,leaf sway frame x=149,sway string,knotted string tension,SWLFL41,leaf,3-D frame model
+14669.9,1495.4,leaf bottom strut x=59,bottom strut,skewer buckling,BSLFL2,leaf,3-D frame model
+15702.8,1600.69,leaf sway frame x=-31,sway string,knotted string tension,SWLFL01,leaf,3-D frame model
+15828.9,1613.55,leaf bottom bracing panel 2,bottom X string,knotted string tension,BXLFL11,leaf,3-D frame model
+15828.9,1613.55,leaf bottom bracing panel 1,bottom X string,knotted string tension,BXLFL01,leaf,3-D frame model
+16527.5,1684.76,leaf girder -y bottom chord panel 1,bottom chord,bottom chord lateral buckling between brace points,LFLBC0,leaf,3-D frame model
+16643.1,1696.55,leaf girder +y bottom chord panel 1,bottom chord,bottom chord lateral buckling between brace points,LFRBC0,leaf,3-D frame model
+18571.6,1893.13,leaf sway frame x=239,sway string,knotted string tension,SWLFL61,leaf,3-D frame model
+18720.8,1908.34,leaf bottom bracing panel 5,bottom X string,knotted string tension,BXLFL40,leaf,3-D frame model
+18720.8,1908.34,leaf bottom bracing panel 6,bottom X string,knotted string tension,BXLFL50,leaf,3-D frame model
+22014.7,2244.11,leaf bottom strut x=104,bottom strut,skewer buckling,BSLFL3,leaf,3-D frame model
+22014.7,2244.11,leaf bottom strut x=149,bottom strut,skewer buckling,BSLFL4,leaf,3-D frame model
+38919.6,3967.34,trunnion hub plate (+y),trunnion hub,hub plate glue shear,HUB+1LFRT1,leaf,3-D frame model
+43971.4,4482.31,leaf bottom strut x=14,bottom strut,skewer buckling,BSLFL1,leaf,3-D frame model
+43971.4,4482.31,leaf bottom strut x=-31,bottom strut,skewer buckling,BSLFL0,leaf,3-D frame model
+52006.1,5301.34,leaf bottom strut x=239,bottom strut,skewer buckling,BSLFL6,leaf,3-D frame model
+52006.1,5301.34,leaf bottom strut x=194,bottom strut,skewer buckling,BSLFL5,leaf,3-D frame model
+87083.4,8877.01,trunnion hub plate (-y),trunnion hub,hub plate glue shear,HUB-1LFLT1,leaf,3-D frame model
+2397513302.1,244394832.02,leaf girder +y top chord panel 1,top chord,chord ply tension at a butt splice,LFRTC0,leaf,3-D frame model
+2397934474.8,244437765.01,leaf girder -y top chord panel 1,top chord,chord ply tension at a butt splice,LFLTC0,leaf,3-D frame model
+527356517633.6,53757035436.65,leaf bottom bracing panel 7,bottom X string,knotted string tension,BXLFL61,leaf,3-D frame model

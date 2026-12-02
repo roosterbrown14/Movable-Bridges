@@ -1,0 +1,146 @@
+element,member,location,axial_force_N(+tension),utilisation_at_working_load,active
+S1LTC0,top chord,segment 1 girder -y top chord panel 1,-10.63,0.009,True
+S1LTC1,top chord,segment 1 girder -y top chord panel 2,-31.74,0.026,True
+S1LBC0,bottom chord,segment 1 girder -y bottom chord panel 1,0.0,0.0,True
+S1LBC1,bottom chord,segment 1 girder -y bottom chord panel 2,20.94,0.026,True
+S1LBC2,bottom chord,segment 1 girder -y bottom chord panel 3,39.45,0.049,True
+S1LW0,post,segment 1 girder -y post 1 (x=-10),-16.22,0.054,True
+S1LW1,diagonal,segment 1 girder -y diagonal 2 (x=3),19.2,0.162,True
+S1LW2,diagonal,segment 1 girder -y diagonal 3 (x=28),-19.17,0.054,True
+S1LW3,diagonal,segment 1 girder -y diagonal 4 (x=54),16.65,0.14,True
+S1LW4,diagonal,segment 1 girder -y diagonal 5 (x=79),-16.61,0.047,True
+S1LW5,diagonal,segment 1 girder -y diagonal 6 (x=92),-1.48,0.005,True
+S1RTC0,top chord,segment 1 girder +y top chord panel 1,-8.89,0.007,True
+S1RTC1,top chord,segment 1 girder +y top chord panel 2,-27.84,0.023,True
+S1RBC0,bottom chord,segment 1 girder +y bottom chord panel 1,-0.32,0.0,True
+S1RBC1,bottom chord,segment 1 girder +y bottom chord panel 2,17.45,0.022,True
+S1RBC2,bottom chord,segment 1 girder +y bottom chord panel 3,35.37,0.044,True
+S1RW0,post,segment 1 girder +y post 1 (x=-10),-14.98,0.05,True
+S1RW1,diagonal,segment 1 girder +y diagonal 2 (x=3),17.14,0.145,True
+S1RW2,diagonal,segment 1 girder +y diagonal 3 (x=28),-17.11,0.048,True
+S1RW3,diagonal,segment 1 girder +y diagonal 4 (x=54),16.96,0.143,True
+S1RW4,diagonal,segment 1 girder +y diagonal 5 (x=79),-16.93,0.048,True
+S1RW5,diagonal,segment 1 girder +y diagonal 6 (x=92),-1.98,0.007,True
+DKTS1L0,deck tie,segment 1 deck at x=-10,-0.3,0.0,True
+DKTS1L1,deck tie,segment 1 deck at x=41,-1.21,0.0,True
+DKTS1L2,deck tie,segment 1 deck at x=92,-0.48,0.0,True
+DKDS1L0,deck diaphragm,,0.43,0.0,True
+DKES1L0,deck diaphragm,,-0.45,0.0,True
+DKDS1L1,deck diaphragm,,-1.35,0.0,True
+DKES1L1,deck diaphragm,,1.32,0.0,True
+BSS1L0,bottom strut,segment 1 bottom strut x=-10,-0.61,0.002,True
+BSS1L1,bottom strut,segment 1 bottom strut x=16,-0.61,0.002,True
+BSS1L2,bottom strut,segment 1 bottom strut x=66,-0.61,0.002,True
+BSS1L3,bottom strut,segment 1 bottom strut x=91,-2.46,0.01,True
+BXS1L00,bottom X string,segment 1 bottom bracing panel 1,-0.0,0.0,False
+BXS1L01,bottom X string,segment 1 bottom bracing panel 1,0.69,0.006,True
+BXS1L10,bottom X string,segment 1 bottom bracing panel 2,-0.0,0.0,False
+BXS1L11,bottom X string,segment 1 bottom bracing panel 2,0.88,0.007,True
+BXS1L20,bottom X string,segment 1 bottom bracing panel 3,-0.0,0.0,False
+BXS1L21,bottom X string,segment 1 bottom bracing panel 3,0.68,0.006,True
+SWS1L00,sway string,segment 1 sway frame x=-10,-0.0,0.0,False
+SWS1L01,sway string,segment 1 sway frame x=-10,0.79,0.007,True
+SWS1L20,sway string,segment 1 sway frame x=66,-0.0,0.0,False
+SWS1L21,sway string,segment 1 sway frame x=66,-0.0,0.0,False
+SWS1L30,sway string,segment 1 sway frame x=91,4.04,0.034,True
+SWS1L31,sway string,segment 1 sway frame x=91,2.38,0.02,True
+S2LTC0,top chord,segment 2 girder -y top chord panel 1,-41.15,0.034,True
+S2LTC1,top chord,segment 2 girder -y top chord panel 2,-40.1,0.033,True
+S2LBC0,bottom chord,segment 2 girder -y bottom chord panel 1,39.7,0.05,True
+S2LBC1,bottom chord,segment 2 girder -y bottom chord panel 2,42.48,0.053,True
+S2LBC2,bottom chord,segment 2 girder -y bottom chord panel 3,37.7,0.047,True
+S2LW0,diagonal,segment 2 girder -y diagonal 1 (x=92),0.02,0.0,True
+S2LW1,diagonal,segment 2 girder -y diagonal 2 (x=103),2.97,0.026,True
+S2LW2,diagonal,segment 2 girder -y diagonal 3 (x=126),-2.95,0.009,True
+S2LW3,diagonal,segment 2 girder -y diagonal 4 (x=149),-4.83,0.014,True
+S2LW4,diagonal,segment 2 girder -y diagonal 5 (x=172),4.71,0.041,True
+S2LW5,diagonal,segment 2 girder -y diagonal 6 (x=184),-5.49,0.018,True
+S2RTC0,top chord,segment 2 girder +y top chord panel 1,-39.14,0.033,True
+S2RTC1,top chord,segment 2 girder +y top chord panel 2,-37.75,0.031,True
+S2RBC0,bottom chord,segment 2 girder +y bottom chord panel 1,37.92,0.047,True
+S2RBC1,bottom chord,segment 2 girder +y bottom chord panel 2,40.3,0.05,True
+S2RBC2,bottom chord,segment 2 girder +y bottom chord panel 3,35.04,0.044,True
+S2RW0,diagonal,segment 2 girder +y diagonal 1 (x=92),-0.09,0.0,True
+S2RW1,diagonal,segment 2 girder +y diagonal 2 (x=103),2.37,0.021,True
+S2RW2,diagonal,segment 2 girder +y diagonal 3 (x=126),-2.35,0.007,True
+S2RW3,diagonal,segment 2 girder +y diagonal 4 (x=149),-5.43,0.016,True
+S2RW4,diagonal,segment 2 girder +y diagonal 5 (x=172),5.47,0.048,True
+S2RW5,diagonal,segment 2 girder +y diagonal 6 (x=184),-6.26,0.021,True
+DKTS2L0,deck tie,segment 2 deck at x=92,-0.48,0.0,True
+DKTS2L1,deck tie,segment 2 deck at x=138,0.03,0.0,True
+DKTS2L2,deck tie,segment 2 deck at x=183,-0.08,0.0,True
+DKDS2L0,deck diaphragm,,-0.11,0.0,True
+DKES2L0,deck diaphragm,,0.07,0.0,True
+DKDS2L1,deck diaphragm,,-0.11,0.0,True
+DKES2L1,deck diaphragm,,0.07,0.0,True
+BSS2L0,bottom strut,segment 2 bottom strut x=93,-0.13,0.001,True
+BSS2L1,bottom strut,segment 2 bottom strut x=115,-0.15,0.001,True
+BSS2L2,bottom strut,segment 2 bottom strut x=160,-0.2,0.001,True
+BSS2L3,bottom strut,segment 2 bottom strut x=184,-1.01,0.004,True
+BXS2L00,bottom X string,segment 2 bottom bracing panel 1,0.15,0.001,True
+BXS2L01,bottom X string,segment 2 bottom bracing panel 1,-0.0,0.0,False
+BXS2L10,bottom X string,segment 2 bottom bracing panel 2,0.21,0.002,True
+BXS2L11,bottom X string,segment 2 bottom bracing panel 2,0.03,0.0,True
+BXS2L20,bottom X string,segment 2 bottom bracing panel 3,0.02,0.0,True
+BXS2L21,bottom X string,segment 2 bottom bracing panel 3,0.05,0.0,True
+SWS2L00,sway string,segment 2 sway frame x=93,0.17,0.001,True
+SWS2L01,sway string,segment 2 sway frame x=93,-0.0,0.0,False
+SWS2L20,sway string,segment 2 sway frame x=160,-0.0,0.0,False
+SWS2L21,sway string,segment 2 sway frame x=160,0.23,0.002,True
+SWS2L30,sway string,segment 2 sway frame x=184,0.04,0.0,True
+SWS2L31,sway string,segment 2 sway frame x=184,-0.0,0.0,False
+S3LTC0,top chord,segment 3 girder -y top chord panel 1,-28.01,0.023,True
+S3LTC1,top chord,segment 3 girder -y top chord panel 2,-9.16,0.008,True
+S3LBC0,bottom chord,segment 3 girder -y bottom chord panel 1,37.14,0.046,True
+S3LBC1,bottom chord,segment 3 girder -y bottom chord panel 2,18.31,0.023,True
+S3LBC2,bottom chord,segment 3 girder -y bottom chord panel 3,-0.0,0.0,True
+S3LW0,diagonal,segment 3 girder -y diagonal 1 (x=184),4.52,0.045,True
+S3LW1,diagonal,segment 3 girder -y diagonal 2 (x=195),-21.03,0.063,True
+S3LW2,diagonal,segment 3 girder -y diagonal 3 (x=214),21.05,0.19,True
+S3LW3,diagonal,segment 3 girder -y diagonal 4 (x=233),-21.09,0.063,True
+S3LW4,diagonal,segment 3 girder -y diagonal 5 (x=252),20.44,0.184,True
+S3LW5,post,segment 3 girder -y post 6 (x=262),-18.45,0.062,True
+S3RTC0,top chord,segment 3 girder +y top chord panel 1,-26.15,0.022,True
+S3RTC1,top chord,segment 3 girder +y top chord panel 2,-8.93,0.007,True
+S3RBC0,bottom chord,segment 3 girder +y bottom chord panel 1,34.73,0.043,True
+S3RBC1,bottom chord,segment 3 girder +y bottom chord panel 2,17.26,0.022,True
+S3RBC2,bottom chord,segment 3 girder +y bottom chord panel 3,0.0,0.0,True
+S3RW0,diagonal,segment 3 girder +y diagonal 1 (x=184),4.65,0.046,True
+S3RW1,diagonal,segment 3 girder +y diagonal 2 (x=195),-20.49,0.062,True
+S3RW2,diagonal,segment 3 girder +y diagonal 3 (x=214),20.52,0.185,True
+S3RW3,diagonal,segment 3 girder +y diagonal 4 (x=233),-20.56,0.062,True
+S3RW4,diagonal,segment 3 girder +y diagonal 5 (x=252),20.59,0.186,True
+S3RW5,post,segment 3 girder +y post 6 (x=262),-19.19,0.064,True
+DKTS3L0,deck tie,segment 3 deck at x=185,-1.59,0.0,True
+DKTS3L1,deck tie,segment 3 deck at x=224,0.01,0.0,True
+DKTS3L2,deck tie,segment 3 deck at x=262,-0.37,0.0,True
+DKDS3L0,deck diaphragm,,-0.49,0.0,True
+DKES3L0,deck diaphragm,,0.46,0.0,True
+DKDS3L1,deck diaphragm,,-0.48,0.0,True
+DKES3L1,deck diaphragm,,0.47,0.0,True
+BSS3L0,bottom strut,segment 3 bottom strut x=184,-1.01,0.004,True
+BSS3L1,bottom strut,segment 3 bottom strut x=204,-0.75,0.003,True
+BSS3L2,bottom strut,segment 3 bottom strut x=243,-0.75,0.003,True
+BXS3L00,bottom X string,segment 3 bottom bracing panel 1,0.81,0.007,True
+BXS3L01,bottom X string,segment 3 bottom bracing panel 1,-0.0,0.0,False
+BXS3L10,bottom X string,segment 3 bottom bracing panel 2,0.95,0.008,True
+BXS3L11,bottom X string,segment 3 bottom bracing panel 2,-0.0,0.0,False
+BXS3L20,bottom X string,segment 3 bottom bracing panel 3,-0.0,0.0,False
+BXS3L21,bottom X string,segment 3 bottom bracing panel 3,0.0,0.0,True
+SWS3L00,sway string,segment 3 sway frame x=184,2.55,0.021,True
+SWS3L01,sway string,segment 3 sway frame x=184,1.58,0.013,True
+SWS3L20,sway string,segment 3 sway frame x=243,-0.0,0.0,False
+SWS3L21,sway string,segment 3 sway frame x=243,1.01,0.008,True
+SWS3L30,sway string,segment 3 sway frame x=262,0.0,0.0,True
+SWS3L31,sway string,segment 3 sway frame x=262,-0.0,0.0,False
+HAz-1,hinge A,hinge A pin (-y),-15.74,0.148,True
+HAx-1,hinge A,"hinge A pin (-y, horizontal)",0.0,0.0,True
+LATCH-1,joint latch,joint 1-2 bottom latch (-y),39.76,0.375,True
+PAD-1,bearing pad,joint 2-3 top bearing pads (-y),-37.59,0.017,True
+SEATB-1,seat,seat B,-18.46,0.058,True
+HAz+1,hinge A,hinge A pin (+y),-15.0,0.141,True
+HAx+1,hinge A,"hinge A pin (+y, horizontal)",0.0,0.0,True
+LATCH+1,joint latch,joint 1-2 bottom latch (+y),37.92,0.358,True
+PAD+1,bearing pad,joint 2-3 top bearing pads (+y),-34.89,0.016,True
+SEATB+1,seat,seat B,-19.2,0.06,True
+HAy,hinge A,,0.0,0.0,True

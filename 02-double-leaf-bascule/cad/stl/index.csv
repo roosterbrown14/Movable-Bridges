@@ -1,0 +1,34 @@
+pid,file,kind,printable,qty,description
+W05,W05_top_chord_ply.stl,wood,no,8,Top chord ply
+W06,W06_top_chord_ply.stl,wood,no,8,Top chord ply
+W07,W07_top_chord_ply.stl,wood,no,4,Top chord ply
+W08,W08_top_chord_ply.stl,wood,no,4,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,8,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W11,W11_web_diagonal_outer_face.stl,wood,no,4,Web diagonal (outer face)
+W09,W09_web_diagonal_inner_face.stl,wood,no,16,Web diagonal (inner face)
+W12,W12_web_diagonal_outer_face.stl,wood,no,16,Web diagonal (outer face)
+W10,W10_web_diagonal_inner_face.stl,wood,no,4,Web diagonal (inner face)
+W13,W13_web_post_outer_face.stl,wood,no,4,Web post (outer face)
+W14,W14_deck_plank_half_stick.stl,wood,no,44,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,12,Bottom lateral strut (skewer)
+P01,P01_trunnion_hub_plate.stl,pla,yes,4,Trunnion hub plate
+S02,S02_trunnion_stub_axle.stl,skewer,no,4,Trunnion stub axle
+P10,P10_trunnion_bearing_tower.stl,pla,yes,4,Trunnion bearing tower
+P07,P07_tail_hold_down.stl,pla,yes,4,Tail hold-down
+P06,P06_counterweight_box_1_x_m10_nuts.stl,pla,yes,2,Counterweight box (1 x M10 nuts)
+H01,H01_m10_hex_nuts_ballast.stl,steel,no,2,M10 hex nuts (ballast)
+P08,P08_pit_pulley_bracket.stl,pla,yes,2,Pit pulley bracket
+P09,P09_pulley_20_mm.stl,pla,yes,2,Pulley 20 mm
+S06,S06_pulley_axle.stl,skewer,no,2,Pulley axle
+P05,P05_winch_frame.stl,pla,yes,2,Winch frame
+P04,P04_winch_drum_with_ratchet_wheel.stl,pla,yes,2,Winch drum with ratchet wheel
+P03,P03_ratchet_pawl.stl,pla,yes,2,Ratchet pawl
+P02,P02_crank_30_mm.stl,pla,yes,2,Crank 30 mm
+S05,S05_winch_axle_skewer.stl,skewer,no,2,Winch axle (skewer)
+S03,S03_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+S04,S04_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P11,P11_midspan_lock_guide_leaf_a.stl,pla,yes,4,Midspan lock guide (leaf A)
+S07,S07_midspan_lock_bolt.stl,skewer,no,2,Midspan lock bolt

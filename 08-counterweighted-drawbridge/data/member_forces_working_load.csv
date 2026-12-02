@@ -1,0 +1,129 @@
+element,member,location,axial_force_N(+tension),utilisation_at_working_load,active
+LFLTC0,top chord,leaf girder -y top chord panel 1,-22.61,0.019,True
+LFLTC1,top chord,leaf girder -y top chord panel 2,-66.81,0.056,True
+LFLTC2,top chord,leaf girder -y top chord panel 3,-97.22,0.081,True
+LFLTC3,top chord,leaf girder -y top chord panel 4,-93.76,0.078,True
+LFLTC4,top chord,leaf girder -y top chord panel 5,-60.68,0.051,True
+LFLTC5,top chord,leaf girder -y top chord panel 6,-20.01,0.017,True
+LFLBC0,bottom chord,leaf girder -y bottom chord panel 1,0.0,0.0,True
+LFLBC1,bottom chord,leaf girder -y bottom chord panel 2,44.99,0.056,True
+LFLBC2,bottom chord,leaf girder -y bottom chord panel 3,86.73,0.108,True
+LFLBC3,bottom chord,leaf girder -y bottom chord panel 4,106.29,0.133,True
+LFLBC4,bottom chord,leaf girder -y bottom chord panel 5,80.76,0.101,True
+LFLBC5,bottom chord,leaf girder -y bottom chord panel 6,32.08,0.04,True
+LFLBC6,bottom chord,leaf girder -y bottom chord panel 7,-0.0,0.0,True
+LFLW0,post,leaf girder -y post 1 (x=-6),-40.11,0.134,True
+LFLW1,diagonal,leaf girder -y diagonal 2 (x=5),45.92,0.401,True
+LFLW2,diagonal,leaf girder -y diagonal 3 (x=28),-45.9,0.134,True
+LFLW3,diagonal,leaf girder -y diagonal 4 (x=50),43.87,0.383,True
+LFLW4,diagonal,leaf girder -y diagonal 5 (x=72),-43.84,0.128,True
+LFLW5,diagonal,leaf girder -y diagonal 6 (x=94),21.6,0.189,True
+LFLW6,diagonal,leaf girder -y diagonal 7 (x=117),-21.57,0.063,True
+LFLW7,diagonal,leaf girder -y diagonal 8 (x=139),-25.63,0.075,True
+LFLW8,diagonal,leaf girder -y diagonal 9 (x=162),24.68,0.216,True
+LFLW9,diagonal,leaf girder -y diagonal 10 (x=184),-41.15,0.12,True
+LFLW10,diagonal,leaf girder -y diagonal 11 (x=206),41.18,0.36,True
+LFLW11,diagonal,leaf girder -y diagonal 12 (x=228),-41.04,0.119,True
+LFLW12,diagonal,leaf girder -y diagonal 13 (x=251),40.53,0.354,True
+LFLW13,post,leaf girder -y post 14 (x=262),-35.4,0.118,True
+LFRTC0,top chord,leaf girder +y top chord panel 1,-20.31,0.017,True
+LFRTC1,top chord,leaf girder +y top chord panel 2,-61.85,0.052,True
+LFRTC2,top chord,leaf girder +y top chord panel 3,-95.39,0.079,True
+LFRTC3,top chord,leaf girder +y top chord panel 4,-95.07,0.079,True
+LFRTC4,top chord,leaf girder +y top chord panel 5,-62.25,0.052,True
+LFRTC5,top chord,leaf girder +y top chord panel 6,-20.88,0.017,True
+LFRBC0,bottom chord,leaf girder +y bottom chord panel 1,-0.23,0.0,True
+LFRBC1,bottom chord,leaf girder +y bottom chord panel 2,40.4,0.05,True
+LFRBC2,bottom chord,leaf girder +y bottom chord panel 3,83.33,0.104,True
+LFRBC3,bottom chord,leaf girder +y bottom chord panel 4,106.03,0.133,True
+LFRBC4,bottom chord,leaf girder +y bottom chord panel 5,82.68,0.103,True
+LFRBC5,bottom chord,leaf girder +y bottom chord panel 6,33.06,0.041,True
+LFRBC6,bottom chord,leaf girder +y bottom chord panel 7,0.0,0.0,True
+LFRW0,post,leaf girder +y post 1 (x=-6),-37.22,0.124,True
+LFRW1,diagonal,leaf girder +y diagonal 2 (x=5),42.14,0.368,True
+LFRW2,diagonal,leaf girder +y diagonal 3 (x=28),-42.12,0.123,True
+LFRW3,diagonal,leaf girder +y diagonal 4 (x=50),42.07,0.367,True
+LFRW4,diagonal,leaf girder +y diagonal 5 (x=72),-44.02,0.128,True
+LFRW5,diagonal,leaf girder +y diagonal 6 (x=94),21.78,0.19,True
+LFRW6,diagonal,leaf girder +y diagonal 7 (x=117),-21.75,0.063,True
+LFRW7,diagonal,leaf girder +y diagonal 8 (x=139),-25.45,0.074,True
+LFRW8,diagonal,leaf girder +y diagonal 9 (x=162),25.48,0.222,True
+LFRW9,diagonal,leaf girder +y diagonal 10 (x=184),-42.93,0.125,True
+LFRW10,diagonal,leaf girder +y diagonal 11 (x=206),42.96,0.375,True
+LFRW11,diagonal,leaf girder +y diagonal 12 (x=228),-42.82,0.125,True
+LFRW12,diagonal,leaf girder +y diagonal 13 (x=251),42.85,0.374,True
+LFRW13,post,leaf girder +y post 14 (x=262),-37.89,0.126,True
+DKTLFL0,deck tie,leaf deck at x=-6,-0.24,0.0,True
+DKTLFL1,deck tie,leaf deck at x=39,-1.03,0.0,True
+DKTLFL2,deck tie,leaf deck at x=83,0.06,0.0,True
+DKTLFL3,deck tie,leaf deck at x=128,0.07,0.0,True
+DKTLFL4,deck tie,leaf deck at x=173,-0.47,0.0,True
+DKTLFL5,deck tie,leaf deck at x=217,0.03,0.0,True
+DKTLFL6,deck tie,leaf deck at x=262,-0.28,0.0,True
+DKDLFL0,deck diaphragm,,0.33,0.0,True
+DKELFL0,deck diaphragm,,-0.35,0.0,True
+DKDLFL1,deck diaphragm,,-1.13,0.0,True
+DKELFL1,deck diaphragm,,1.06,0.0,True
+DKDLFL2,deck diaphragm,,-1.14,0.0,True
+DKELFL2,deck diaphragm,,1.05,0.0,True
+DKDLFL3,deck diaphragm,,-1.14,0.0,True
+DKELFL3,deck diaphragm,,1.05,0.0,True
+DKDLFL4,deck diaphragm,,-0.42,0.0,True
+DKELFL4,deck diaphragm,,0.36,0.0,True
+DKDLFL5,deck diaphragm,,-0.4,0.0,True
+DKELFL5,deck diaphragm,,0.38,0.0,True
+BSLFL0,bottom strut,leaf bottom strut x=-6,-0.5,0.002,True
+BSLFL1,bottom strut,leaf bottom strut x=16,-0.5,0.002,True
+BSLFL2,bottom strut,leaf bottom strut x=61,-2.12,0.009,True
+BSLFL3,bottom strut,leaf bottom strut x=106,-1.62,0.007,True
+BSLFL4,bottom strut,leaf bottom strut x=150,-1.62,0.007,True
+BSLFL5,bottom strut,leaf bottom strut x=195,-0.57,0.002,True
+BSLFL6,bottom strut,leaf bottom strut x=240,-0.58,0.002,True
+BXLFL00,bottom X string,leaf bottom bracing panel 1,-0.0,0.0,False
+BXLFL01,bottom X string,leaf bottom bracing panel 1,0.55,0.005,True
+BXLFL10,bottom X string,leaf bottom bracing panel 2,-0.0,0.0,False
+BXLFL11,bottom X string,leaf bottom bracing panel 2,0.68,0.006,True
+BXLFL20,bottom X string,leaf bottom bracing panel 3,2.19,0.018,True
+BXLFL21,bottom X string,leaf bottom bracing panel 3,-0.0,0.0,False
+BXLFL30,bottom X string,leaf bottom bracing panel 4,2.19,0.018,True
+BXLFL31,bottom X string,leaf bottom bracing panel 4,-0.0,0.0,False
+BXLFL40,bottom X string,leaf bottom bracing panel 5,0.77,0.006,True
+BXLFL41,bottom X string,leaf bottom bracing panel 5,-0.0,0.0,False
+BXLFL50,bottom X string,leaf bottom bracing panel 6,0.77,0.006,True
+BXLFL51,bottom X string,leaf bottom bracing panel 6,-0.0,0.0,False
+BXLFL60,bottom X string,leaf bottom bracing panel 7,-0.0,0.0,False
+BXLFL61,bottom X string,leaf bottom bracing panel 7,0.0,0.0,True
+SWLFL00,sway string,leaf sway frame x=-6,-0.0,0.0,False
+SWLFL01,sway string,leaf sway frame x=-6,0.64,0.005,True
+SWLFL20,sway string,leaf sway frame x=61,2.9,0.024,True
+SWLFL21,sway string,leaf sway frame x=61,-0.0,0.0,False
+SWLFL40,sway string,leaf sway frame x=150,-0.0,0.0,False
+SWLFL41,sway string,leaf sway frame x=150,1.44,0.012,True
+SWLFL60,sway string,leaf sway frame x=240,-0.0,0.0,False
+SWLFL61,sway string,leaf sway frame x=240,0.78,0.007,True
+SWLFL70,sway string,leaf sway frame x=262,0.0,0.0,True
+SWLFL71,sway string,leaf sway frame x=262,-0.0,0.0,False
+HGz-1,heel hinge,heel hinge pin (-y),-39.73,0.375,True
+HGx-1,heel hinge,"heel hinge pin (-y, horizontal)",0.0,0.0,True
+SEATB-1,seat,seat B,-35.41,0.111,True
+HGz+1,heel hinge,heel hinge pin (+y),-37.24,0.351,True
+HGx+1,heel hinge,"heel hinge pin (+y, horizontal)",-0.0,0.0,True
+SEATB+1,seat,seat B,-37.91,0.118,True
+HGy,heel hinge,,0.0,0.0,True
+BEAM-1_39_37,balance beam,balance beam (-y),0.0,0.075,True
+BEAM-1_37_40,balance beam,balance beam (-y),0.0,0.075,True
+BEAM-1_40_38,balance beam,balance beam (-y),0.0,0.035,True
+QL-1LFLB6,link,,7.94,0.0,True
+QL-1LFLB5,link,,8.02,0.0,True
+QL-1LFLT5,link,,-0.18,0.0,True
+STR-1,link string,link string (-y),0.19,0.002,True
+BEAM+1_44_42,balance beam,balance beam (+y),0.0,0.075,True
+BEAM+1_42_45,balance beam,balance beam (+y),0.0,0.075,True
+BEAM+1_45_43,balance beam,balance beam (+y),0.0,0.035,True
+QL+1LFRB6,link,,8.19,0.0,True
+QL+1LFRB5,link,,8.27,0.0,True
+QL+1LFRT5,link,,-0.18,0.0,True
+STR+1,link string,link string (+y),0.19,0.002,True
+QY,link,,0.01,0.0,True
+QY2,link,,0.01,0.0,True
+TIE,cross-tie,,-0.01,0.0,True

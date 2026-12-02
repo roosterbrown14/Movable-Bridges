@@ -1,0 +1,312 @@
+{
+ "interference": {
+  "0.00": [],
+  "0.50": [],
+  "1.00": []
+ },
+ "meshes": [
+  {
+   "pid": "P04",
+   "name": "hub_A",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    64.4,
+    44.3,
+    34.7
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P11",
+   "name": "ped_A",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    35.0,
+    30.0,
+    24.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P10",
+   "name": "bearing_A",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    30.0,
+    22.0,
+    14.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S02",
+   "name": "axle_A",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    38.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P05",
+   "name": "hub_B",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    64.4,
+    44.3,
+    34.7
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "W05",
+   "name": "spine0_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    47.2,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W07",
+   "name": "spine0_8",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    47.2,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W09",
+   "name": "plank0_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    57.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W06",
+   "name": "spine1_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    43.2,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W08",
+   "name": "spine1_8",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    43.2,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P03",
+   "name": "spine_collar1",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    38.2,
+    32.8,
+    18.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "W01",
+   "name": "arch0_00",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    56.2,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W02",
+   "name": "arch1_00",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    44.1,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P01",
+   "name": "arch_collar1",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    36.0,
+    18.0,
+    10.5
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "W03",
+   "name": "arch2_00",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    43.8,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W04",
+   "name": "arch3_00",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    42.9,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "R01",
+   "name": "hanger1_r0",
+   "kind": "string",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    69.8,
+    1.2,
+    1.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P02",
+   "name": "sector",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    37.5,
+    31.8,
+    5.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P09",
+   "name": "ped_pinion",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    35.0,
+    24.0,
+    24.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P08",
+   "name": "pinion_block",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    30.0,
+    20.0,
+    14.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P07",
+   "name": "pinion",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    21.0,
+    21.0,
+    5.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S01",
+   "name": "pinion_shaft",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.5,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P06",
+   "name": "crank",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    41.0,
+    26.0,
+    12.0
+   ],
+   "fits_printer": true
+  }
+ ],
+ "nav_clear_open_mm": 12.782069228282012,
+ "nav_clear_closed_mm": -46.166225953725686,
+ "all_pla_fit_245": true,
+ "all_watertight": true
+}

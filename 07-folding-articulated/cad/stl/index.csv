@@ -1,0 +1,66 @@
+pid,file,kind,printable,qty,description
+W08,W08_top_chord_ply.stl,wood,no,4,Top chord ply
+W09,W09_top_chord_ply.stl,wood,no,6,Top chord ply
+W10,W10_top_chord_ply.stl,wood,no,2,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,6,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W32,W32_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W15,W15_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W23,W23_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W16,W16_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W24,W24_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W17,W17_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W33,W33_deck_plank_half_stick.stl,wood,no,27,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,6,Bottom lateral strut (skewer)
+W11,W11_top_chord_ply.stl,wood,no,2,Top chord ply
+W12,W12_top_chord_ply.stl,wood,no,2,Top chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W05,W05_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W25,W25_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W18,W18_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W26,W26_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W19,W19_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W27,W27_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W20,W20_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W13,W13_top_chord_ply.stl,wood,no,2,Top chord ply
+W14,W14_top_chord_ply.stl,wood,no,2,Top chord ply
+W06,W06_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W07,W07_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W28,W28_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W21,W21_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W29,W29_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W22,W22_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W30,W30_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W31,W31_web_post_inner_face.stl,wood,no,2,Web post (inner face)
+P13,P13_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P03,P03_hinge_knuckle_plate.stl,pla,yes,1,Hinge knuckle (plate)
+P14,P14_hinge_a_bearing_block.stl,pla,yes,2,Hinge A bearing block
+S06,S06_hinge_pin_skewer_stub.stl,skewer,no,2,Hinge pin (skewer stub)
+P04,P04_hinge_knuckle_plate.stl,pla,yes,2,Hinge knuckle (plate)
+P01,P01_hinge_knuckle_outer_offset.stl,pla,yes,2,"Hinge knuckle (outer, offset)"
+S02,S02_hinge_pin_skewer_stub.stl,skewer,no,4,Hinge pin (skewer stub)
+P05,P05_hinge_knuckle_plate.stl,pla,yes,2,Hinge knuckle (plate)
+P02,P02_hinge_knuckle_outer_offset.stl,pla,yes,2,"Hinge knuckle (outer, offset)"
+P18,P18_latch_pin_lug_on_segment_1.stl,pla,yes,4,Latch pin lug (on segment 1)
+S09,S09_latch_pin_skewer_stub.stl,skewer,no,4,Latch pin (skewer stub)
+P17,P17_joint_latch_lever.stl,pla,yes,2,Joint latch lever
+P07,P07_joint_bearing_pad.stl,pla,yes,4,Joint bearing pad
+P06,P06_hinge_knuckle_plate.stl,pla,yes,1,Hinge knuckle (plate)
+P15,P15_tower_base.stl,pla,yes,1,Tower base
+S08,S08_tower_leg_skewer.stl,skewer,no,4,Tower leg (skewer)
+W34,W34_tower_face_brace.stl,wood,no,6,Tower face brace
+P16,P16_tower_cap_with_axle_bore.stl,pla,yes,1,Tower cap with axle bore
+S07,S07_mast_pulley_axle.stl,skewer,no,1,Mast pulley axle
+P12,P12_pulley_20_mm.stl,pla,yes,2,Pulley 20 mm
+P11,P11_winch_frame.stl,pla,yes,2,Winch frame
+P10,P10_winch_drum_with_ratchet_wheel.stl,pla,yes,2,Winch drum with ratchet wheel
+P09,P09_ratchet_pawl.stl,pla,yes,2,Ratchet pawl
+P08,P08_crank_30_mm.stl,pla,yes,2,Crank 30 mm
+S05,S05_winch_axle_skewer.stl,skewer,no,2,Winch axle (skewer)
+S03,S03_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+S04,S04_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P21,P21_string_cleat.stl,pla,yes,1,String cleat
+P19,P19_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P20,P20_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S10,S10_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)

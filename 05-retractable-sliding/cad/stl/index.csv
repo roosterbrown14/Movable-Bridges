@@ -1,0 +1,31 @@
+pid,file,kind,printable,qty,description
+W05,W05_top_chord_ply.stl,wood,no,20,Top chord ply
+W06,W06_top_chord_ply.stl,wood,no,2,Top chord ply
+W07,W07_top_chord_ply.stl,wood,no,2,Top chord ply
+W08,W08_top_chord_ply.stl,wood,no,2,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,20,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W14,W14_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W09,W09_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W11,W11_web_diagonal_outer_face.stl,wood,no,22,Web diagonal (outer face)
+W10,W10_web_diagonal_inner_face.stl,wood,no,22,Web diagonal (inner face)
+W12,W12_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W13,W13_web_post_inner_face.stl,wood,no,2,Web post (inner face)
+W15,W15_deck_plank_half_stick.stl,wood,no,60,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_on_chords_skewer.stl,skewer,no,11,Bottom lateral strut on chords (skewer)
+P06,P06_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P08,P08_roller_bracket.stl,pla,yes,14,Roller bracket
+P07,P07_flanged_roller_14_mm.stl,pla,yes,14,Flanged roller 14 mm
+S03,S03_roller_axle.stl,skewer,no,14,Roller axle
+P01,P01_rack_segment_20t_m1_5.stl,pla,yes,3,Rack segment 20T m1.5
+P03,P03_pinion_12t_m1_5.stl,pla,yes,1,Pinion 12T m1.5
+P04,P04_pinion_bearing_tower.stl,pla,yes,1,Pinion bearing tower
+S02,S02_pinion_shaft.stl,skewer,no,1,Pinion shaft
+P02,P02_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+P05,P05_counterweight_box_2_x_m10_nuts.stl,pla,yes,1,Counterweight box (2 x M10 nuts)
+H01,H01_m10_hex_nuts_ballast.stl,steel,no,1,M10 hex nuts (ballast)
+P09,P09_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P10,P10_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S04,S04_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)

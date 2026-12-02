@@ -1,0 +1,107 @@
+P_fail,P_fail_kg,location,member,mode,element,group,source
+192.1,19.59,joint 1-2 deck-level hinge pin (-y),hinge pin,skewer pin shear,S1LT2,,3-D frame model (joint)
+203.0,20.69,joint 1-2 deck-level hinge pin (+y),hinge pin,skewer pin shear,S1RT2,,3-D frame model (joint)
+206.3,21.03,joint 1-2 bottom latch (-y),joint latch,latch pin shear (bottom-chord tension),LATCH-1,seg2,3-D frame model
+215.9,22.01,joint 2-3 bottom hinge pin (-y),hinge pin,skewer pin shear,S2LB3,,3-D frame model (joint)
+216.4,22.06,joint 1-2 bottom latch (+y),joint latch,latch pin shear (bottom-chord tension),LATCH+1,seg2,3-D frame model
+231.6,23.61,joint 2-3 bottom hinge pin (+y),hinge pin,skewer pin shear,S2RB3,,3-D frame model (joint)
+408.2,41.61,segment 3 girder -y diagonal 3 (x=214),diagonal,hot-glue lap joint shear at web end,S3LW2,seg3,3-D frame model
+418.6,42.67,segment 3 girder +y diagonal 5 (x=252),diagonal,hot-glue lap joint shear at web end,S3RW4,seg3,3-D frame model
+418.8,42.7,segment 3 girder +y diagonal 3 (x=214),diagonal,hot-glue lap joint shear at web end,S3RW2,seg3,3-D frame model
+421.5,42.96,segment 3 girder -y diagonal 5 (x=252),diagonal,hot-glue lap joint shear at web end,S3LW4,seg3,3-D frame model
+478.9,48.82,deck planks under the loading block,deck plank,plank bending across the girders,deck_planks,,hand calculation (simply supported plank)
+480.3,48.96,segment 1 girder -y diagonal 2 (x=3),diagonal,hot-glue lap joint shear at web end,S1LW1,seg1,3-D frame model
+525.4,53.56,hinge A pin (-y),hinge A,skewer pin shear,HAz-1,,3-D frame model
+538.4,54.88,segment 1 girder +y diagonal 2 (x=3),diagonal,hot-glue lap joint shear at web end,S1RW1,seg1,3-D frame model
+541.7,55.22,segment 1 girder +y diagonal 4 (x=54),diagonal,hot-glue lap joint shear at web end,S1RW3,seg1,3-D frame model
+551.4,56.21,hinge A pin (+y),hinge A,skewer pin shear,HAz+1,,3-D frame model
+552.1,56.28,segment 1 girder -y diagonal 4 (x=54),diagonal,hot-glue lap joint shear at web end,S1LW3,seg1,3-D frame model
+1217.4,124.1,segment 3 girder +y post 6 (x=262),post,web stick buckling (weak axis),S3RW5,seg3,3-D frame model
+1225.8,124.95,segment 3 girder -y diagonal 4 (x=233),diagonal,web stick buckling (weak axis),S3LW3,seg3,3-D frame model
+1226.0,124.98,segment 3 girder -y diagonal 2 (x=195),diagonal,web stick buckling (weak axis),S3LW1,seg3,3-D frame model
+1257.8,128.21,segment 3 girder +y diagonal 4 (x=233),diagonal,web stick buckling (weak axis),S3RW3,seg3,3-D frame model
+1258.0,128.24,segment 3 girder +y diagonal 2 (x=195),diagonal,web stick buckling (weak axis),S3RW1,seg3,3-D frame model
+1266.2,129.07,segment 3 girder -y post 6 (x=262),post,web stick buckling (weak axis),S3LW5,seg3,3-D frame model
+1298.6,132.38,seat B,seat,chord crushing across the grain at the seat,SEATB+1,,3-D frame model
+1350.6,137.68,seat B,seat,chord crushing across the grain at the seat,SEATB-1,,3-D frame model
+1442.8,147.08,segment 1 girder -y post 1 (x=-10),post,web stick buckling (weak axis),S1LW0,seg1,3-D frame model
+1443.1,147.1,segment 1 girder -y diagonal 3 (x=28),diagonal,web stick buckling (weak axis),S1LW2,seg1,3-D frame model
+1461.7,149.01,segment 2 girder -y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S2LBC1,seg2,3-D frame model
+1541.1,157.1,segment 2 girder +y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S2RBC1,seg2,3-D frame model
+1562.7,159.3,segment 1 girder +y post 1 (x=-10),post,web stick buckling (weak axis),S1RW0,seg1,3-D frame model
+1564.7,159.5,segment 2 girder -y bottom chord panel 1,bottom chord,chord ply tension at a butt splice,S2LBC0,seg2,3-D frame model
+1574.5,160.5,segment 1 girder -y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,S1LBC2,seg1,3-D frame model
+1617.5,164.88,segment 1 girder +y diagonal 3 (x=28),diagonal,web stick buckling (weak axis),S1RW2,seg1,3-D frame model
+1626.7,165.82,segment 1 girder +y diagonal 5 (x=79),diagonal,web stick buckling (weak axis),S1RW4,seg1,3-D frame model
+1638.2,166.99,segment 2 girder +y bottom chord panel 1,bottom chord,chord ply tension at a butt splice,S2RBC0,seg2,3-D frame model
+1642.9,167.47,segment 2 girder +y diagonal 5 (x=172),diagonal,hot-glue lap joint shear at web end,S2RW4,seg2,3-D frame model
+1646.8,167.87,segment 2 girder -y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,S2LBC2,seg2,3-D frame model
+1658.1,169.02,segment 1 girder -y diagonal 5 (x=79),diagonal,web stick buckling (weak axis),S1LW4,seg1,3-D frame model
+1671.6,170.4,segment 3 girder -y bottom chord panel 1,bottom chord,chord ply tension at a butt splice,S3LBC0,seg3,3-D frame model
+1692.4,172.52,segment 3 girder +y diagonal 1 (x=184),diagonal,hot-glue lap joint shear at web end,S3RW0,seg3,3-D frame model
+1740.5,177.42,segment 3 girder -y diagonal 1 (x=184),diagonal,hot-glue lap joint shear at web end,S3LW0,seg3,3-D frame model
+1757.0,179.1,segment 1 girder +y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,S1RBC2,seg1,3-D frame model
+1772.3,180.66,segment 2 girder +y bottom chord panel 3,bottom chord,chord ply tension at a butt splice,S2RBC2,seg2,3-D frame model
+1787.7,182.23,segment 3 girder +y bottom chord panel 1,bottom chord,chord ply tension at a butt splice,S3RBC0,seg3,3-D frame model
+1906.6,194.36,segment 2 girder -y diagonal 5 (x=172),diagonal,hot-glue lap joint shear at web end,S2LW4,seg2,3-D frame model
+2264.4,230.83,segment 2 girder -y top chord panel 1,top chord,top chord crushing / in-plane buckling,S2LTC0,seg2,3-D frame model
+2299.4,234.39,segment 1 sway frame x=91,sway string,knotted string tension,SWS1L30,seg1,3-D frame model
+2323.6,236.86,segment 2 girder -y top chord panel 2,top chord,top chord crushing / in-plane buckling,S2LTC1,seg2,3-D frame model
+2381.1,242.72,segment 2 girder +y top chord panel 1,top chord,top chord crushing / in-plane buckling,S2RTC0,seg2,3-D frame model
+2468.8,251.66,segment 2 girder +y top chord panel 2,top chord,top chord crushing / in-plane buckling,S2RTC1,seg2,3-D frame model
+2938.7,299.56,segment 1 girder -y top chord panel 2,top chord,top chord crushing / in-plane buckling,S1LTC1,seg1,3-D frame model
+2973.0,303.06,segment 1 girder -y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S1LBC1,seg1,3-D frame model
+3008.6,306.69,segment 2 girder -y diagonal 2 (x=103),diagonal,hot-glue lap joint shear at web end,S2LW1,seg2,3-D frame model
+3327.3,339.17,segment 3 girder -y top chord panel 1,top chord,top chord crushing / in-plane buckling,S3LTC0,seg3,3-D frame model
+3352.3,341.72,segment 1 girder +y top chord panel 2,top chord,top chord crushing / in-plane buckling,S1RTC1,seg1,3-D frame model
+3397.5,346.33,segment 3 girder -y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S3LBC1,seg3,3-D frame model
+3565.5,363.46,segment 3 girder +y top chord panel 1,top chord,top chord crushing / in-plane buckling,S3RTC0,seg3,3-D frame model
+3570.5,363.96,segment 1 girder +y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S1RBC1,seg1,3-D frame model
+3604.9,367.47,segment 3 girder +y bottom chord panel 2,bottom chord,chord ply tension at a butt splice,S3RBC1,seg3,3-D frame model
+3697.2,376.88,segment 3 sway frame x=184,sway string,knotted string tension,SWS3L00,seg3,3-D frame model
+3754.8,382.75,segment 2 girder +y diagonal 6 (x=184),diagonal,web stick buckling (weak axis),S2RW5,seg2,3-D frame model
+3765.0,383.8,segment 2 girder +y diagonal 2 (x=103),diagonal,hot-glue lap joint shear at web end,S2RW1,seg2,3-D frame model
+3904.9,398.05,segment 1 sway frame x=91,sway string,knotted string tension,SWS1L31,seg1,3-D frame model
+4280.6,436.35,segment 2 girder -y diagonal 6 (x=184),diagonal,web stick buckling (weak axis),S2LW5,seg2,3-D frame model
+4647.2,473.72,joint 2-3 top bearing pads (-y),bearing pad,PLA pad bearing,PAD-1,seg3,3-D frame model
+4931.8,502.73,segment 2 girder +y diagonal 4 (x=149),diagonal,web stick buckling (weak axis),S2RW3,seg2,3-D frame model
+5007.1,510.4,joint 2-3 top bearing pads (+y),bearing pad,PLA pad bearing,PAD+1,seg3,3-D frame model
+5539.8,564.71,segment 2 girder -y diagonal 4 (x=149),diagonal,web stick buckling (weak axis),S2LW3,seg2,3-D frame model
+5988.4,610.43,segment 3 sway frame x=184,sway string,knotted string tension,SWS3L01,seg3,3-D frame model
+7731.5,788.13,segment 1 bottom strut x=91,bottom strut,skewer buckling,BSS1L3,seg1,3-D frame model
+8790.0,896.03,segment 1 girder -y top chord panel 1,top chord,top chord crushing / in-plane buckling,S1LTC0,seg1,3-D frame model
+9028.4,920.33,segment 2 girder -y diagonal 3 (x=126),diagonal,web stick buckling (weak axis),S2LW2,seg2,3-D frame model
+9250.3,942.94,segment 3 sway frame x=243,sway string,knotted string tension,SWS3L21,seg3,3-D frame model
+9814.7,1000.48,segment 3 bottom bracing panel 2,bottom X string,knotted string tension,BXS3L10,seg3,3-D frame model
+10197.1,1039.45,segment 3 girder -y top chord panel 2,top chord,top chord crushing / in-plane buckling,S3LTC1,seg3,3-D frame model
+10463.2,1066.59,segment 3 girder +y top chord panel 2,top chord,top chord crushing / in-plane buckling,S3RTC1,seg3,3-D frame model
+10512.6,1071.62,segment 1 bottom bracing panel 2,bottom X string,knotted string tension,BXS1L11,seg1,3-D frame model
+10525.2,1072.91,segment 1 girder +y top chord panel 1,top chord,top chord crushing / in-plane buckling,S1RTC0,seg1,3-D frame model
+11297.7,1151.65,segment 2 girder +y diagonal 3 (x=126),diagonal,web stick buckling (weak axis),S2RW2,seg2,3-D frame model
+11535.8,1175.92,segment 3 bottom bracing panel 1,bottom X string,knotted string tension,BXS3L00,seg3,3-D frame model
+11590.9,1181.54,segment 1 girder +y diagonal 6 (x=92),diagonal,web stick buckling (weak axis),S1RW5,seg1,3-D frame model
+11754.3,1198.2,segment 1 sway frame x=-10,sway string,knotted string tension,SWS1L01,seg1,3-D frame model
+13460.0,1372.07,segment 1 bottom bracing panel 1,bottom X string,knotted string tension,BXS1L01,seg1,3-D frame model
+13571.6,1383.45,segment 1 bottom bracing panel 3,bottom X string,knotted string tension,BXS1L21,seg1,3-D frame model
+15442.7,1574.18,segment 1 girder -y diagonal 6 (x=92),diagonal,web stick buckling (weak axis),S1LW5,seg1,3-D frame model
+19064.7,1943.4,segment 2 bottom strut x=184,bottom strut,skewer buckling,BSS2L3,seg2,3-D frame model
+19064.7,1943.4,segment 3 bottom strut x=184,bottom strut,skewer buckling,BSS3L0,seg3,3-D frame model
+25502.3,2599.62,segment 3 bottom strut x=243,bottom strut,skewer buckling,BSS3L2,seg3,3-D frame model
+25502.3,2599.62,segment 3 bottom strut x=204,bottom strut,skewer buckling,BSS3L1,seg3,3-D frame model
+31000.3,3160.07,segment 1 bottom strut x=16,bottom strut,skewer buckling,BSS1L1,seg1,3-D frame model
+31000.3,3160.07,segment 1 bottom strut x=66,bottom strut,skewer buckling,BSS1L2,seg1,3-D frame model
+31000.3,3160.07,segment 1 bottom strut x=-10,bottom strut,skewer buckling,BSS1L0,seg1,3-D frame model
+41184.4,4198.21,segment 2 sway frame x=160,sway string,knotted string tension,SWS2L21,seg2,3-D frame model
+44523.1,4538.54,segment 2 bottom bracing panel 2,bottom X string,knotted string tension,BXS2L10,seg2,3-D frame model
+54165.9,5521.5,segment 2 sway frame x=93,sway string,knotted string tension,SWS2L00,seg2,3-D frame model
+63917.3,6515.52,segment 2 bottom bracing panel 1,bottom X string,knotted string tension,BXS2L00,seg2,3-D frame model
+95657.2,9750.99,segment 2 bottom strut x=160,bottom strut,skewer buckling,BSS2L2,seg2,3-D frame model
+124132.0,12653.62,segment 2 bottom strut x=115,bottom strut,skewer buckling,BSS2L1,seg2,3-D frame model
+142872.6,14563.98,segment 2 bottom strut x=93,bottom strut,skewer buckling,BSS2L0,seg2,3-D frame model
+183674.8,18723.22,segment 2 bottom bracing panel 3,bottom X string,knotted string tension,BXS2L21,seg2,3-D frame model
+214179.7,21832.79,segment 2 girder +y diagonal 1 (x=92),diagonal,web stick buckling (weak axis),S2RW0,seg2,3-D frame model
+227823.1,23223.56,segment 2 sway frame x=184,sway string,knotted string tension,SWS2L30,seg2,3-D frame model
+291576.8,29722.41,segment 1 girder +y bottom chord panel 1,bottom chord,bottom chord lateral buckling between brace points,S1RBC0,seg1,3-D frame model
+339436.7,34601.09,segment 2 bottom bracing panel 2,bottom X string,knotted string tension,BXS2L11,seg2,3-D frame model
+600159.6,61178.35,segment 2 bottom bracing panel 3,bottom X string,knotted string tension,BXS2L20,seg2,3-D frame model
+598678475897.8,61027367573.68,segment 3 bottom bracing panel 3,bottom X string,knotted string tension,BXS3L21,seg3,3-D frame model

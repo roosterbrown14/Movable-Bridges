@@ -1,0 +1,429 @@
+{
+ "interference": {
+  "0.00": [],
+  "0.50": [],
+  "1.00": []
+ },
+ "meshes": [
+  {
+   "pid": "W03",
+   "name": "LFLTC_p0_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    104.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W04",
+   "name": "LFLTC_p1_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    52.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W01",
+   "name": "LFLBC_p0_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    104.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W02",
+   "name": "LFLBC_p1_0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    52.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W10",
+   "name": "LFLW0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    9.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W05",
+   "name": "LFLW1",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    38.2,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W07",
+   "name": "LFLW2",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    43.3,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W06",
+   "name": "LFLW3",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    43.3,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W08",
+   "name": "LFLW12",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    40.2,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W09",
+   "name": "LFLW13",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    50.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "W11",
+   "name": "LFLLFRDK0",
+   "kind": "wood",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    57.0,
+    10.0,
+    2.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S01",
+   "name": "LFLBS0",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    56.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "R01",
+   "name": "LFLBX00_r0",
+   "kind": "string",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    43.5,
+    1.2,
+    1.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "R02",
+   "name": "LFLSW00_r0",
+   "kind": "string",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    49.7,
+    1.2,
+    1.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P08",
+   "name": "ped_B",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    70.0,
+    26.0,
+    24.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P01",
+   "name": "segment-1",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    96.9,
+    63.0,
+    5.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P09",
+   "name": "track-1",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    94.2,
+    10.5,
+    5.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S05",
+   "name": "cw_pin",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    69.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P07",
+   "name": "cw",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    30.0,
+    30.0,
+    24.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "H01",
+   "name": "cw_nuts",
+   "kind": "steel",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    26.6,
+    20.6,
+    14.5
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P06",
+   "name": "winch_ped",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    70.0,
+    33.5,
+    24.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P05",
+   "name": "winch_frame",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    46.0,
+    38.0,
+    35.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P04",
+   "name": "winch_drum",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    30.0,
+    30.0,
+    28.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P03",
+   "name": "winch_pawl",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    14.5,
+    7.0,
+    4.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P02",
+   "name": "winch_crank",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    41.0,
+    26.0,
+    12.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S04",
+   "name": "winch_axle",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    55.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S02",
+   "name": "winch_pawlpin",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    10.5,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S03",
+   "name": "centre_stub-1",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    8.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "R03",
+   "name": "line-1",
+   "kind": "string",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    1.2,
+    1.0,
+    1.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P10",
+   "name": "nose_lock_fixed",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    20.0,
+    10.0,
+    10.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "P11",
+   "name": "nose_lock_leaf",
+   "kind": "pla",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    10.0,
+    10.0,
+    10.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S06",
+   "name": "nose_lock_bolt",
+   "kind": "skewer",
+   "watertight": true,
+   "volume_ok": true,
+   "extents": [
+    28.0,
+    3.0,
+    2.9
+   ],
+   "fits_printer": null
+  }
+ ],
+ "nav_clear_open_mm": 63.0,
+ "nav_clear_closed_mm": -57.8865,
+ "all_pla_fit_245": true,
+ "all_watertight": true
+}

@@ -1,0 +1,48 @@
+pid,file,kind,printable,qty,description
+W05,W05_top_chord_ply.stl,wood,no,6,Top chord ply
+W06,W06_top_chord_ply.stl,wood,no,2,Top chord ply
+W07,W07_top_chord_ply.stl,wood,no,2,Top chord ply
+W08,W08_top_chord_ply.stl,wood,no,4,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,6,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W03,W03_bottom_chord_ply.stl,wood,no,2,Bottom chord ply
+W04,W04_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W14,W14_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W09,W09_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W11,W11_web_diagonal_outer_face.stl,wood,no,10,Web diagonal (outer face)
+W10,W10_web_diagonal_inner_face.stl,wood,no,10,Web diagonal (inner face)
+W12,W12_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W13,W13_web_post_inner_face.stl,wood,no,2,Web post (inner face)
+W15,W15_deck_plank_half_stick.stl,wood,no,27,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,7,Bottom lateral strut (skewer)
+P12,P12_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P01,P01_heel_hinge_knuckle.stl,pla,yes,1,Heel hinge knuckle
+P13,P13_heel_hinge_bearing_block.stl,pla,yes,2,Heel hinge bearing block
+S07,S07_heel_hinge_pin_skewer_stub.stl,skewer,no,2,Heel hinge pin (skewer stub)
+P02,P02_heel_hinge_knuckle.stl,pla,yes,1,Heel hinge knuckle
+P14,P14_tower_base.stl,pla,yes,2,Tower base
+S08,S08_tower_leg_skewer.stl,skewer,no,8,Tower leg (skewer)
+W20,W20_tower_face_brace.stl,wood,no,12,Tower face brace
+P15,P15_tower_cap_with_axle_bore.stl,pla,yes,2,Tower cap with axle bore
+W16,W16_balance_beam_ply.stl,wood,no,10,Balance beam ply
+W17,W17_balance_beam_ply.stl,wood,no,2,Balance beam ply
+W18,W18_balance_beam_ply.stl,wood,no,2,Balance beam ply
+W19,W19_balance_beam_ply.stl,wood,no,2,Balance beam ply
+P04,P04_beam_pivot_hub.stl,pla,yes,2,Beam pivot hub
+S05,S05_beam_pivot_axle_skewer_stub.stl,skewer,no,2,Beam pivot axle (skewer stub)
+S02,S02_beam_front_cross_tie.stl,skewer,no,1,Beam front cross-tie
+P03,P03_string_lug_leaf.stl,pla,yes,2,String lug (leaf)
+P09,P09_counterweight_box_4_x_m10_nuts.stl,pla,yes,2,Counterweight box (4 x M10 nuts)
+H01,H01_m10_hex_nuts_ballast.stl,steel,no,2,M10 hex nuts (ballast)
+P08,P08_winch_frame.stl,pla,yes,1,Winch frame
+P07,P07_winch_drum_with_ratchet_wheel.stl,pla,yes,1,Winch drum with ratchet wheel
+P06,P06_ratchet_pawl.stl,pla,yes,1,Ratchet pawl
+P05,P05_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+S04,S04_winch_axle_skewer.stl,skewer,no,1,Winch axle (skewer)
+S03,S03_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+P11,P11_guide_pulley_lug_on_tower.stl,pla,yes,2,Guide pulley lug (on tower)
+S06,S06_guide_pulley_axle.stl,skewer,no,2,Guide pulley axle
+P10,P10_guide_pulley_20_mm.stl,pla,yes,2,Guide pulley 20 mm
+P16,P16_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P17,P17_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S09,S09_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)

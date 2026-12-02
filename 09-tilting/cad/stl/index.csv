@@ -1,0 +1,23 @@
+pid,file,kind,printable,qty,description
+P04,P04_tilt_hub_axle_spine_and_arch_sockets.stl,pla,yes,1,"Tilt hub (axle, spine and arch sockets)"
+P11,P11_bearing_pedestal_seat.stl,pla,yes,2,Bearing pedestal (seat)
+P10,P10_axle_bearing_block.stl,pla,yes,2,Axle bearing block
+S02,S02_hub_axle_stub_skewer.stl,skewer,no,2,Hub axle stub (skewer)
+P05,P05_tilt_hub_axle_spine_and_arch_sockets.stl,pla,yes,1,"Tilt hub (axle, spine and arch sockets)"
+W05,W05_spine_flange_stick.stl,wood,no,16,Spine flange stick
+W07,W07_spine_web_stick.stl,wood,no,8,Spine web stick
+W09,W09_deck_plank_half_stick.stl,wood,no,12,Deck plank (half stick)
+W06,W06_spine_flange_stick.stl,wood,no,40,Spine flange stick
+W08,W08_spine_web_stick.stl,wood,no,20,Spine web stick
+P03,P03_spine_collar_hanger_eyelet.stl,pla,yes,6,Spine collar (hanger eyelet)
+W01,W01_arch_ply_stick.stl,wood,no,12,Arch ply stick
+W02,W02_arch_ply_stick.stl,wood,no,12,Arch ply stick
+P01,P01_arch_collar_hanger_eyelet.stl,pla,yes,6,Arch collar (hanger eyelet)
+W03,W03_arch_ply_stick.stl,wood,no,12,Arch ply stick
+W04,W04_arch_ply_stick.stl,wood,no,6,Arch ply stick
+P02,P02_gear_sector_40t_m1_5_65_deg.stl,pla,yes,1,Gear sector 40T m1.5 (65 deg)
+P09,P09_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P08,P08_pinion_bearing_block.stl,pla,yes,1,Pinion bearing block
+P07,P07_pinion_12t_m1_5.stl,pla,yes,1,Pinion 12T m1.5
+S01,S01_pinion_shaft.stl,skewer,no,1,Pinion shaft
+P06,P06_crank_30_mm.stl,pla,yes,1,Crank 30 mm

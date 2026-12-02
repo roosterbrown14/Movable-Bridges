@@ -1,0 +1,30 @@
+pid,file,kind,printable,qty,description
+W03,W03_top_chord_ply.stl,wood,no,10,Top chord ply
+W04,W04_top_chord_ply.stl,wood,no,4,Top chord ply
+W01,W01_bottom_chord_ply.stl,wood,no,10,Bottom chord ply
+W02,W02_bottom_chord_ply.stl,wood,no,4,Bottom chord ply
+W10,W10_web_post_outer_face.stl,wood,no,2,Web post (outer face)
+W05,W05_web_diagonal_inner_face.stl,wood,no,2,Web diagonal (inner face)
+W07,W07_web_diagonal_outer_face.stl,wood,no,10,Web diagonal (outer face)
+W06,W06_web_diagonal_inner_face.stl,wood,no,10,Web diagonal (inner face)
+W08,W08_web_diagonal_outer_face.stl,wood,no,2,Web diagonal (outer face)
+W09,W09_web_post_inner_face.stl,wood,no,2,Web post (inner face)
+W11,W11_deck_plank_half_stick.stl,wood,no,31,Deck plank (half stick)
+S01,S01_bottom_lateral_strut_skewer.stl,skewer,no,7,Bottom lateral strut (skewer)
+P08,P08_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P01,P01_rolling_segment_r55_m2_toothed.stl,pla,yes,2,Rolling segment R55 m2 (toothed)
+P09,P09_track_rack_15t_m2.stl,pla,yes,2,Track rack 15T m2
+S05,S05_ballast_pin.stl,skewer,no,1,Ballast pin
+P07,P07_counterweight_box_6_x_m10_nuts.stl,pla,yes,1,Counterweight box (6 x M10 nuts)
+H01,H01_m10_hex_nuts_ballast.stl,steel,no,1,M10 hex nuts (ballast)
+P06,P06_bearing_pedestal_seat.stl,pla,yes,1,Bearing pedestal (seat)
+P05,P05_winch_frame.stl,pla,yes,1,Winch frame
+P04,P04_winch_drum_with_ratchet_wheel.stl,pla,yes,1,Winch drum with ratchet wheel
+P03,P03_ratchet_pawl.stl,pla,yes,1,Ratchet pawl
+P02,P02_crank_30_mm.stl,pla,yes,1,Crank 30 mm
+S04,S04_winch_axle_skewer.stl,skewer,no,1,Winch axle (skewer)
+S02,S02_pawl_pivot_pin.stl,skewer,no,1,Pawl pivot pin
+S03,S03_segment_centre_stub_line_anchor.stl,skewer,no,2,Segment centre stub (line anchor)
+P10,P10_lock_bolt_guide_fixed.stl,pla,yes,1,Lock bolt guide (fixed)
+P11,P11_lock_bolt_guide_on_leaf.stl,pla,yes,1,Lock bolt guide (on leaf)
+S06,S06_lock_bolt_skewer.stl,skewer,no,1,Lock bolt (skewer)
