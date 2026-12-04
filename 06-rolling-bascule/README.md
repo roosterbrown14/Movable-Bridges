@@ -1,6 +1,6 @@
 # D06 Rolling bascule (Scherzer)
 
-The leaf rolls back on toothed segments as it rises 80 deg; no fixed hinge.
+The leaf rolls back on toothed segments as it rises 80°; no fixed hinge.
 
 ![closed](renders/iso_closed.png)
 
@@ -15,8 +15,8 @@ The leaf rolls back on toothed segments as it rises 80 deg; no fixed hinge.
 | Bridge mass (excl. ballast) | 194 g (wood + skewer 79 g, PLA 101 g, glue 9 g) |
 | Ballast | 62 g (6 x M10 nut) |
 | Strength-to-weight | 203 x own weight |
-| Peak operating torque / handle force | 15 N mm / 0.49 N |
-| Boat clearance when open | 63 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 15 N·mm / 0.49 N |
+| Boat clearance when open | 63 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$6.50 CAD** |
 | Materials | 68 craft sticks, 3 skewers, 3.81 m string, 9 g glue, 106 g PLA |
 
@@ -26,7 +26,7 @@ The leaf rolls back on toothed segments as it rises 80 deg; no fixed hinge.
 
 ## Concept
 
-In a **rolling bascule** the leaf has no trunnion. Its heel is shaped as a circular segment that rolls along a flat track, so as the leaf rises it also moves back from the channel. Two printed toothed segments (pitch radius 55 mm) are glued to the outer faces of the heel and mesh with printed racks on abutment A, so they cannot slip. When closed, the segments sit on the racks and the nose rests on the seat at B: structurally a simply supported span with a rocking support. Opening 80 deg rolls the heel back 77 mm, which keeps the raised leaf well out of the channel.
+In a **rolling bascule** the leaf has no trunnion. Its heel is shaped as a circular segment that rolls along a flat track, so as the leaf rises it also moves back from the channel. Two printed toothed segments (pitch radius 55 mm) are glued to the outer faces of the heel and mesh with printed racks on abutment A, so they cannot slip. When closed, the segments sit on the racks and the nose rests on the seat at B: structurally a simply supported span with a rocking support. Opening 80° rolls the heel back 77 mm, which keeps the raised leaf well out of the channel.
 
 ## Opening mechanism
 
@@ -52,7 +52,7 @@ In a **rolling bascule** the leaf has no trunnion. Its heel is shaped as a circu
 
 ### Optional Arduino automation
 
-Optional: 28BYJ-48 directly on the winch axle (peak about 15 N mm, half the motor's usable torque). Firmware profile `BRIDGE_ID 6`. Wiring and firmware: [electronics](../electronics/README.md), [firmware](../firmware/bridge_controller/).
+Optional: 28BYJ-48 directly on the winch axle (peak about 15 N·mm, half the motor's usable torque). Firmware profile `BRIDGE_ID 6`. Wiring and firmware: [electronics](../electronics/README.md), [firmware](../firmware/bridge_controller/).
 
 ## Engineering results
 
@@ -177,7 +177,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (15.8 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

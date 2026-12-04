@@ -15,8 +15,8 @@ The whole span rises 85 mm on four counterweighted ropes between four lattice to
 | Bridge mass (excl. ballast) | 233 g (wood + skewer 106 g, PLA 112 g, glue 8 g) |
 | Ballast | 42 g (4 x M10 nut) |
 | Strength-to-weight | 168 x own weight |
-| Peak operating torque / handle force | 5 N mm / 0.16 N |
-| Boat clearance when open | 9 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 5 N·mm / 0.16 N |
+| Boat clearance when open | 9 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$6.92 CAD** |
 | Materials | 78 craft sticks, 18 skewers, 5.33 m string, 8 g glue, 118 g PLA |
 
@@ -42,7 +42,7 @@ A simply supported 286 mm Warren deck truss sits on printed seats at both abutme
 
 ### Operation (manual, default)
 
-1. Turn the crank (about 1 turn, 325 deg) until the pawl holds the span at the top.
+1. Turn the crank (about 1 turn, 325°) until the pawl holds the span at the top.
 2. To lower: hold the crank, lift the pawl, let the span down onto its seats.
 
 ### Locking
@@ -120,8 +120,8 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P09 | Bearing pedestal (seat) | 2 | 0.2 | 3 | 25 % | top face down (flat on bed) | none | 16.0 |
 | P10 | Tower base | 4 | 0.2 | 3 | 25 % | base flat | none | 5.2 |
 | P11 | Tower cap with axle bore | 4 | 0.2 | 3 | 25 % | top face down | none | 3.5 |
-| P04 | Lift pulley 30 mm | 4 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 3.5 |
-| P08 | Sync pulley 16 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 1.3 |
+| P04 | Lift pulley 30 mm | 4 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 3.5 |
+| P08 | Sync pulley 16 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 1.3 |
 | P03 | Crank 30 mm | 1 | 0.2 | 3 | 60 % | arm flat, peg up | none | 3.0 |
 | P07 | Ratchet wheel | 1 | 0.2 | 3 | 60 % | flat | none | 2.8 |
 | P05 | Pawl lug (on tower cap) | 1 | 0.2 | 3 | 60 % | flat | none | 0.7 |
@@ -176,7 +176,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (15.7 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

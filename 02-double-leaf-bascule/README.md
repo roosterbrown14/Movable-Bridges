@@ -1,6 +1,6 @@
 # D02 Double-leaf bascule
 
-Two balanced leaves rise 80 deg from each abutment; tail hold-downs carry the live load.
+Two balanced leaves rise 80° from each abutment; tail hold-downs carry the live load.
 
 ![closed](renders/iso_closed.png)
 
@@ -15,8 +15,8 @@ Two balanced leaves rise 80 deg from each abutment; tail hold-downs carry the li
 | Bridge mass (excl. ballast) | 255 g (wood + skewer 113 g, PLA 122 g, glue 12 g) |
 | Ballast | 21 g (2 x M10 nut) |
 | Strength-to-weight | 70 x own weight |
-| Peak operating torque / handle force | 28 N mm / 0.93 N |
-| Boat clearance when open | 31 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 28 N·mm / 0.93 N |
+| Boat clearance when open | 31 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$7.11 CAD** |
 | Materials | 102 craft sticks, 4 skewers, 5.94 m string, 12 g glue, 128 g PLA |
 
@@ -32,7 +32,7 @@ Two 220 mm deck-truss leaves meet at midspan with a 2 mm gap. Each leaf turns on
 
 * Each leaf has its own **ratchet winch** on the land behind the pit. The winch line runs down to a pulley on the pit floor and up to the counterweight box under the tail. Winding in pulls the tail down, so the leaf opens.
 * The leaves are slightly nose-heavy (about 10 %), so they close under gravity when the pawl is lifted and the winch is let out under control.
-* Opening angle 80 deg; at that angle the tips are 30 mm outside the boat channel.
+* Opening angle 80°; at that angle the tips are 30 mm outside the boat channel.
 
 ![opening animation](animations/opening.gif)
 
@@ -124,7 +124,7 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P07 | Tail hold-down | 4 | 0.2 | 3 | 40 % | on its side (post flat on bed) | none | 5.5 |
 | P06 | Counterweight box (1 x M10 nuts) | 2 | 0.2 | 3 | 15 % | open side up | none | 4.3 |
 | P08 | Pit pulley bracket | 2 | 0.2 | 3 | 25 % | base flat on bed | none (bore is a horizontal 3.4 mm hole: bridges cleanly) | 2.8 |
-| P09 | Pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 1.6 |
+| P09 | Pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 1.6 |
 | P05 | Winch frame | 2 | 0.2 | 3 | 25 % | base flat | none | 11.4 |
 | P04 | Winch drum with ratchet wheel | 2 | 0.2 | 3 | 50 % | axis vertical, crank arm down | none | 7.2 |
 | P03 | Ratchet pawl | 2 | 0.2 | 3 | 100 % | flat | none | 0.3 |
@@ -178,7 +178,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (7.1 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

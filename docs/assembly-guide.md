@@ -7,7 +7,7 @@ they all use. Read it once before you start.
 
 | Item | Notes |
 |---|---|
-| Low-temperature mini glue gun (7 mm sticks) | Low-temp (about 120 C) EVA is kinder to PLA and fingers; full-temp glue is stronger but softens PLA |
+| Low-temperature mini glue gun (7 mm sticks) | Low-temp (about 120 °C) EVA is kinder to PLA and fingers; full-temp glue is stronger but softens PLA |
 | Craft knife + steel ruler + cutting mat | Score each stick 4-5 times from both faces; do not try to cut in one pass |
 | Flush cutters / side snips | Fast for skewers and square cuts on sticks |
 | 3.2 mm drill bit (pin vise or drill) | For holes through PLA hubs and laminated stick beams |
@@ -19,13 +19,13 @@ they all use. Read it once before you start.
 
 ## 2. Standard stock and cutting
 
-* **Craft sticks** 114 x 10 x 2 mm. Square-cut pieces come from the middle 104 mm (the rounded ends are discarded).
+* **Craft sticks** 114 × 10 × 2 mm. Square-cut pieces come from the middle 104 mm (the rounded ends are discarded).
   Deck planks are half sticks that keep one rounded end.
-* **Skewers** 3 x 300 mm. Trim 8 mm off each end (point and butt), leaving 284 mm usable.
+* **Skewers** 3 × 300 mm. Trim 8 mm off each end (point and butt), leaving 284 mm usable.
 * Each design's **cutting diagram** (`drawings/cutting_diagram.png`) and **cutting list** (`bom/cutting_list.csv`)
   show which pieces come from which stick, with 1 mm kerf.
 * Use the **cutting guide** jig: drop a skewer stop pin into the hole at the required length and slide the stick
-  against it. There are knife slots for 90, 45 and 30 deg. Angled web ends are marked directly from the 1:1 template.
+  against it. There are knife slots for 90, 45 and 30°. Angled web ends are marked directly from the 1:1 template.
 * Sort sticks before you start. Use the straightest, knot-free ones for chords; slightly curved ones are fine for
   deck planks and short webs.
 
@@ -81,5 +81,5 @@ effective strength compared with a careless joint:
 ## 8. Final checks before operating
 
 * Operate by hand slowly through the full travel twice and watch for rubbing, string snags or gear skipping.
-* Check that the open bridge clears a 90 x 180 mm card "boat" held in the channel.
+* Check that the open bridge clears a 90 × 180 mm card "boat" held in the channel.
 * Check that every lock engages fully when closed.

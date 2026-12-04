@@ -15,8 +15,8 @@ Three nested box-beam stages slide into each other; stage 3 travels twice as far
 | Bridge mass (excl. ballast) | 369 g (wood + skewer 260 g, PLA 78 g, glue 29 g) |
 | Ballast | 0 g (0 x M10 nut) |
 | Strength-to-weight | 63 x own weight |
-| Peak operating torque / handle force | 6 N mm / 0.21 N |
-| Boat clearance when open | 65 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 6 N·mm / 0.21 N |
+| Boat clearance when open | 65 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$7.49 CAD** |
 | Materials | 200 craft sticks, 1 skewers, 1.84 m string, 29 g glue, 82 g PLA |
 
@@ -26,7 +26,7 @@ Three nested box-beam stages slide into each other; stage 3 travels twice as far
 
 ## Concept
 
-A **telescoping** bridge shortens itself instead of lifting or turning. Three box beams nest like a telescope. Stage 1 (69 x 60 mm) is fixed on the land on two pedestals and held down at its rear. Stage 2 (63 x 48) slides inside it, and stage 3 (57 x 36, the 57 mm deck) slides inside stage 2. Extended, the stages overlap by 60 mm and stage 3's tip rests on the seat at B. Retracted, everything nests inside stage 1, entirely behind the abutment face. Each overlap is a moment connection made of two pairs of slider pads (front-bottom and rear-top). It is the heaviest design because the stages must be hollow and closed, but the channel is left completely clear with nothing raised.
+A **telescoping** bridge shortens itself instead of lifting or turning. Three box beams nest like a telescope. Stage 1 (69 × 60 mm) is fixed on the land on two pedestals and held down at its rear. Stage 2 (63 × 48) slides inside it, and stage 3 (57 × 36, the 57 mm deck) slides inside stage 2. Extended, the stages overlap by 60 mm and stage 3's tip rests on the seat at B. Retracted, everything nests inside stage 1, entirely behind the abutment face. Each overlap is a moment connection made of two pairs of slider pads (front-bottom and rear-top). It is the heaviest design because the stages must be hollow and closed, but the channel is left completely clear with nothing raised.
 
 ## Opening mechanism
 
@@ -120,11 +120,11 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 |---|---|---|---|---|---|---|---|---|
 | P10 | Bearing pedestal (seat) | 4 | 0.2 | 3 | 25 % | top face down (flat on bed) | none | 6.0 |
 | P11 | Bearing pedestal (seat) | 1 | 0.2 | 3 | 25 % | top face down (flat on bed) | none | 20.3 |
-| P05 | Slider pad 16 x 16 x 1 | 16 | 0.2 | 3 | 60 % | flat | none | 0.3 |
+| P05 | Slider pad 16 × 16 × 1 | 16 | 0.2 | 3 | 60 % | flat | none | 0.3 |
 | P01 | Cable lug (through the flange slot) | 1 | 0.2 | 3 | 25 % | base flat | none (bore is horizontal 3.4 mm) | 0.5 |
 | P02 | Cable lug (through the flange slot) | 2 | 0.2 | 3 | 25 % | base flat | none (bore is horizontal 3.4 mm) | 0.7 |
 | P03 | Cable lug (through the flange slot) | 1 | 0.2 | 3 | 25 % | base flat | none (bore is horizontal 3.4 mm) | 0.9 |
-| P04 | Cable pulley 12 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 0.5 |
+| P04 | Cable pulley 12 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 0.5 |
 | P09 | Winch frame | 1 | 0.2 | 3 | 25 % | base flat | none | 10.8 |
 | P08 | Winch drum with ratchet wheel | 1 | 0.2 | 3 | 50 % | axis vertical, crank arm down | none | 7.2 |
 | P07 | Ratchet pawl | 1 | 0.2 | 3 | 100 % | flat | none | 0.3 |
@@ -179,7 +179,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (9.3 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

@@ -15,8 +15,8 @@ Three hinged segments fold up like a carpenter's rule onto the land (Z-fold).
 | Bridge mass (excl. ballast) | 203 g (wood + skewer 86 g, PLA 102 g, glue 9 g) |
 | Ballast | 0 g (0 x M10 nut) |
 | Strength-to-weight | 96 x own weight |
-| Peak operating torque / handle force | 38 N mm / 1.26 N |
-| Boat clearance when open | 63 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 38 N·mm / 1.26 N |
+| Boat clearance when open | 63 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$5.40 CAD** |
 | Materials | 76 craft sticks, 7 skewers, 5.03 m string, 9 g glue, 107 g PLA |
 
@@ -37,7 +37,7 @@ The joints are the weak links. The analysis checks the pins and the latch direct
 
 * Segment 1 turns on stub pins at hinge A on printed bearing blocks.
 * A lattice **mast** behind the abutment carries two pulleys. String S1 runs to the tip of segment 1 and string S3 to the tip of segment 3, each on its own ratchet winch at the mast foot.
-* Hauling S1 lifts segment 1. Segment 2 hangs from the deck-level hinge, and hauling S3 folds segment 3 back up against it. Folded angles are 90 / 268 / 92 deg, so the faces diverge slightly and never jam.
+* Hauling S1 lifts segment 1. Segment 2 hangs from the deck-level hinge, and hauling S3 folds segment 3 back up against it. Folded angles are 90 / 268 / 92°, so the faces diverge slightly and never jam.
 
 ![opening animation](animations/opening.gif)
 
@@ -85,7 +85,7 @@ Lowest predicted failure modes:
 
 ### Design-specific assumptions
 
-* The fold sequence follows the scheduled angles (segment 1 up 90 deg, segment 2 +178 deg relative to it about the deck hinge, segment 3 -176 deg relative about the bottom hinge). In practice, gravity and the two strings set segment 2's angle.
+* The fold sequence follows the scheduled angles (segment 1 up 90°, segment 2 +178° relative to it about the deck hinge, segment 3 -176° relative about the bottom hinge). In practice, gravity and the two strings set segment 2's angle.
 * Hinge pins: single-shear 3 mm skewer stubs (106 N each). Latch: limited by the same pin (hook bending capacity is higher).
 * Bearing pads at joint 2-3 are in full contact when closed (adjust with a drop of glue if there is a gap).
 
@@ -136,7 +136,7 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P06 | Hinge knuckle (plate) | 1 | 0.2 | 3 | 50 % | plate flat | none | 1.0 |
 | P15 | Tower base | 1 | 0.2 | 3 | 25 % | base flat | none | 5.2 |
 | P16 | Tower cap with axle bore | 1 | 0.2 | 3 | 25 % | top face down | none | 3.5 |
-| P12 | Pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 1.6 |
+| P12 | Pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 1.6 |
 | P11 | Winch frame | 2 | 0.2 | 3 | 25 % | base flat | none | 11.4 |
 | P10 | Winch drum with ratchet wheel | 2 | 0.2 | 3 | 50 % | axis vertical, crank arm down | none | 7.2 |
 | P09 | Ratchet pawl | 2 | 0.2 | 3 | 100 % | flat | none | 0.3 |
@@ -192,7 +192,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (7.8 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

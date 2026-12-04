@@ -19,31 +19,31 @@ a bill of materials with cutting diagrams, numbered assembly steps with images, 
 
 | Design | Closed | Opening |
 |---|---|---|
-| **[D01 Single-leaf trunnion bascule](01-single-leaf-bascule/README.md)**<br>One rigid leaf rotates 82 deg about stub trunnions; gear-sector and crank drive. | ![](01-single-leaf-bascule/renders/iso_closed.png) | ![](01-single-leaf-bascule/animations/opening.gif) |
-| **[D02 Double-leaf bascule](02-double-leaf-bascule/README.md)**<br>Two balanced leaves rise 80 deg from each abutment; tail hold-downs carry the live load. | ![](02-double-leaf-bascule/renders/iso_closed.png) | ![](02-double-leaf-bascule/animations/opening.gif) |
+| **[D01 Single-leaf trunnion bascule](01-single-leaf-bascule/README.md)**<br>One rigid leaf rotates 82° about stub trunnions; gear-sector and crank drive. | ![](01-single-leaf-bascule/renders/iso_closed.png) | ![](01-single-leaf-bascule/animations/opening.gif) |
+| **[D02 Double-leaf bascule](02-double-leaf-bascule/README.md)**<br>Two balanced leaves rise 80° from each abutment; tail hold-downs carry the live load. | ![](02-double-leaf-bascule/renders/iso_closed.png) | ![](02-double-leaf-bascule/animations/opening.gif) |
 | **[D03 Vertical lift bridge](03-vertical-lift/README.md)**<br>The whole span rises 85 mm on four counterweighted ropes between four lattice towers. | ![](03-vertical-lift/renders/iso_closed.png) | ![](03-vertical-lift/animations/opening.gif) |
-| **[D04 Centre-pivot swing bridge](04-central-pivot-swing/README.md)**<br>A balanced 604 mm span turns 90 deg in plan on a printed geared turntable. | ![](04-central-pivot-swing/renders/iso_closed.png) | ![](04-central-pivot-swing/animations/opening.gif) |
+| **[D04 Centre-pivot swing bridge](04-central-pivot-swing/README.md)**<br>A balanced 604 mm span turns 90° in plan on a printed geared turntable. | ![](04-central-pivot-swing/renders/iso_closed.png) | ![](04-central-pivot-swing/animations/opening.gif) |
 | **[D05 Retractable sliding bridge](05-retractable-sliding/README.md)**<br>The whole span rolls straight back 270 mm onto the land on printed rollers (rack and pinion). | ![](05-retractable-sliding/renders/iso_closed.png) | ![](05-retractable-sliding/animations/opening.gif) |
-| **[D06 Rolling bascule (Scherzer)](06-rolling-bascule/README.md)**<br>The leaf rolls back on toothed segments as it rises 80 deg; no fixed hinge. | ![](06-rolling-bascule/renders/iso_closed.png) | ![](06-rolling-bascule/animations/opening.gif) |
+| **[D06 Rolling bascule (Scherzer)](06-rolling-bascule/README.md)**<br>The leaf rolls back on toothed segments as it rises 80°; no fixed hinge. | ![](06-rolling-bascule/renders/iso_closed.png) | ![](06-rolling-bascule/animations/opening.gif) |
 | **[D07 Folding articulated bridge](07-folding-articulated/README.md)**<br>Three hinged segments fold up like a carpenter's rule onto the land (Z-fold). | ![](07-folding-articulated/renders/iso_closed.png) | ![](07-folding-articulated/animations/opening.gif) |
 | **[D08 Counterweighted drawbridge (balance beam)](08-counterweighted-drawbridge/README.md)**<br>Dutch-style drawbridge: overhead balance beams and strings form a parallelogram that balances the leaf at every angle. | ![](08-counterweighted-drawbridge/renders/iso_closed.png) | ![](08-counterweighted-drawbridge/animations/opening.gif) |
-| **[D09 Tilting bridge (eyelid)](09-tilting/README.md)**<br>A plan-curved deck and its arch tilt 45 deg together about the bridge axis, like an eyelid. | ![](09-tilting/renders/iso_closed.png) | ![](09-tilting/animations/opening.gif) |
+| **[D09 Tilting bridge (eyelid)](09-tilting/README.md)**<br>A plan-curved deck and its arch tilt 45° together about the bridge axis, like an eyelid. | ![](09-tilting/renders/iso_closed.png) | ![](09-tilting/animations/opening.gif) |
 | **[D10 Telescoping bridge (3 stages)](10-telescoping/README.md)**<br>Three nested box-beam stages slide into each other; stage 3 travels twice as far as stage 2. | ![](10-telescoping/renders/iso_closed.png) | ![](10-telescoping/animations/opening.gif) |
 
 ## Results at a glance (estimates)
 
 | Design | Failure load | Working load | Mass | Strength/weight | Cost | Complexity | Peak torque | Overall rank |
 |---|---|---|---|---|---|---|---|---|
-| [D01 Single-leaf trunnion bascule](01-single-leaf-bascule/README.md) | 40.5 kg | 16.2 kg | 147 g | 276x | $3.74 | 16.5 | 35 N mm | **1** |
-| [D02 Double-leaf bascule](02-double-leaf-bascule/README.md) | 17.7 kg | 7.1 kg | 255 g | 70x | $7.11 | 35.5 | 28 N mm | **9** |
-| [D03 Vertical lift bridge](03-vertical-lift/README.md) | 39.2 kg | 15.7 kg | 233 g | 168x | $6.92 | 41.5 | 5 N mm | **6** |
-| [D04 Centre-pivot swing bridge](04-central-pivot-swing/README.md) | 39.5 kg | 15.8 kg | 260 g | 152x | $6.28 | 20.0 | 2 N mm | **3** |
-| [D05 Retractable sliding bridge](05-retractable-sliding/README.md) | 40.5 kg | 16.2 kg | 273 g | 149x | $7.10 | 33.0 | 1 N mm | **4** |
-| [D06 Rolling bascule](06-rolling-bascule/README.md) | 39.4 kg | 15.8 kg | 194 g | 203x | $6.50 | 19.5 | 15 N mm | **2** |
-| [D07 Folding articulated bridge](07-folding-articulated/README.md) | 19.6 kg | 7.8 kg | 203 g | 96x | $5.40 | 45.5 | 38 N mm | **7** |
-| [D08 Counterweighted drawbridge](08-counterweighted-drawbridge/README.md) | 38.2 kg | 15.3 kg | 217 g | 176x | $7.49 | 33.5 | 4 N mm | **5** |
-| [D09 Tilting bridge](09-tilting/README.md) | 18.1 kg | 7.2 kg | 252 g | 72x | $6.31 | 24.5 | 24 N mm | **8** |
-| [D10 Telescoping bridge](10-telescoping/README.md) | 23.1 kg | 9.3 kg | 369 g | 63x | $7.49 | 40.5 | 6 N mm | **10** |
+| [D01 Single-leaf trunnion bascule](01-single-leaf-bascule/README.md) | 40.5 kg | 16.2 kg | 147 g | 276× | $3.74 | 16.5 | 35 N·mm | **1** |
+| [D02 Double-leaf bascule](02-double-leaf-bascule/README.md) | 17.7 kg | 7.1 kg | 255 g | 70× | $7.11 | 35.5 | 28 N·mm | **9** |
+| [D03 Vertical lift bridge](03-vertical-lift/README.md) | 39.2 kg | 15.7 kg | 233 g | 168× | $6.92 | 41.5 | 5 N·mm | **6** |
+| [D04 Centre-pivot swing bridge](04-central-pivot-swing/README.md) | 39.5 kg | 15.8 kg | 260 g | 152× | $6.28 | 20.0 | 2 N·mm | **3** |
+| [D05 Retractable sliding bridge](05-retractable-sliding/README.md) | 40.5 kg | 16.2 kg | 273 g | 149× | $7.10 | 33.0 | 1 N·mm | **4** |
+| [D06 Rolling bascule](06-rolling-bascule/README.md) | 39.4 kg | 15.8 kg | 194 g | 203× | $6.50 | 19.5 | 15 N·mm | **2** |
+| [D07 Folding articulated bridge](07-folding-articulated/README.md) | 19.6 kg | 7.8 kg | 203 g | 96× | $5.40 | 45.5 | 38 N·mm | **7** |
+| [D08 Counterweighted drawbridge](08-counterweighted-drawbridge/README.md) | 38.2 kg | 15.3 kg | 217 g | 176× | $7.49 | 33.5 | 4 N·mm | **5** |
+| [D09 Tilting bridge](09-tilting/README.md) | 18.1 kg | 7.2 kg | 252 g | 72× | $6.31 | 24.5 | 24 N·mm | **8** |
+| [D10 Telescoping bridge](10-telescoping/README.md) | 23.1 kg | 9.3 kg | 369 g | 63× | $7.49 | 40.5 | 6 N·mm | **10** |
 
 Full comparison: [comparative engineering report](docs/engineering-report.md), [`data/comparison.csv`](data/comparison.csv).
 
@@ -51,7 +51,7 @@ Full comparison: [comparative engineering report](docs/engineering-report.md), [
   simply supported truss bridges cluster at 38-41 kg, limited by **hot-glue web joints**.
 * **Most efficient:** D01, at 276 times its own weight.
 * **Weakest:** designs with a pin or joint in the main load path (D02 trunnions, D07 hinges, D09 hub axles; 17-20 kg).
-* **Easiest to operate:** balanced or horizontal mechanisms (D03, D04, D05, D08, D10), at under 6 N mm on the crank.
+* **Easiest to operate:** balanced or horizontal mechanisms (D03, D04, D05, D08, D10), at under 6 N·mm on the crank.
 
 ## Engineering objectives and requirements
 
@@ -59,8 +59,8 @@ Full comparison: [comparative engineering report](docs/engineering-report.md), [
 |---|---|
 | Unsupported span >= 250 mm | Fixed 250 mm test gap; no pier in the channel (the swing bridge pivots on the bank) |
 | Consistent deck width | 57 mm out-to-out (one half craft stick) on every design |
-| Opening large enough for a boat | Geometric check that every open bridge clears a 120 x 180 mm boat envelope; clearances 9-65 mm |
-| Maximise load for the material | Warren deck trusses with deck-braced compression chords and balanced capacities; strength-to-weight 63-276x |
+| Opening large enough for a boat | Geometric check that every open bridge clears a 120 × 180 mm boat envelope; clearances 9-65 mm |
+| Maximise load for the material | Warren deck trusses with deck-braced compression chords and balanced capacities; strength-to-weight 63-276× |
 | Locks where appropriate | Sliding bolt locks, tail hold-downs, joint latches, ratchets, closed stops (see each README) |
 | Manual by default, Arduino optional | Crank on every design; one 10-profile Arduino sketch and wiring diagram for automation |
 | Realistic wood connections | Staggered laminated splices, face-glued webs, clove-hitch strings, PLA hubs and collars, pins through printed bores |
@@ -105,8 +105,8 @@ Building **all ten** needs about:
 
 | Material | Quantity | Est. cost (CAD) |
 |---|---|---|
-| Craft sticks 114 x 10 x 2 mm | 1012 (+10 % spare) | about $18.55 |
-| Bamboo skewers 3 x 300 mm | 54 | about $0.81 |
+| Craft sticks 114 × 10 × 2 mm | 1012 (+10 % spare) | about $18.55 |
+| Bamboo skewers 3 × 300 mm | 54 | about $0.81 |
 | #18 nylon mason line | 42 m | about $5.24 |
 | Hot glue | 135 g (about 47 mini sticks) | about $6.40 |
 | PLA filament | 1037 g | about $25.93 |
@@ -147,7 +147,7 @@ behind a shield.
 
 ## Known limitations
 
-* **Not built, not tested.** Hot-glue strength alone could change the failure loads by +-40 %
+* **Not built, not tested.** Hot-glue strength alone could change the failure loads by ±40 %
   ([sensitivity](charts/sensitivity.png)).
 * **Simplified models.** Trusses are pin-jointed; behaviour is linear up to the first failure; printed parts are
   checked by hand calculation, not FEA.

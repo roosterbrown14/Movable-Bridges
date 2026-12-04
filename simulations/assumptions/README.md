@@ -2,9 +2,9 @@
 
 ## Test definition
 * Clear gap 250 mm. Bridges bear on printed pedestals (or design-specific supports) on abutment blocks.
-* Test load: a rigid 80 x 57 mm block at midspan. On truss bridges the load is spread along the top chords under
+* Test load: a rigid 80 × 57 mm block at midspan. On truss bridges the load is spread along the top chords under
   the block and lumped to nodes; on D09 and D10 it is applied at the deck node nearest midspan.
-* Self-weight of every part (CAD volume x density) plus a glue allowance (lap area x 0.3 mm x 1.3 x 0.95 g/cm3) is
+* Self-weight of every part (CAD volume x density) plus a glue allowance (lap area x 0.3 mm x 1.3 × 0.95 g/cm3) is
   included. Ballast and rope pre-tension are point loads.
 * First-failure criterion: the predicted failure load is the test load at which any checked component reaches
   utilisation 1.0. Working load = failure load / 2.5.

@@ -1,6 +1,6 @@
 # D01 Single-leaf trunnion bascule
 
-One rigid leaf rotates 82 deg about stub trunnions; gear-sector and crank drive.
+One rigid leaf rotates 82° about stub trunnions; gear-sector and crank drive.
 
 ![closed](renders/iso_closed.png)
 
@@ -15,8 +15,8 @@ One rigid leaf rotates 82 deg about stub trunnions; gear-sector and crank drive.
 | Bridge mass (excl. ballast) | 147 g (wood + skewer 81 g, PLA 53 g, glue 8 g) |
 | Ballast | 0 g (0 x M10 nut) |
 | Strength-to-weight | 276 x own weight |
-| Peak operating torque / handle force | 35 N mm / 1.16 N |
-| Boat clearance when open | 34 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 35 N·mm / 1.16 N |
+| Boat clearance when open | 34 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$3.74 CAD** |
 | Materials | 72 craft sticks, 2 skewers, 3.19 m string, 9 g glue, 56 g PLA |
 
@@ -26,12 +26,12 @@ One rigid leaf rotates 82 deg about stub trunnions; gear-sector and crank drive.
 
 ## Concept
 
-A single 330 mm Warren deck-truss leaf spans the whole gap. At abutment A it hangs on two 3 mm skewer **stub trunnions** that run in printed bearing towers; at abutment B the nose rests on a printed seat. Opening rotates the leaf 82 deg about the trunnion so the whole channel is clear. This is the classic fixed-trunnion ("Chicago") bascule without a counterweight: the leaf weighs well under 100 g, so the crank force stays around 1-2 N without one.
+A single 330 mm Warren deck-truss leaf spans the whole gap. At abutment A it hangs on two 3 mm skewer **stub trunnions** that run in printed bearing towers; at abutment B the nose rests on a printed seat. Opening rotates the leaf 82° about the trunnion so the whole channel is clear. This is the classic fixed-trunnion ("Chicago") bascule without a counterweight: the leaf weighs well under 100 g, so the crank force stays around 1-2 N without one.
 
 ## Opening mechanism
 
 * A 40-tooth (module 1.5) **gear sector** is glued over the +y trunnion hub plate and turns with the leaf.
-* A 12-tooth **pinion** on a skewer shaft meshes with it from behind; a separate **crank** (30 mm radius) on the outer end of the shaft turns the pinion. Ratio 40/12 = 3.33, so 273 deg of crank rotation opens the leaf 82 deg.
+* A 12-tooth **pinion** on a skewer shaft meshes with it from behind; a separate **crank** (30 mm radius) on the outer end of the shaft turns the pinion. Ratio 40/12 = 3.33, so 273° of crank rotation opens the leaf 82°.
 * A **ratchet pawl** drops into the pinion teeth and stops the leaf falling back. Lift the pawl to lower the leaf.
 
 ![opening animation](animations/opening.gif)
@@ -121,7 +121,7 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P02 | Trunnion hub plate | 1 | 0.2 | 3 | 25 % | plate flat on bed, boss up | none | 4.6 |
 | P09 | Trunnion bearing tower | 3 | 0.2 | 3 | 25 % | base flat on bed | none (bore is a horizontal 3.4 mm hole: bridges cleanly) | 4.5 |
 | P03 | Trunnion hub plate | 1 | 0.2 | 3 | 25 % | plate flat on bed, boss up | none | 4.2 |
-| P01 | Gear sector 40T m1.5 (95 deg) | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 3.8 |
+| P01 | Gear sector 40T m1.5 (95°) | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 3.8 |
 | P06 | Pinion 12T m1.5 | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 1.4 |
 | P04 | Crank 30 mm | 1 | 0.2 | 3 | 60 % | arm flat, peg up | none | 3.0 |
 | P05 | Pawl post | 1 | 0.2 | 3 | 25 % | base flat on bed | none (bore is a horizontal 3.4 mm hole: bridges cleanly) | 3.4 |
@@ -176,7 +176,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (16.2 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

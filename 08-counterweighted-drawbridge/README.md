@@ -15,8 +15,8 @@ Dutch-style drawbridge: overhead balance beams and strings form a parallelogram 
 | Bridge mass (excl. ballast) | 217 g (wood + skewer 114 g, PLA 86 g, glue 11 g) |
 | Ballast | 83 g (8 x M10 nut) |
 | Strength-to-weight | 176 x own weight |
-| Peak operating torque / handle force | 4 N mm / 0.14 N |
-| Boat clearance when open | 49 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 4 N·mm / 0.14 N |
+| Boat clearance when open | 49 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$7.49 CAD** |
 | Materials | 92 craft sticks, 11 skewers, 5.11 m string, 11 g glue, 90 g PLA |
 
@@ -30,9 +30,9 @@ This is the classic **Dutch balance-beam drawbridge** (like Amsterdam's Magere B
 
 ## Opening mechanism
 
-* **Balance beams:** 2-ply laminated sticks (4 x 10 mm), 344 mm long, on skewer stub pivots in the tower caps. A skewer cross-tie joins the two front ends so both beams move together.
+* **Balance beams:** 2-ply laminated sticks (4 × 10 mm), 344 mm long, on skewer stub pivots in the tower caps. A skewer cross-tie joins the two front ends so both beams move together.
 * **Ballast:** a printed box of M10 nuts glued under each rear arm (about 80 % balance).
-* **Drive:** each rear arm has a line that runs down to a guide pulley on the inside of its tower, 60 mm below the pivot, and on to one ratchet winch on the abutment. Hauling pulls the rear arms down and the leaf up. The guide pulleys keep the pull effective all the way to 82 deg. The leaf is about 20 % nose-heavy, so it closes under gravity when paid out.
+* **Drive:** each rear arm has a line that runs down to a guide pulley on the inside of its tower, 60 mm below the pivot, and on to one ratchet winch on the abutment. Hauling pulls the rear arms down and the leaf up. The guide pulleys keep the pull effective all the way to 82°. The leaf is about 20 % nose-heavy, so it closes under gravity when paid out.
 
 ![opening animation](animations/opening.gif)
 
@@ -43,7 +43,7 @@ This is the classic **Dutch balance-beam drawbridge** (like Amsterdam's Magere B
 ### Operation (manual, default)
 
 1. Pull the nose lock bolt.
-2. Wind the winch: the rear arms come down, the leaf rises to 82 deg.
+2. Wind the winch: the rear arms come down, the leaf rises to 82°.
 3. To close, lift the pawl and pay out slowly; push the nose bolt in.
 
 ### Locking
@@ -132,7 +132,7 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P06 | Ratchet pawl | 1 | 0.2 | 3 | 100 % | flat | none | 0.3 |
 | P05 | Crank 30 mm | 1 | 0.2 | 3 | 60 % | arm flat, peg up | none | 3.0 |
 | P11 | Guide pulley lug (on tower) | 2 | 0.2 | 3 | 60 % | flat | none | 1.1 |
-| P10 | Guide pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45 deg V) | 1.6 |
+| P10 | Guide pulley 20 mm | 2 | 0.2 | 3 | 40 % | axis vertical | none (groove is a 45° V) | 1.6 |
 | P16 | Lock bolt guide (fixed) | 1 | 0.2 | 3 | 25 % | base flat | none (bore is horizontal 3.4 mm) | 1.6 |
 | P17 | Lock bolt guide (on leaf) | 1 | 0.2 | 3 | 25 % | base flat | none (bore is horizontal 3.4 mm) | 0.9 |
 
@@ -183,7 +183,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (15.3 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

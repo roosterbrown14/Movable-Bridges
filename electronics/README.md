@@ -24,8 +24,8 @@ too with the same pin numbers; nothing here needs an ESP32's extra speed or Wi-F
 | D12 | Limit switch "open" | NO micro-switch to GND | pressed when fully open |
 | A0 | OPEN button | NO push button to GND | hold 1 s to confirm (locks pulled?) |
 | A1 | CLOSE button | NO push button to GND | |
-| A2 | Red traffic light | LED + 220 ohm to GND | bridge moving / open |
-| A3 | Green traffic light | LED + 220 ohm to GND | closed |
+| A2 | Red traffic light | LED + 220 Ω to GND | bridge moving / open |
+| A3 | Green traffic light | LED + 220 Ω to GND | closed |
 | A4 | Buzzer | active 5 V buzzer to GND | warning before movement |
 | 5V / GND | Logic supply | from the 5 V supply **before** the E-stop | so the controller still reports the stop |
 
@@ -33,12 +33,12 @@ too with the same pin numbers; nothing here needs an ESP32's extra speed or Wi-F
 
 | Item | Specification | Notes |
 |---|---|---|
-| 28BYJ-48 (5 V) | unipolar stepper, 64:1 gearbox, 4096 half-steps / rev | about 34 mN m pull-in at low speed; we use **30 N mm** as the usable value |
+| 28BYJ-48 (5 V) | unipolar stepper, 64:1 gearbox, 4096 half-steps / rev | about 34 mN·m pull-in at low speed; we use **30 N·mm** as the usable value |
 | ULN2003 board | 7-channel Darlington, 500 mA per channel | supplied with most 28BYJ-48 kits |
 | Speed | 500-800 half-steps / s, about 7-12 rpm at the output | the firmware ramps up and down |
 
 The torque needed at each bridge's crank is in its README (`charts/opening_torque.png`). Bridges needing more than
-about 30 N mm (D01, D07, and D09 for margin) need an extra printed 3:1 spur reduction between motor and crank shaft
+about 30 N·mm (D01, D07, and D09 for margin) need an extra printed 3:1 spur reduction between motor and crank shaft
 (a 12T pinion on the motor driving a 36T gear on the crank shaft). The firmware profile's `extraRatio` accounts for it.
 
 ## Power budget
@@ -47,7 +47,7 @@ about 30 N mm (D01, D07, and D09 for margin) need an extra printed 3:1 spur redu
 |---|---|
 | Arduino Uno | 50 mA |
 | Each 28BYJ-48 while moving (2 coils on, half-step) | about 170 mA |
-| LEDs (2 x 10 mA) + buzzer (25 mA) | 45 mA |
+| LEDs (2 × 10 mA) + buzzer (25 mA) | 45 mA |
 | **One-motor bridge, moving** | **about 270 mA** |
 | **Two-motor bridge, moving** | **about 440 mA** |
 
@@ -72,7 +72,7 @@ Supply: a **5 V 2 A** USB charger or wall adapter, through a **1 A polyfuse**. H
 | Latching mushroom E-stop, 2-pole NC (22 mm) | 1 | $6 | Amazon.ca |
 | Micro limit switches (KW11 / V-156) | 2 | $1 | Amazon.ca |
 | Push buttons 12 mm | 2 | $1 | |
-| LEDs red + green, 220 ohm resistors | 2 + 2 | $0.50 | |
+| LEDs red + green, 220 Ω resistors | 2 + 2 | $0.50 | |
 | Active buzzer 5 V | 1 | $1 | |
 | 1 A resettable polyfuse | 1 | $0.50 | |
 | 5 V 2 A USB supply + cable / terminal adapter | 1 | $8 | |

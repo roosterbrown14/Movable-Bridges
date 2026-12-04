@@ -1,6 +1,6 @@
 # D04 Centre-pivot swing bridge
 
-A balanced 604 mm span turns 90 deg in plan on a printed geared turntable.
+A balanced 604 mm span turns 90° in plan on a printed geared turntable.
 
 ![closed](renders/iso_closed.png)
 
@@ -15,8 +15,8 @@ A balanced 604 mm span turns 90 deg in plan on a printed geared turntable.
 | Bridge mass (excl. ballast) | 260 g (wood + skewer 152 g, PLA 85 g, glue 16 g) |
 | Ballast | 0 g (0 x M10 nut) |
 | Strength-to-weight | 152 x own weight |
-| Peak operating torque / handle force | 2 N mm / 0.08 N |
-| Boat clearance when open | 63 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 2 N·mm / 0.08 N |
+| Boat clearance when open | 63 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$6.28 CAD** |
 | Materials | 129 craft sticks, 3 skewers, 5.36 m string, 16 g glue, 89 g PLA |
 
@@ -31,7 +31,7 @@ The span is pivoted at its **centre**, so the two arms balance and the turning e
 ## Opening mechanism
 
 * **Turntable:** a fixed printed race (greased ring, 60 mm) with a skewer king-pin; the rotating table is a 48-tooth module-1.5 ring gear with a saddle that holds both bottom chords.
-* **Drive:** a 12-tooth pinion on a vertical skewer shaft, crank on top above deck level. 4:1, so one crank turn swings the span 90 deg.
+* **Drive:** a 12-tooth pinion on a vertical skewer shaft, crank on top above deck level. 4:1, so one crank turn swings the span 90°.
 * The pinion stands in the one quadrant the span never sweeps through.
 
 ![opening animation](animations/opening.gif)
@@ -43,7 +43,7 @@ The span is pivoted at its **centre**, so the two arms balance and the turning e
 ### Operation (manual, default)
 
 1. Pull both lock bolts (land end and abutment B) back into their fixed guides.
-2. Turn the crank one full turn anticlockwise (seen from above); the span swings 90 deg.
+2. Turn the crank one full turn anticlockwise (seen from above); the span swings 90°.
 3. Reverse to close, then push both bolts in.
 
 ### Locking
@@ -174,7 +174,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (15.8 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

@@ -1,6 +1,6 @@
 # D09 Tilting bridge (eyelid)
 
-A plan-curved deck and its arch tilt 45 deg together about the bridge axis, like an eyelid.
+A plan-curved deck and its arch tilt 45° together about the bridge axis, like an eyelid.
 
 ![closed](renders/iso_closed.png)
 
@@ -15,8 +15,8 @@ A plan-curved deck and its arch tilt 45 deg together about the bridge axis, like
 | Bridge mass (excl. ballast) | 252 g (wood + skewer 84 g, PLA 149 g, glue 18 g) |
 | Ballast | 0 g (0 x M10 nut) |
 | Strength-to-weight | 72 x own weight |
-| Peak operating torque / handle force | 24 N mm / 0.79 N |
-| Boat clearance when open | 13 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 24 N·mm / 0.79 N |
+| Boat clearance when open | 13 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$6.31 CAD** |
 | Materials | 69 craft sticks, 1 skewers, 1.17 m string, 18 g glue, 156 g PLA |
 
@@ -26,13 +26,13 @@ A plan-curved deck and its arch tilt 45 deg together about the bridge axis, like
 
 ## Concept
 
-Modelled on the Gateshead Millennium Bridge. The deck is **curved in plan** (circular arc, 100 mm sagitta), with a vertical arch above the straight line between the two hubs. Five string hangers tie the deck to the arch. Deck and arch both fix into two printed end hubs that turn on skewer stub axles along the bridge's own axis. Tilting the whole frame 45 deg about that axis lifts the deck crown about 70 mm above the bearing level at the crown, while the arch tips down to 45 deg on the other side. The boat passes under both. Structurally it is the only design that works in three dimensions: the deck carries load by bending and **torsion**, the hangers pull it towards the arch, and the hubs and axle stubs collect everything.
+Modelled on the Gateshead Millennium Bridge. The deck is **curved in plan** (circular arc, 100 mm sagitta), with a vertical arch above the straight line between the two hubs. Five string hangers tie the deck to the arch. Deck and arch both fix into two printed end hubs that turn on skewer stub axles along the bridge's own axis. Tilting the whole frame 45° about that axis lifts the deck crown about 70 mm above the bearing level at the crown, while the arch tips down to 45° on the other side. The boat passes under both. Structurally it is the only design that works in three dimensions: the deck carries load by bending and **torsion**, the hangers pull it towards the arch, and the hubs and axle stubs collect everything.
 
 ## Opening mechanism
 
-* **Spine:** a 24 x 28 mm box beam of craft sticks (2-ply flanges, stacked-stick webs) in seven straight segments joined by printed **collars** at the kinks. 57 mm deck planks run square across the spine.
-* **Arch:** 3 plies x 2 sticks deep (6 x 20 mm) of laminated craft sticks in seven segments with printed collars.
-* **Drive:** a 40-tooth gear sector glued to hub A's outer face meshes with a 12-tooth pinion on a crank shaft (3.33:1), so 150 deg of crank tilts the frame 45 deg. A ratchet pawl on the pinion holds it.
+* **Spine:** a 24 × 28 mm box beam of craft sticks (2-ply flanges, stacked-stick webs) in seven straight segments joined by printed **collars** at the kinks. 57 mm deck planks run square across the spine.
+* **Arch:** 3 plies x 2 sticks deep (6 × 20 mm) of laminated craft sticks in seven segments with printed collars.
+* **Drive:** a 40-tooth gear sector glued to hub A's outer face meshes with a 12-tooth pinion on a crank shaft (3.33:1), so 150° of crank tilts the frame 45°. A ratchet pawl on the pinion holds it.
 
 ![opening animation](animations/opening.gif)
 
@@ -43,7 +43,7 @@ Modelled on the Gateshead Millennium Bridge. The deck is **curved in plan** (cir
 ### Operation (manual, default)
 
 1. Lift the closed-position stop pawl.
-2. Turn the crank about 150 deg; the deck rises and the arch lowers.
+2. Turn the crank about 150°; the deck rises and the arch lowers.
 3. Reverse to close until the deck sits on its stop.
 
 ### Locking
@@ -52,7 +52,7 @@ The gear train, with a ratchet on the pinion, holds any angle. At the closed pos
 
 ### Optional Arduino automation
 
-Optional: 28BYJ-48 on the pinion shaft. The peak is about 24 N mm at the crank (the unbalanced deck needs about 80 N mm at the hub), which is at the limit of direct drive, so the firmware profile `BRIDGE_ID 9` assumes an extra printed 3:1 reduction for margin. Wiring and firmware: [electronics](../electronics/README.md), [firmware](../firmware/bridge_controller/).
+Optional: 28BYJ-48 on the pinion shaft. The peak is about 24 N·mm at the crank (the unbalanced deck needs about 80 N·mm at the hub), which is at the limit of direct drive, so the firmware profile `BRIDGE_ID 9` assumes an extra printed 3:1 reduction for margin. Wiring and firmware: [electronics](../electronics/README.md), [firmware](../firmware/bridge_controller/).
 
 ## Engineering results
 
@@ -125,7 +125,7 @@ Full table: [bom/bom.md](bom/bom.md) / [bom/bom.csv](bom/bom.csv).
 | P05 | Tilt hub (axle, spine and arch sockets) | 1 | 0.2 | 3 | 40 % | axle boss vertical | tree supports under the sockets | 20.3 |
 | P03 | Spine collar (hanger eyelet) | 6 | 0.2 | 3 | 30 % | flat | none | 5.9 |
 | P01 | Arch collar (hanger eyelet) | 6 | 0.2 | 3 | 30 % | flat | none | 3.0 |
-| P02 | Gear sector 40T m1.5 (65 deg) | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 2.8 |
+| P02 | Gear sector 40T m1.5 (65°) | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 2.8 |
 | P09 | Bearing pedestal (seat) | 1 | 0.2 | 3 | 25 % | top face down (flat on bed) | none | 12.1 |
 | P08 | Pinion bearing block | 1 | 0.2 | 3 | 25 % | base flat on bed | none (bore is a horizontal 3.4 mm hole: bridges cleanly) | 2.7 |
 | P07 | Pinion 12T m1.5 | 1 | 0.2 | 3 | 50 % | flat (axis vertical) | none | 1.4 |
@@ -178,7 +178,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (7.2 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.

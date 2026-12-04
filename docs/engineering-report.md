@@ -19,7 +19,7 @@ To make the comparison fair, every design uses the same:
 | Clear gap between abutment faces | 250 mm |
 | Deck width (out-to-out) | 57 mm (one half craft stick) |
 | Boat navigation envelope | 120 mm wide channel (90 mm beam + 15 mm each side), 180 mm air draft above the water, any length |
-| Test load | Rigid 80 x 57 mm loading block at midspan |
+| Test load | Rigid 80 × 57 mm loading block at midspan |
 | Working load | Predicted failure load / 2.5 |
 | Materials and prices | `bridgelib/materials.py` (section 2) |
 | Drive | Hand crank, 30 mm handle radius; optional 28BYJ-48 stepper |
@@ -35,11 +35,11 @@ strands, and hot-melt EVA supplier lap-shear data.
 
 | Material | Property used | Typical published range | Why reduced |
 |---|---|---|---|
-| Birch craft stick 114 x 10 x 2 mm | E = 10 GPa, f_t = 40 MPa, f_c = 30 MPa, f_b = 55 MPa, 0.65 g/cm3 | clear birch E 11-14 GPa, MOR ~100 MPa | grain run-out, rotary-cut veneer, defects (~40 % of clear wood) |
+| Birch craft stick 114 × 10 × 2 mm | E = 10 GPa, f_t = 40 MPa, f_c = 30 MPa, f_b = 55 MPa, 0.65 g/cm3 | clear birch E 11-14 GPa, MOR about 100 MPa | grain run-out, rotary-cut veneer, defects (about 40 % of clear wood) |
 | Stick across the grain (bearing) | 4 MPa | 5-7 MPa | small bearing areas, edge splits |
-| Bamboo skewer 3 x 300 mm | E = 15 GPa, f_t = 120 MPa, cross-grain shear f_v = 15 MPa | 150-300 MPa tension | machined from culm wall, splits along fibres |
+| Bamboo skewer 3 × 300 mm | E = 15 GPa, f_t = 120 MPa, cross-grain shear f_v = 15 MPa | 150-300 MPa tension | machined from culm wall, splits along fibres |
 | Braided nylon mason line #18 | 200 N break, x 0.6 knot efficiency = **120 N** working | 25-40 kg catalogue | knots |
-| EVA hot glue (mini sticks) | **effective lap shear 1.0 MPa**, G = 20 MPa (joint compliance), film 0.3 mm | 1.5-3 MPa fully wetted | hand-applied beads cover ~50 % |
+| EVA hot glue (mini sticks) | **effective lap shear 1.0 MPa**, G = 20 MPa (joint compliance), film 0.3 mm | 1.5-3 MPa fully wetted | hand-applied beads cover about 50 % |
 | PLA (FDM, 0.2 mm layers) | f_t 35 MPa in-layer, 18 MPa across layers, bore bearing 30 MPa, E = 3 GPa | 50-60 MPa bulk | layer adhesion, infill |
 | M10 hex nut ballast | 10.6 g each | DIN 934 | - |
 
@@ -52,7 +52,7 @@ $7.97/76 m, mini glue sticks $4.00/30, PLA $25/kg, M10 nuts $0.25.
 
 All eight truss bridges use the same **Warren deck truss** cross-section (`bridgelib/truss.py`):
 
-* Two girders at 49 mm chord centres. **Chords** are 2 plies of sticks on edge (4 x 10 mm), glued face to face, with
+* Two girders at 49 mm chord centres. **Chords** are 2 plies of sticks on edge (4 × 10 mm), glued face to face, with
   butt joints staggered half a stick apart. **Webs** are single sticks glued on the chord faces, alternating
   between the outer and inner face so no two webs share a face at a node.
 * **Deck:** 57 mm planks across the top chords. They brace the compression chord continuously.
@@ -71,7 +71,7 @@ The active set of tension-only and compression-only members is re-solved at ever
 
 ### 3.2 Box-beam and arch bridges (D09, D10)
 
-* **D09:** a curved box-beam spine (24 x 28 mm: 2-ply flanges, stacked-stick webs) and a 6 x 20 mm laminated arch.
+* **D09:** a curved box-beam spine (24 × 28 mm: 2-ply flanges, stacked-stick webs) and a 6 × 20 mm laminated arch.
   Both are 3-D Euler-Bernoulli beam elements, with torsion, bending in both planes and axial force. The hangers are
   tension-only bars.
 * **D10:** three nested box beams. Each overlap is modelled with **eight compression-only contact links** (front and
@@ -89,11 +89,11 @@ The active set of tension-only and compression-only members is re-solved at ever
 
 | Component | Check | Typical capacity |
 |---|---|---|
-| Web stick, tension | min(f_t A, tau_glue A_lap) | glue governs: 1.0 MPa x 10 x 10/sin(theta) = 115-150 N |
+| Web stick, tension | min(f_t A, tau_glue A_lap) | glue governs: 1.0 MPa x 10 × 10/sin(theta) = 115-150 N |
 | Web stick, compression | min(Euler weak-axis buckling over the clear length, f_c A) | 150-300 N |
 | Chord, tension | one ply carries the force at a butt splice: f_t A_ply | 800 N |
 | Chord, compression | min(crushing, in-plane buckling; bottom chord also lateral buckling between struts) | 1200 N |
-| Skewer pin (trunnion, hinge, bolt) | single shear f_v A = 15 x 7.07 | **106 N** |
+| Skewer pin (trunnion, hinge, bolt) | single shear f_v A = 15 × 7.07 | **106 N** |
 | Deck plank under the block | 8 planks, simply supported between girders, UDL, f_b | 479 N |
 | Seat / roller / pad bearing | 4 MPa across the grain x bearing area | 256-1000 N |
 | String | 120 N knotted | |
@@ -146,9 +146,9 @@ For every design (`bridgelib/validate.py`, results in `data/validation.json`):
 fix of about 40 real clashes. Examples:
 
 * truss end diagonals running through the seat pedestal, which led to end posts with bottom-chord bearings
-* a 15 deg gear phase error on the swing-bridge pinion
+* a 15° gear phase error on the swing-bridge pinion
 * a rack half a tooth out of phase
-* a folding direction error, and hinge plates that would collide after a 180 deg fold
+* a folding direction error, and hinge plates that would collide after a 180° fold
 * counterweights that hit the raised leaf
 * collar clearances on the curved spine
 
@@ -156,32 +156,32 @@ fix of about 40 real clashes. Examples:
 
 | Design | Failure load | Working load | Deflection at working load | Mass (no ballast) | Strength / weight | Utilisation | Governing failure |
 |---|---|---|---|---|---|---|---|
-| D01 Single-leaf trunnion bascule | 40.5 kg | 16.2 kg | 5.6 mm | 147 g | 276x | 0.27 | leaf girder -y diagonal 5 (x=48): hot-glue lap joint shear at web end |
-| D02 Double-leaf bascule | 17.7 kg | 7.1 kg | 5.2 mm | 255 g | 70x | 0.13 | leaf B trunnion stub (+y): skewer pin shear |
-| D03 Vertical lift bridge | 39.2 kg | 15.7 kg | 6.2 mm | 233 g | 168x | 0.32 | span girder -y diagonal 2 (x=-1): hot-glue lap joint shear at web end |
-| D04 Centre-pivot swing bridge | 39.5 kg | 15.8 kg | 5.8 mm | 260 g | 152x | 0.14 | span girder -y diagonal 16 (x=23): hot-glue lap joint shear at web end |
-| D05 Retractable sliding bridge | 40.5 kg | 16.2 kg | 5.8 mm | 273 g | 149x | 0.14 | span girder -y diagonal 16 (x=28): hot-glue lap joint shear at web end |
-| D06 Rolling bascule (Scherzer) | 39.4 kg | 15.8 kg | 5.3 mm | 194 g | 203x | 0.25 | leaf girder +y diagonal 13 (x=249): hot-glue lap joint shear at web end |
-| D07 Folding articulated bridge | 19.6 kg | 7.8 kg | 2.1 mm | 203 g | 96x | 0.11 | joint 1-2 deck-level hinge pin (-y): skewer pin shear |
-| D08 Counterweighted drawbridge (balance beam) | 38.2 kg | 15.3 kg | 5.9 mm | 217 g | 176x | 0.25 | leaf girder -y diagonal 2 (x=5): hot-glue lap joint shear at web end |
-| D09 Tilting bridge (eyelid) | 18.1 kg | 7.2 kg | 0.4 mm | 252 g | 72x | 0.15 | hub A axle stub (vertical): skewer pin shear |
-| D10 Telescoping bridge (3 stages) | 23.1 kg | 9.3 kg | < 0.1 mm* | 369 g | 63x | 0.34 | stage 3 box beam (x=100): box-beam bending (flange splice) / web glue shear |
+| D01 Single-leaf trunnion bascule | 40.5 kg | 16.2 kg | 5.6 mm | 147 g | 276× | 0.27 | leaf girder -y diagonal 5 (x=48): hot-glue lap joint shear at web end |
+| D02 Double-leaf bascule | 17.7 kg | 7.1 kg | 5.2 mm | 255 g | 70× | 0.13 | leaf B trunnion stub (+y): skewer pin shear |
+| D03 Vertical lift bridge | 39.2 kg | 15.7 kg | 6.2 mm | 233 g | 168× | 0.32 | span girder -y diagonal 2 (x=-1): hot-glue lap joint shear at web end |
+| D04 Centre-pivot swing bridge | 39.5 kg | 15.8 kg | 5.8 mm | 260 g | 152× | 0.14 | span girder -y diagonal 16 (x=23): hot-glue lap joint shear at web end |
+| D05 Retractable sliding bridge | 40.5 kg | 16.2 kg | 5.8 mm | 273 g | 149× | 0.14 | span girder -y diagonal 16 (x=28): hot-glue lap joint shear at web end |
+| D06 Rolling bascule (Scherzer) | 39.4 kg | 15.8 kg | 5.3 mm | 194 g | 203× | 0.25 | leaf girder +y diagonal 13 (x=249): hot-glue lap joint shear at web end |
+| D07 Folding articulated bridge | 19.6 kg | 7.8 kg | 2.1 mm | 203 g | 96× | 0.11 | joint 1-2 deck-level hinge pin (-y): skewer pin shear |
+| D08 Counterweighted drawbridge (balance beam) | 38.2 kg | 15.3 kg | 5.9 mm | 217 g | 176× | 0.25 | leaf girder -y diagonal 2 (x=5): hot-glue lap joint shear at web end |
+| D09 Tilting bridge (eyelid) | 18.1 kg | 7.2 kg | 0.4 mm | 252 g | 72× | 0.15 | hub A axle stub (vertical): skewer pin shear |
+| D10 Telescoping bridge (3 stages) | 23.1 kg | 9.3 kg | < 0.1 mm* | 369 g | 63× | 0.34 | stage 3 box beam (x=100): box-beam bending (flange splice) / web glue shear |
 
 \* For D10 the midspan load sits directly over stage 2's front slider pads, so midspan deflects very little.
 Deflection elsewhere is larger.
 
 | Design | Peak crank torque | Handle force | Stepper direct? | Boat clearance | Sticks / skewers / string / glue / PLA | Cost |
 |---|---|---|---|---|---|---|
-| D01 | 35 N mm | 1.16 N | needs 3:1 | 34 mm | 72 / 2 / 3.2 m / 8 g / 56 g | $3.74 |
-| D02 | 28 N mm | 0.93 N | marginal | 31 mm | 102 / 4 / 5.9 m / 12 g / 128 g | $7.11 |
-| D03 | 5 N mm | 0.16 N | yes | 9 mm | 78 / 18 / 5.3 m / 8 g / 118 g | $6.92 |
-| D04 | 2 N mm | 0.08 N | yes | 63 mm | 129 / 3 / 5.4 m / 16 g / 89 g | $6.28 |
-| D05 | 1 N mm | 0.04 N | yes | 62 mm | 126 / 4 / 4.9 m / 16 g / 105 g | $7.10 |
-| D06 | 15 N mm | 0.49 N | yes | 63 mm | 68 / 3 / 3.8 m / 9 g / 106 g | $6.50 |
-| D07 | 38 N mm | 1.26 N | needs 3:1 | 63 mm | 76 / 7 / 5.0 m / 9 g / 107 g | $5.40 |
-| D08 | 4 N mm | 0.14 N | yes | 49 mm | 92 / 11 / 5.1 m / 11 g / 90 g | $7.49 |
-| D09 | 24 N mm | 0.79 N | marginal (3:1 used) | 13 mm | 69 / 1 / 1.2 m / 18 g / 156 g | $6.31 |
-| D10 | 6 N mm | 0.21 N | yes | 65 mm | 200 / 1 / 1.8 m / 29 g / 82 g | $7.49 |
+| D01 | 35 N·mm | 1.16 N | needs 3:1 | 34 mm | 72 / 2 / 3.2 m / 8 g / 56 g | $3.74 |
+| D02 | 28 N·mm | 0.93 N | marginal | 31 mm | 102 / 4 / 5.9 m / 12 g / 128 g | $7.11 |
+| D03 | 5 N·mm | 0.16 N | yes | 9 mm | 78 / 18 / 5.3 m / 8 g / 118 g | $6.92 |
+| D04 | 2 N·mm | 0.08 N | yes | 63 mm | 129 / 3 / 5.4 m / 16 g / 89 g | $6.28 |
+| D05 | 1 N·mm | 0.04 N | yes | 62 mm | 126 / 4 / 4.9 m / 16 g / 105 g | $7.10 |
+| D06 | 15 N·mm | 0.49 N | yes | 63 mm | 68 / 3 / 3.8 m / 9 g / 106 g | $6.50 |
+| D07 | 38 N·mm | 1.26 N | needs 3:1 | 63 mm | 76 / 7 / 5.0 m / 9 g / 107 g | $5.40 |
+| D08 | 4 N·mm | 0.14 N | yes | 49 mm | 92 / 11 / 5.1 m / 11 g / 90 g | $7.49 |
+| D09 | 24 N·mm | 0.79 N | marginal (3:1 used) | 13 mm | 69 / 1 / 1.2 m / 18 g / 156 g | $6.31 |
+| D10 | 6 N·mm | 0.21 N | yes | 65 mm | 200 / 1 / 1.8 m / 29 g / 82 g | $7.49 |
 
 Full data: [`data/comparison.csv`](../data/comparison.csv) and each design's `data/` folder.
 
@@ -201,9 +201,9 @@ Full data: [`data/comparison.csv`](../data/comparison.csv) and each design's `da
 3. **The telescoping bridge (D10) is the heaviest and least efficient.** Its stages must be closed hollow boxes that
    nest, each carrying its own deck. It still reaches 23 kg because box beams have high bending stiffness.
 4. **Balance makes operating effortless.** The four bridges whose motion is horizontal or balanced (D03, D04, D05,
-   D08) need under 6 N mm at the crank. The 28BYJ-48 could drive them directly, with plenty of margin. Only the
+   D08) need under 6 N·mm at the crank. The 28BYJ-48 could drive them directly, with plenty of margin. Only the
    unbalanced lifting leaves (D01, D07) need extra gearing for automation.
-5. **The rolling bascule (D06) is the best balanced design.** It is light (194 g), strong (39 kg), opens with 15 N mm,
+5. **The rolling bascule (D06) is the best balanced design.** It is light (194 g), strong (39 kg), opens with 15 N·mm,
    and rolls back 77 mm to keep the raised leaf well clear of the channel.
 
 ## 7. Comparison and ranking
@@ -239,8 +239,8 @@ to learn from about mechanisms, D07, D10 and D09 are the most interesting builds
 | Lock bolt not engaged | All nose locks | Leaf lifts or bounces under off-centre load | Operator | Bolt position | Locks drawn engaged in all CAD; the firmware warns before moving |
 | String creep / slip | Lift ropes (D03), link strings (D08), hangers (D09) | Span out of level, leaf droop | Knot slip, nylon creep | Visual | Clove hitch + glue; re-tension after 24 h |
 | Deck plank bending | All, under the loading block | Local deck failure at 48.8 kg | Point loads | Plank cracks | Use the 80 mm loading block, never a point load |
-| Bearing crushing | Seats, rollers, pads | Local dent, misalignment | Small contact areas | Dents | Bearing areas sized at about 2x the working reaction |
-| PLA creep / heat | All brackets | Slow sag | Above 50 C (sun, car) | Sag | Keep below 40 C |
+| Bearing crushing | Seats, rollers, pads | Local dent, misalignment | Small contact areas | Dents | Bearing areas sized at about 2× the working reaction |
+| PLA creep / heat | All brackets | Slow sag | Above 50 °C (sun, car) | Sag | Keep below 40 °C |
 | Gear tooth skip | D01, D04, D05, D09 | Sudden drop or jam | Backlash, flexible mounts | Clicking | Fixed centre distance; bearing towers glued down |
 | Ratchet pawl miss | All winches | Leaf falls | Worn pawl | - | Always hold the crank before lifting the pawl |
 | Counterweight drop | D02, D03, D06, D08 | Injury, damage | Glue failure | - | Boxes pinned or glued; never stand under them |
@@ -257,14 +257,14 @@ own capacity, so this is exact for the first failure.
   to about 49 kg, because the deck planks (D03-D06) or the trunnion and heel pins (D01, D08) take over. **Better glue
   joints pay off up to about +25 %**; beyond that the planks or pins need upgrading too.
 * **Pin-governed designs** (D02, D07, D09) are insensitive to glue and scale directly with pin strength. Replacing the
-  critical skewer stubs with 3 mm steel rod, about 5x stronger in shear, would lift D02 to its web-glue limit (about 29 kg),
+  critical skewer stubs with 3 mm steel rod, about 5× stronger in shear, would lift D02 to its web-glue limit (about 29 kg),
   D07 to about 42 kg (then segment-3 web glue governs) and D09 to about 33 kg (then spine torsion governs).
 * A 25 % reduction in stick strength lowers the glue-governed trusses to 36.6 kg (the deck plank limit), so stick
   quality matters less than glue quality.
 
 ## 10. Limitations
 
-* **Not tested.** Every result is a prediction. Hot-glue strength alone could move the failure loads by +-40 %.
+* **Not tested.** Every result is a prediction. Hot-glue strength alone could move the failure loads by ±40 %.
 * **Pin-jointed trusses.** Real glued joints are partly rigid, so secondary bending stresses are ignored (usually small
   for slender sticks).
 * **Linear elastic up to first failure.** Hot-glue creep, post-failure redistribution and large deflections are not modelled.
@@ -280,7 +280,7 @@ own capacity, so this is exact for the first failure.
 1. **Gusset the end panels.** A half-stick gusset glued over each end-panel web lap doubles the glue area. The model
    suggests this would lift the six truss bridges from about 39 kg to the deck-plank limit (48.8 kg), for about 10 g.
 2. **Replace critical skewer pins** with 3 mm steel rod (about $1) on D02, D07 and D09.
-3. **D09:** a deeper spine (30 x 34 mm) with internal cross-diaphragms at the collars for torsion. Add a stop at each hub.
+3. **D09:** a deeper spine (30 × 34 mm) with internal cross-diaphragms at the collars for torsion. Add a stop at each hub.
 4. **D10:** single-ply webs are enough. Lighter flanges (1 ply + transverse deck planks) could save about 25 % of the mass.
 5. **Instrument a test bridge.** Use a load cell under one seat and a dial gauge at midspan, and feed the measurements
    back into `materials.py` (glue shear strength first).
@@ -288,7 +288,7 @@ own capacity, so this is exact for the first failure.
 ## 12. Conclusion
 
 All ten designs open fully, clear the boat envelope and meet the 250 mm span, and all are predicted to carry at least
-17 kg (about 70x their own weight). For a **first build**, D01 (single-leaf bascule) is lightest, cheapest and
+17 kg (about 70× their own weight). For a **first build**, D01 (single-leaf bascule) is lightest, cheapest and
 strongest per gram, and D06 (rolling bascule) is the best all-rounder. For the most **mechanically interesting**
 builds, choose D07 (folding), D09 (tilting) or D10 (telescoping), and expect about half the load capacity unless
 their pins are upgraded.

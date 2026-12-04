@@ -15,8 +15,8 @@ The whole span rolls straight back 270 mm onto the land on printed rollers (rack
 | Bridge mass (excl. ballast) | 273 g (wood + skewer 151 g, PLA 100 g, glue 16 g) |
 | Ballast | 21 g (2 x M10 nut) |
 | Strength-to-weight | 149 x own weight |
-| Peak operating torque / handle force | 1 N mm / 0.04 N |
-| Boat clearance when open | 62 mm outside the 120 x 180 mm envelope |
+| Peak operating torque / handle force | 1 N·mm / 0.04 N |
+| Boat clearance when open | 62 mm outside the 120 × 180 mm envelope |
 | Estimated cost | **$7.10 CAD** |
 | Materials | 126 craft sticks, 4 skewers, 4.89 m string, 16 g glue, 105 g PLA |
 
@@ -176,7 +176,7 @@ Lower the span into place, fit the axles / pins, add ballast nuts if the design 
   working load (16.2 kg) unless you are deliberately testing to failure behind a shield.
 * Safety: [docs/safety.md](../docs/safety.md) (hot glue burns, knife cuts, pinch points at hinges and gears,
   falling ballast).
-* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be +-40 %.
-  PLA softens above ~55 C, so do not leave the bridge in a hot car or in sun behind glass.
+* Limitations: hot-glue strength varies a lot between builders; the failure load could easily be ±40 %.
+  PLA softens above about 55 °C, so do not leave the bridge in a hot car or in sun behind glass.
 * Validation of this model: interference check closed / half / open = {'0.00': 0, '0.50': 0, '1.00': 0} overlapping part pairs,
   meshes watertight: yes, all printed parts fit 245 mm: yes.
